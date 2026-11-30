@@ -1,5 +1,177 @@
 [
  {
+  "file": "marlon-twitch-tw-2935183263-2221.mp4",
+  "creator": "Marlon (Twitch)",
+  "source": "https://www.twitch.tv/videos/2935183263",
+  "start": 2219.04,
+  "end": 2268.64,
+  "cuts": 10,
+  "length": 21.3,
+  "layout": "inset",
+  "style": "blur",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 82,
+  "hook": "He accidentally joined a live police chase",
+  "hook_type": "revelation",
+  "emphasis": [
+   "cops",
+   "chasing",
+   "challenge",
+   "Fuck"
+  ],
+  "caption": "Marlon was NOT ready for actual cops to join the stream #GTA6 #GTAVI",
+  "title": "Marlon was NOT ready for actual cops to join the stream",
+  "bed": null,
+  "campaign": null,
+  "created": "2026-11-30T08:12:31.732738+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/9TUqiVFQ7M8",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/marlon-twitch-tw-2935183263-2221.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/marlon-twitch-tw-2935183263-2221.tt.mp4",
+  "tiktok_caption": "Marlon was NOT ready for actual cops to join the stream #GTA6 #GTAVI",
+  "account": 2,
+  "timing_s": {
+   "download": 6,
+   "transcribe+edit+render": 172,
+   "publish+submit": 10,
+   "total": 189
+  }
+ },
+ {
+  "file": "dasgasd3m-kick-kc-clip-01m8ayatwc6t3hdqxw4s9tt6za.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/aa/clip_01M8AYATWC6T3HDQXW4S9TT6ZA/master.m3u8",
+  "start": 32.019999999999996,
+  "end": 105.06,
+  "cuts": 13,
+  "length": 36.2,
+  "layout": "face",
+  "style": "blur",
+  "mood": "awkward",
+  "signal": "kick-clip",
+  "score": 88,
+  "hook": "Mandy confronts Dom about his ex",
+  "hook_type": "revelation",
+  "emphasis": [
+   "prison",
+   "girlfriend",
+   "truth",
+   "eat"
+  ],
+  "caption": "Dom was definitely not ready for this conversation #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Dom was definitely not ready for this conversation",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-11-30T08:00:23.490558+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/7ZVA1TPP72E",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8ayatwc6t3hdqxw4s9tt6za.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8ayatwc6t3hdqxw4s9tt6za.tt.mp4",
+  "tiktok_caption": "Dom was definitely not ready for this conversation #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 4,
+   "transcribe+edit+render": 196,
+   "publish+submit": 20,
+   "total": 220
+  }
+ },
+ {
+  "file": "lacy-twitch-tw-2935059680-8010.mp4",
+  "creator": "Lacy (Twitch)",
+  "source": "https://www.twitch.tv/videos/2935059680",
+  "start": 7990.89,
+  "end": 8047.03,
+  "cuts": 11,
+  "length": 28.5,
+  "layout": "face",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 88,
+  "hook": "Lacy caught slipping in GTA",
+  "hook_type": "revelation",
+  "emphasis": [
+   "ROXY",
+   "HOUSE",
+   "PARTY",
+   "GIRLS"
+  ],
+  "caption": "Lacy was not ready for this confrontation #GTA6 #GTAVI #lacy #stream",
+  "title": "Lacy was not ready for this confrontation",
+  "bed": null,
+  "campaign": null,
+  "created": "2026-11-30T07:48:02.727099+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/yYCdao-qcRA",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/lacy-twitch-tw-2935059680-8010.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/lacy-twitch-tw-2935059680-8010.tt.mp4",
+  "tiktok_caption": "Lacy was not ready for this confrontation #GTA6 #GTAVI #lacy #stream",
+  "account": 2,
+  "timing_s": {
+   "download": 3,
+   "transcribe+edit+render": 151,
+   "publish+submit": 10,
+   "total": 163
+  }
+ },
+ {
+  "file": "clix-twitch-tw-2934996320-2291.mp4",
+  "creator": "Clix (Twitch)",
+  "source": "https://www.twitch.tv/videos/2934996320",
+  "start": 2294.57,
+  "end": 2344.07,
+  "cuts": 10,
+  "length": 22.5,
+  "layout": "inset",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 85,
+  "hook": "Clix wasn't ready for this number",
+  "hook_type": "stakes",
+  "emphasis": [
+   "number",
+   "Oh",
+   "fuck",
+   "Monty"
+  ],
+  "caption": "Clix was NOT ready for this chaotic moment #Clix #GTA6 #GTAVI #Clix #fortnite\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Clix was NOT ready for this chaotic moment #Clix",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": null,
+  "created": "2026-11-30T07:35:02.074768+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/YVnQTGtXVk4",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/clix-twitch-tw-2934996320-2291.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/clix-twitch-tw-2934996320-2291.tt.mp4",
+  "tiktok_caption": "Clix was NOT ready for this chaotic moment #Clix #GTA6 #GTAVI #Clix #fortnite",
+  "account": 2,
+  "timing_s": {
+   "download": 5,
+   "transcribe+edit+render": 142,
+   "publish+submit": 11,
+   "total": 157
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m8229y4qcstyqgzhmtd4hvm6.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/ac/clip_01M8229Y4QCSTYQGZHMTD4HVM6/playlist.m3u8",
