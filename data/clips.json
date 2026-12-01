@@ -1,5 +1,94 @@
 [
  {
+  "file": "dasgasd3m-kick-kc-clip-01m8bsba95zp3tj0795hn3wsq6.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/ea/clip_01M8BSBA95ZP3TJ0795HN3WSQ6/master.m3u8",
+  "start": 97.25,
+  "end": 143.88000000000002,
+  "cuts": 11,
+  "length": 25.1,
+  "layout": "face",
+  "style": "vertical",
+  "mood": "funny",
+  "signal": "kick-clip",
+  "score": 88,
+  "hook": "Dasgas Dom finds a GTA 6 glitch",
+  "hook_type": "revelation",
+  "emphasis": [
+   "who",
+   "help",
+   "Absolutely not",
+   "fuck"
+  ],
+  "caption": "Dom gets caught in the weirdest GTA encounter #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "title": "Dom gets caught in the weirdest GTA encounter",
+  "bed": null,
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-01T07:46:57.495341+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/-lEl0AmrwLU",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8bsba95zp3tj0795hn3wsq6.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8bsba95zp3tj0795hn3wsq6.tt.mp4",
+  "tiktok_caption": "Dom gets caught in the weirdest GTA encounter #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 6,
+   "transcribe+edit+render": 191,
+   "publish+submit": 19,
+   "total": 215
+  }
+ },
+ {
+  "file": "clix-twitch-tw-2934996320-2349.mp4",
+  "creator": "Clix (Twitch)",
+  "source": "https://www.twitch.tv/videos/2934996320",
+  "start": 2357.48,
+  "end": 2417.56,
+  "cuts": 10,
+  "length": 20.6,
+  "layout": "face",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 88,
+  "hook": "Clix worst death ever",
+  "hook_type": "revelation",
+  "emphasis": [
+   "worst",
+   "die",
+   "Wrong",
+   "No",
+   "gutters"
+  ],
+  "caption": "Clix was not ready for this brutal fail #Clix #GTA6 #GTAVI #Clix #fortnite\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Clix was not ready for this brutal fail #Clix",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": null,
+  "created": "2026-12-01T07:34:51.030832+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/O4ZOlYQ3Vz4",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/clix-twitch-tw-2934996320-2349.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/clix-twitch-tw-2934996320-2349.tt.mp4",
+  "tiktok_caption": "Clix was not ready for this brutal fail #Clix #GTA6 #GTAVI #Clix #fortnite",
+  "account": 2,
+  "timing_s": {
+   "download": 6,
+   "transcribe+edit+render": 158,
+   "publish+submit": 11,
+   "total": 176
+  }
+ },
+ {
   "file": "marlon-twitch-tw-2935183263-2221.mp4",
   "creator": "Marlon (Twitch)",
   "source": "https://www.twitch.tv/videos/2935183263",

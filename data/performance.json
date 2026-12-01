@@ -1,31 +1,31 @@
 {
- "updated": "2026-11-30T07:32:31+00:00",
- "clips": 331,
+ "updated": "2026-12-01T07:31:55+00:00",
+ "clips": 333,
  "by_creator": {
   "Dasgasd3m (Kick)": {
-   "clips": 9,
-   "views": 2011,
-   "avg_views": 223
+   "clips": 10,
+   "views": 3412,
+   "avg_views": 341
+  },
+  "Clix (Twitch)": {
+   "clips": 24,
+   "views": 25623,
+   "avg_views": 1068
   },
   "Marlon (Twitch)": {
    "clips": 8,
-   "views": 3742,
-   "avg_views": 468
+   "views": 3759,
+   "avg_views": 470
   },
   "Lacy (Twitch)": {
    "clips": 11,
-   "views": 2951,
-   "avg_views": 268
+   "views": 2971,
+   "avg_views": 270
   },
   "Kai Cenat (Twitch)": {
    "clips": 33,
-   "views": 25454,
+   "views": 25456,
    "avg_views": 771
-  },
-  "Clix (Twitch)": {
-   "clips": 23,
-   "views": 24678,
-   "avg_views": 1073
   },
   "JasonTheWeen (Twitch)": {
    "clips": 7,
@@ -44,7 +44,7 @@
   },
   "elZeein (Kick)": {
    "clips": 4,
-   "views": 1238,
+   "views": 1239,
    "avg_views": 310
   },
   "IlloJuan (Twitch)": {
@@ -54,7 +54,7 @@
   },
   "Cuffem (Kick)": {
    "clips": 5,
-   "views": 3529,
+   "views": 3532,
    "avg_views": 706
   },
   "Spreen (Kick)": {
@@ -79,7 +79,7 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23300,
+   "views": 23314,
    "avg_views": 1110
   },
   "Rivers (Twitch)": {
@@ -89,7 +89,7 @@
   },
   "Auronplay (Twitch)": {
    "clips": 23,
-   "views": 25360,
+   "views": 25362,
    "avg_views": 1103
   },
   "xQc (Kick)": {
@@ -104,17 +104,17 @@
   },
   "Ibai (Twitch)": {
    "clips": 17,
-   "views": 7274,
+   "views": 7277,
    "avg_views": 428
   },
   "Jynxzi (Twitch)": {
    "clips": 13,
-   "views": 13167,
+   "views": 13168,
    "avg_views": 1013
   },
   "Westcol (Kick)": {
    "clips": 18,
-   "views": 12156,
+   "views": 12157,
    "avg_views": 675
   },
   "N3on (Kick)": {
@@ -154,8 +154,8 @@
   },
   "Michael Porter Jr. (Curious Mike)": {
    "clips": 1,
-   "views": 2594,
-   "avg_views": 2594
+   "views": 2595,
+   "avg_views": 2595
   }
  },
  "top": [
@@ -243,7 +243,7 @@
    "mood": "funny",
    "hook_type": "revelation",
    "score": 88,
-   "views": 2825,
+   "views": 2829,
    "likes": 24,
    "id": "HVX_1C1azwo"
   }
