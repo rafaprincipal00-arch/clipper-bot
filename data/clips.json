@@ -1,5 +1,51 @@
 [
  {
+  "file": "dasgasd3m-kick-kc-clip-01m8n5awrkhmcxnhmmsvh0hnyp.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/e8/clip_01M8N5AWRKHMCXNHMMSVH0HNYP/master.m3u8",
+  "start": 35.739999999999995,
+  "end": 168.99,
+  "cuts": 15,
+  "length": 37.2,
+  "layout": "face",
+  "style": "blur",
+  "mood": "chaos",
+  "signal": "kick-clip",
+  "score": 85,
+  "hook": "Dasgas Dom finds a crazy NPC",
+  "hook_type": "revelation",
+  "emphasis": [
+   "convict",
+   "prison",
+   "married",
+   "bitch"
+  ],
+  "caption": "Dom completely loses control over this NPC drama! #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Dom completely loses control over this NPC drama!",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-02T07:38:45.556194+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/0wQypjXQIH0",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8n5awrkhmcxnhmmsvh0hnyp.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8n5awrkhmcxnhmmsvh0hnyp.tt.mp4",
+  "tiktok_caption": "Dom completely loses control over this NPC drama! #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 10,
+   "transcribe+edit+render": 326,
+   "publish+submit": 20,
+   "total": 356
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m8bsba95zp3tj0795hn3wsq6.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/ea/clip_01M8BSBA95ZP3TJ0795HN3WSQ6/master.m3u8",

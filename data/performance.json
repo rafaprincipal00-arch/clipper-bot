@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-01T07:31:55+00:00",
- "clips": 333,
+ "updated": "2026-12-02T07:31:53+00:00",
+ "clips": 337,
  "by_creator": {
-  "Dasgasd3m (Kick)": {
-   "clips": 10,
-   "views": 3412,
-   "avg_views": 341
-  },
-  "Clix (Twitch)": {
-   "clips": 24,
-   "views": 25623,
-   "avg_views": 1068
-  },
   "Marlon (Twitch)": {
-   "clips": 8,
-   "views": 3759,
-   "avg_views": 470
+   "clips": 9,
+   "views": 5209,
+   "avg_views": 579
+  },
+  "Dasgasd3m (Kick)": {
+   "clips": 11,
+   "views": 3434,
+   "avg_views": 312
   },
   "Lacy (Twitch)": {
-   "clips": 11,
-   "views": 2971,
-   "avg_views": 270
+   "clips": 12,
+   "views": 4835,
+   "avg_views": 403
+  },
+  "Clix (Twitch)": {
+   "clips": 25,
+   "views": 26675,
+   "avg_views": 1067
   },
   "Kai Cenat (Twitch)": {
    "clips": 33,
-   "views": 25456,
+   "views": 25459,
    "avg_views": 771
   },
   "JasonTheWeen (Twitch)": {
@@ -34,7 +34,7 @@
   },
   "Stable Ronaldo (Twitch)": {
    "clips": 18,
-   "views": 8069,
+   "views": 8070,
    "avg_views": 448
   },
   "KreekCraft (Twitch)": {
@@ -44,7 +44,7 @@
   },
   "elZeein (Kick)": {
    "clips": 4,
-   "views": 1239,
+   "views": 1240,
    "avg_views": 310
   },
   "IlloJuan (Twitch)": {
@@ -74,22 +74,22 @@
   },
   "CaseOh (Twitch)": {
    "clips": 16,
-   "views": 7305,
+   "views": 7306,
    "avg_views": 457
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23314,
-   "avg_views": 1110
+   "views": 23326,
+   "avg_views": 1111
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11182,
-   "avg_views": 1118
+   "views": 11186,
+   "avg_views": 1119
   },
   "Auronplay (Twitch)": {
    "clips": 23,
-   "views": 25362,
+   "views": 25363,
    "avg_views": 1103
   },
   "xQc (Kick)": {
@@ -104,7 +104,7 @@
   },
   "Ibai (Twitch)": {
    "clips": 17,
-   "views": 7277,
+   "views": 7278,
    "avg_views": 428
   },
   "Jynxzi (Twitch)": {
@@ -114,8 +114,8 @@
   },
   "Westcol (Kick)": {
    "clips": 18,
-   "views": 12157,
-   "avg_views": 675
+   "views": 12160,
+   "avg_views": 676
   },
   "N3on (Kick)": {
    "clips": 3,
@@ -154,8 +154,8 @@
   },
   "Michael Porter Jr. (Curious Mike)": {
    "clips": 1,
-   "views": 2595,
-   "avg_views": 2595
+   "views": 2596,
+   "avg_views": 2596
   }
  },
  "top": [
@@ -166,7 +166,7 @@
    "mood": "chaos",
    "hook_type": "stakes",
    "score": 88,
-   "views": 5344,
+   "views": 5345,
    "likes": 45,
    "id": "J1P_cwbirK0"
   },
@@ -243,7 +243,7 @@
    "mood": "funny",
    "hook_type": "revelation",
    "score": 88,
-   "views": 2829,
+   "views": 2834,
    "likes": 24,
    "id": "HVX_1C1azwo"
   }
