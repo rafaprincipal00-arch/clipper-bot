@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-02T07:31:53+00:00",
- "clips": 337,
+ "updated": "2026-12-03T07:31:47+00:00",
+ "clips": 339,
  "by_creator": {
+  "Dasgasd3m (Kick)": {
+   "clips": 12,
+   "views": 4843,
+   "avg_views": 404
+  },
+  "Clix (Twitch)": {
+   "clips": 26,
+   "views": 27580,
+   "avg_views": 1061
+  },
   "Marlon (Twitch)": {
    "clips": 9,
-   "views": 5209,
-   "avg_views": 579
-  },
-  "Dasgasd3m (Kick)": {
-   "clips": 11,
-   "views": 3434,
-   "avg_views": 312
+   "views": 5301,
+   "avg_views": 589
   },
   "Lacy (Twitch)": {
    "clips": 12,
-   "views": 4835,
-   "avg_views": 403
-  },
-  "Clix (Twitch)": {
-   "clips": 25,
-   "views": 26675,
-   "avg_views": 1067
+   "views": 4887,
+   "avg_views": 407
   },
   "Kai Cenat (Twitch)": {
    "clips": 33,
-   "views": 25459,
-   "avg_views": 771
+   "views": 25460,
+   "avg_views": 772
   },
   "JasonTheWeen (Twitch)": {
    "clips": 7,
@@ -34,7 +34,7 @@
   },
   "Stable Ronaldo (Twitch)": {
    "clips": 18,
-   "views": 8070,
+   "views": 8071,
    "avg_views": 448
   },
   "KreekCraft (Twitch)": {
@@ -69,7 +69,7 @@
   },
   "LosPollosTV (Kick)": {
    "clips": 13,
-   "views": 5902,
+   "views": 5904,
    "avg_views": 454
   },
   "CaseOh (Twitch)": {
@@ -79,17 +79,17 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23326,
-   "avg_views": 1111
+   "views": 23343,
+   "avg_views": 1112
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11186,
+   "views": 11188,
    "avg_views": 1119
   },
   "Auronplay (Twitch)": {
    "clips": 23,
-   "views": 25363,
+   "views": 25366,
    "avg_views": 1103
   },
   "xQc (Kick)": {
@@ -109,12 +109,12 @@
   },
   "Jynxzi (Twitch)": {
    "clips": 13,
-   "views": 13168,
+   "views": 13169,
    "avg_views": 1013
   },
   "Westcol (Kick)": {
    "clips": 18,
-   "views": 12160,
+   "views": 12161,
    "avg_views": 676
   },
   "N3on (Kick)": {
@@ -243,7 +243,7 @@
    "mood": "funny",
    "hook_type": "revelation",
    "score": 88,
-   "views": 2834,
+   "views": 2841,
    "likes": 24,
    "id": "HVX_1C1azwo"
   }
