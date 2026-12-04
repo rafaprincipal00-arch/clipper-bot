@@ -1,5 +1,96 @@
 [
  {
+  "file": "dasgasd3m-kick-kc-clip-01m8mnk1xmf06wpjzfzez3nba5.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/06/clip_01M8MNK1XMF06WPJZFZEZ3NBA5/master.m3u8",
+  "start": 36.879999999999995,
+  "end": 69.75,
+  "cuts": 11,
+  "length": 24.6,
+  "layout": "inset",
+  "style": "vertical",
+  "mood": "funny",
+  "signal": "kick-clip",
+  "score": 85,
+  "hook": "Dasgas Dom finds a GTA glitch",
+  "hook_type": "revelation",
+  "emphasis": [
+   "laughing",
+   "money's worth",
+   "weak"
+  ],
+  "caption": "Dom lost it when this unexpected GTA moment happened #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "title": "Dom lost it when this unexpected GTA moment happened",
+  "bed": null,
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-04T07:47:10.578295+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/QB-Ji6v1WMU",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8mnk1xmf06wpjzfzez3nba5.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8mnk1xmf06wpjzfzez3nba5.tt.mp4",
+  "tiktok_caption": "Dom lost it when this unexpected GTA moment happened #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 26,
+   "transcribe+edit+render": 149,
+   "publish+submit": 19,
+   "total": 194
+  }
+ },
+ {
+  "file": "kai-cenat-twitch-tw-2939504732-11590.mp4",
+  "creator": "Kai Cenat (Twitch)",
+  "source": "https://www.twitch.tv/videos/2939504732",
+  "start": 11584.47,
+  "end": 11623.03,
+  "cuts": 8,
+  "length": 20.0,
+  "layout": "inset",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 88,
+  "hook": "He lost everything in seconds",
+  "hook_type": "stakes",
+  "emphasis": [
+   "greedy",
+   "money",
+   "restarts",
+   "god"
+  ],
+  "caption": "Kai Cenat got way too greedy and paid the ultimate price #KaiCenat #GTA6 #GTAVI #KaiCenat #twitch\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Kai Cenat got way too greedy and paid the ultimate price",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+  "created": "2026-12-04T07:34:08.742745+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/aOoYb8ZCUwE",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/kai-cenat-twitch-tw-2939504732-11590.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/kai-cenat-twitch-tw-2939504732-11590.tt.mp4",
+  "tiktok_caption": "Kai Cenat got way too greedy and paid the ultimate price #KaiCenat #GTA6 #GTAVI #KaiCenat #twitch",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 3,
+   "transcribe+edit+render": 125,
+   "publish+submit": 19,
+   "total": 148
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m8dk7p694jv4wkvhvk97tmjy.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/e3/clip_01M8DK7P694JV4WKVHVK97TMJY/master.m3u8",
