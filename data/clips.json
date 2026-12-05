@@ -1,5 +1,51 @@
 [
  {
+  "file": "dasgasd3m-kick-kc-clip-01m8tvs214y4dx6akkqt6bk047.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/a3/clip_01M8TVS214Y4DX6AKKQT6BK047/master.m3u8",
+  "start": 105.1,
+  "end": 139.24,
+  "cuts": 7,
+  "length": 20.0,
+  "layout": "inset",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "kick-clip",
+  "score": 88,
+  "hook": "Dasgas Dom finds a GTA 6 glitch",
+  "hook_type": "revelation",
+  "emphasis": [
+   "fast",
+   "bitch",
+   "run",
+   "serious"
+  ],
+  "caption": "Dom completely lost his mind during this chaotic race #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Dom completely lost his mind during this chaotic race",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-05T07:35:31.212503+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/PxGklepPEXc",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8tvs214y4dx6akkqt6bk047.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8tvs214y4dx6akkqt6bk047.tt.mp4",
+  "tiktok_caption": "Dom completely lost his mind during this chaotic race #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 15,
+   "transcribe+edit+render": 200,
+   "publish+submit": 19,
+   "total": 234
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m8mnk1xmf06wpjzfzez3nba5.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/06/clip_01M8MNK1XMF06WPJZFZEZ3NBA5/master.m3u8",
