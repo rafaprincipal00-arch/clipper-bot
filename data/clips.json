@@ -1,5 +1,50 @@
 [
  {
+  "file": "dasgasd3m-kick-kc-clip-01m8vdbx0d5b0bcxbx0bkmq459.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/be/clip_01M8VDBX0D5B0BCXBX0BKMQ459/master.m3u8",
+  "start": 35.62,
+  "end": 69.72,
+  "cuts": 12,
+  "length": 23.4,
+  "layout": "inset",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "kick-clip",
+  "score": 88,
+  "hook": "Dasgas Dom frees the bear",
+  "hook_type": "revelation",
+  "emphasis": [
+   "bear",
+   "getting out",
+   "Free the bear"
+  ],
+  "caption": "Dom completely lost control of this moment #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Dom completely lost control of this moment",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-07T07:54:48.166664+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/yR5utRmIjMI",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8vdbx0d5b0bcxbx0bkmq459.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8vdbx0d5b0bcxbx0bkmq459.tt.mp4",
+  "tiktok_caption": "Dom completely lost control of this moment #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 11,
+   "transcribe+edit+render": 167,
+   "publish+submit": 21,
+   "total": 200
+  }
+ },
+ {
   "file": "kai-cenat-twitch-tw-2932305259-8010.mp4",
   "creator": "Kai Cenat (Twitch)",
   "source": "https://www.twitch.tv/videos/2932305259",
