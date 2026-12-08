@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T07:31:53+00:00",
- "clips": 347,
+ "updated": "2026-12-08T07:33:19+00:00",
+ "clips": 351,
  "by_creator": {
-  "Dasgasd3m (Kick)": {
-   "clips": 16,
-   "views": 5056,
-   "avg_views": 316
-  },
   "Kai Cenat (Twitch)": {
-   "clips": 37,
-   "views": 32917,
-   "avg_views": 890
+   "clips": 40,
+   "views": 34551,
+   "avg_views": 864
+  },
+  "Dasgasd3m (Kick)": {
+   "clips": 17,
+   "views": 6101,
+   "avg_views": 359
   },
   "Clix (Twitch)": {
    "clips": 26,
-   "views": 27587,
+   "views": 27590,
    "avg_views": 1061
   },
   "Marlon (Twitch)": {
@@ -59,7 +59,7 @@
   },
   "Spreen (Kick)": {
    "clips": 16,
-   "views": 15564,
+   "views": 15565,
    "avg_views": 973
   },
   "Silky (Twitch)": {
@@ -79,12 +79,12 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23378,
-   "avg_views": 1113
+   "views": 23391,
+   "avg_views": 1114
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11198,
+   "views": 11199,
    "avg_views": 1120
   },
   "Auronplay (Twitch)": {
@@ -109,12 +109,12 @@
   },
   "Jynxzi (Twitch)": {
    "clips": 13,
-   "views": 13173,
+   "views": 13174,
    "avg_views": 1013
   },
   "Westcol (Kick)": {
    "clips": 18,
-   "views": 12164,
+   "views": 12168,
    "avg_views": 676
   },
   "N3on (Kick)": {
@@ -154,8 +154,8 @@
   },
   "Michael Porter Jr. (Curious Mike)": {
    "clips": 1,
-   "views": 2600,
-   "avg_views": 2600
+   "views": 2601,
+   "avg_views": 2601
   }
  },
  "top": [
@@ -215,6 +215,17 @@
    "id": "Et3rAIR30iQ"
   },
   {
+   "creator": "Kai Cenat (Twitch)",
+   "hook": "He lost everything in seconds",
+   "title": "Kai Cenat got way too greedy and paid the ultimate price",
+   "mood": "chaos",
+   "hook_type": "stakes",
+   "score": 88,
+   "views": 3048,
+   "likes": 14,
+   "id": "aOoYb8ZCUwE"
+  },
+  {
    "creator": "Clix x Yeat (Twitch)",
    "hook": "YEAT FINALLY SPOKE ON STREAM",
    "title": "Clix was NOT ready when Yeat spoke on Fortnite",
@@ -235,17 +246,6 @@
    "views": 3005,
    "likes": 55,
    "id": "REDP_AloN5A"
-  },
-  {
-   "creator": "Lanah Cherry (Twitch)",
-   "hook": "Worst dating story ever",
-   "title": "Lanah Cherry was DONE with dating after THIS",
-   "mood": "funny",
-   "hook_type": "revelation",
-   "score": 88,
-   "views": 2849,
-   "likes": 24,
-   "id": "HVX_1C1azwo"
   }
  ],
  "bottom": [

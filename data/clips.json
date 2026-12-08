@@ -1,5 +1,136 @@
 [
  {
+  "file": "marlon-twitch-tw-2932567591-87781.mp4",
+  "creator": "Marlon (Twitch)",
+  "source": "https://www.twitch.tv/videos/2932567591",
+  "start": 87747.83,
+  "end": 87848.89,
+  "cuts": 8,
+  "length": 21.6,
+  "layout": "face",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 88,
+  "hook": "He kidnapped a doctor for pills",
+  "hook_type": "stakes",
+  "emphasis": [
+   "pills",
+   "blast",
+   "fucked"
+  ],
+  "caption": "Marlon gets trapped in the wildest GTA RP kidnapping #GTA6 #GTAVI\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Marlon gets trapped in the wildest GTA RP kidnapping",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": null,
+  "created": "2026-12-08T08:02:52.077980+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/CYamWx7ouXM",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/marlon-twitch-tw-2932567591-87781.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/marlon-twitch-tw-2932567591-87781.tt.mp4",
+  "tiktok_caption": "Marlon gets trapped in the wildest GTA RP kidnapping #GTA6 #GTAVI",
+  "account": 2,
+  "timing_s": {
+   "download": 6,
+   "transcribe+edit+render": 162,
+   "publish+submit": 10,
+   "total": 178
+  }
+ },
+ {
+  "file": "dasgasd3m-kick-kc-clip-01m8xh43h4r0q9fhhy5rgvegsa.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/67/clip_01M8XH43H4R0Q9FHHY5RGVEGSA/master.m3u8",
+  "start": 12.68,
+  "end": 173.54000000000002,
+  "cuts": 10,
+  "length": 24.0,
+  "layout": "inset",
+  "style": "vertical",
+  "mood": "chaos",
+  "signal": "kick-clip",
+  "score": 85,
+  "hook": "Dasgas Dom finds a GTA 6 glitch",
+  "hook_type": "revelation",
+  "emphasis": [
+   "fast",
+   "elder abuse",
+   "miserable rat fuck"
+  ],
+  "caption": "Dom completely loses it during the most chaotic NPC encounter #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "title": "Dom completely loses it during the most chaotic NPC encounter",
+  "bed": null,
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-08T07:50:29.458416+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/TSKKZt2LhB4",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8xh43h4r0q9fhhy5rgvegsa.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m8xh43h4r0q9fhhy5rgvegsa.tt.mp4",
+  "tiktok_caption": "Dom completely loses it during the most chaotic NPC encounter #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 6,
+   "transcribe+edit+render": 261,
+   "publish+submit": 21,
+   "total": 288
+  }
+ },
+ {
+  "file": "kai-cenat-twitch-tw-2932305259-30909.mp4",
+  "creator": "Kai Cenat (Twitch)",
+  "source": "https://www.twitch.tv/videos/2932305259",
+  "start": 30914.59,
+  "end": 30953.61,
+  "cuts": 11,
+  "length": 22.9,
+  "layout": "inset",
+  "style": "blur",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 90,
+  "hook": "Kai was NOT ready for this",
+  "hook_type": "revelation",
+  "emphasis": [
+   "hot",
+   "deal",
+   "special"
+  ],
+  "caption": "Kai Cenat completely loses his mind playing GTA 6 #KaiCenat #GTA6 #GTAVI #KaiCenat #twitch\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Kai Cenat completely loses his mind playing GTA 6",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+  "created": "2026-12-08T07:35:46.297270+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/CiPvbQ7w1o0",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/kai-cenat-twitch-tw-2932305259-30909.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/kai-cenat-twitch-tw-2932305259-30909.tt.mp4",
+  "tiktok_caption": "Kai Cenat completely loses his mind playing GTA 6 #KaiCenat #GTA6 #GTAVI #KaiCenat #twitch",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 2,
+   "transcribe+edit+render": 139,
+   "publish+submit": 23,
+   "total": 165
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m8vdbx0d5b0bcxbx0bkmq459.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/be/clip_01M8VDBX0D5B0BCXBX0BKMQ459/master.m3u8",
