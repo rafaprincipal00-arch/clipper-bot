@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-08T07:33:19+00:00",
- "clips": 351,
+ "updated": "2026-12-09T07:32:51+00:00",
+ "clips": 352,
  "by_creator": {
+  "Dasgasd3m (Kick)": {
+   "clips": 18,
+   "views": 7123,
+   "avg_views": 396
+  },
   "Kai Cenat (Twitch)": {
    "clips": 40,
-   "views": 34551,
-   "avg_views": 864
-  },
-  "Dasgasd3m (Kick)": {
-   "clips": 17,
-   "views": 6101,
-   "avg_views": 359
+   "views": 34729,
+   "avg_views": 868
   },
   "Clix (Twitch)": {
    "clips": 26,
-   "views": 27590,
+   "views": 27592,
    "avg_views": 1061
   },
   "Marlon (Twitch)": {
@@ -44,8 +44,8 @@
   },
   "elZeein (Kick)": {
    "clips": 4,
-   "views": 1242,
-   "avg_views": 310
+   "views": 1243,
+   "avg_views": 311
   },
   "IlloJuan (Twitch)": {
    "clips": 6,
@@ -59,7 +59,7 @@
   },
   "Spreen (Kick)": {
    "clips": 16,
-   "views": 15565,
+   "views": 15566,
    "avg_views": 973
   },
   "Silky (Twitch)": {
@@ -69,7 +69,7 @@
   },
   "LosPollosTV (Kick)": {
    "clips": 13,
-   "views": 5905,
+   "views": 5906,
    "avg_views": 454
   },
   "CaseOh (Twitch)": {
@@ -79,7 +79,7 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23391,
+   "views": 23397,
    "avg_views": 1114
   },
   "Rivers (Twitch)": {
@@ -89,7 +89,7 @@
   },
   "Auronplay (Twitch)": {
    "clips": 23,
-   "views": 25372,
+   "views": 25378,
    "avg_views": 1103
   },
   "xQc (Kick)": {
@@ -109,7 +109,7 @@
   },
   "Jynxzi (Twitch)": {
    "clips": 13,
-   "views": 13174,
+   "views": 13175,
    "avg_views": 1013
   },
   "Westcol (Kick)": {
@@ -124,8 +124,8 @@
   },
   "Juansguarnizo (Kick)": {
    "clips": 2,
-   "views": 2346,
-   "avg_views": 1173
+   "views": 2349,
+   "avg_views": 1174
   },
   "Clix x Yeat (Twitch)": {
    "clips": 2,
@@ -154,8 +154,8 @@
   },
   "Michael Porter Jr. (Curious Mike)": {
    "clips": 1,
-   "views": 2601,
-   "avg_views": 2601
+   "views": 2600,
+   "avg_views": 2600
   }
  },
  "top": [
@@ -221,7 +221,7 @@
    "mood": "chaos",
    "hook_type": "stakes",
    "score": 88,
-   "views": 3048,
+   "views": 3053,
    "likes": 14,
    "id": "aOoYb8ZCUwE"
   },
