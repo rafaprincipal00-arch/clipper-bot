@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-10T07:33:03+00:00",
- "clips": 355,
+ "updated": "2026-12-11T07:33:31+00:00",
+ "clips": 356,
  "by_creator": {
+  "Dasgasd3m (Kick)": {
+   "clips": 20,
+   "views": 9545,
+   "avg_views": 477
+  },
   "Marlon (Twitch)": {
    "clips": 10,
-   "views": 5341,
-   "avg_views": 534
-  },
-  "Dasgasd3m (Kick)": {
-   "clips": 19,
-   "views": 7153,
-   "avg_views": 376
+   "views": 5351,
+   "avg_views": 535
   },
   "Kai Cenat (Twitch)": {
    "clips": 41,
-   "views": 35060,
-   "avg_views": 855
+   "views": 35081,
+   "avg_views": 856
   },
   "Clix (Twitch)": {
    "clips": 26,
-   "views": 27593,
+   "views": 27595,
    "avg_views": 1061
   },
   "Lacy (Twitch)": {
@@ -34,7 +34,7 @@
   },
   "Stable Ronaldo (Twitch)": {
    "clips": 18,
-   "views": 8070,
+   "views": 8072,
    "avg_views": 448
   },
   "KreekCraft (Twitch)": {
@@ -44,8 +44,8 @@
   },
   "elZeein (Kick)": {
    "clips": 4,
-   "views": 1243,
-   "avg_views": 311
+   "views": 1249,
+   "avg_views": 312
   },
   "IlloJuan (Twitch)": {
    "clips": 6,
@@ -59,7 +59,7 @@
   },
   "Spreen (Kick)": {
    "clips": 16,
-   "views": 15566,
+   "views": 15568,
    "avg_views": 973
   },
   "Silky (Twitch)": {
@@ -79,12 +79,12 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23401,
-   "avg_views": 1114
+   "views": 23413,
+   "avg_views": 1115
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11200,
+   "views": 11201,
    "avg_views": 1120
   },
   "Auronplay (Twitch)": {
@@ -109,12 +109,12 @@
   },
   "Jynxzi (Twitch)": {
    "clips": 13,
-   "views": 13175,
-   "avg_views": 1013
+   "views": 13176,
+   "avg_views": 1014
   },
   "Westcol (Kick)": {
    "clips": 18,
-   "views": 12168,
+   "views": 12169,
    "avg_views": 676
   },
   "N3on (Kick)": {
@@ -221,7 +221,7 @@
    "mood": "chaos",
    "hook_type": "stakes",
    "score": 88,
-   "views": 3053,
+   "views": 3054,
    "likes": 14,
    "id": "aOoYb8ZCUwE"
   },
