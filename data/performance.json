@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T07:32:56+00:00",
- "clips": 357,
+ "updated": "2026-12-13T07:32:50+00:00",
+ "clips": 360,
  "by_creator": {
   "Dasgasd3m (Kick)": {
-   "clips": 21,
-   "views": 11164,
-   "avg_views": 532
+   "clips": 24,
+   "views": 11752,
+   "avg_views": 490
   },
   "Marlon (Twitch)": {
    "clips": 10,
@@ -59,7 +59,7 @@
   },
   "Spreen (Kick)": {
    "clips": 16,
-   "views": 15570,
+   "views": 15571,
    "avg_views": 973
   },
   "Silky (Twitch)": {
@@ -79,18 +79,18 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23421,
+   "views": 23423,
    "avg_views": 1115
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11202,
+   "views": 11203,
    "avg_views": 1120
   },
   "Auronplay (Twitch)": {
    "clips": 23,
-   "views": 25380,
-   "avg_views": 1103
+   "views": 25381,
+   "avg_views": 1104
   },
   "xQc (Kick)": {
    "clips": 6,
@@ -114,7 +114,7 @@
   },
   "Westcol (Kick)": {
    "clips": 18,
-   "views": 12171,
+   "views": 12173,
    "avg_views": 676
   },
   "N3on (Kick)": {
@@ -124,8 +124,8 @@
   },
   "Juansguarnizo (Kick)": {
    "clips": 2,
-   "views": 2349,
-   "avg_views": 1174
+   "views": 2350,
+   "avg_views": 1175
   },
   "Clix x Yeat (Twitch)": {
    "clips": 2,
@@ -243,7 +243,7 @@
    "mood": "chaos",
    "hook_type": "revelation",
    "score": 75,
-   "views": 3005,
+   "views": 3006,
    "likes": 55,
    "id": "REDP_AloN5A"
   }

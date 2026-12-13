@@ -1,5 +1,92 @@
 [
  {
+  "file": "dasgasd3m-kick-kc-clip-01m98fx9v6qwes7td41p1g46pd.mp4",
+  "creator": "Dasgasd3m (Kick)",
+  "source": "https://clips.kick.com/clips/6e/clip_01M98FX9V6QWES7TD41P1G46PD/master.m3u8",
+  "start": 148.42,
+  "end": 179.31,
+  "cuts": 9,
+  "length": 25.8,
+  "layout": "inset",
+  "style": "blur",
+  "mood": "funny",
+  "signal": "kick-clip",
+  "score": 82,
+  "hook": "Dasgas Dom finds a furry question",
+  "hook_type": "revelation",
+  "emphasis": [
+   "chinchilla",
+   "Rottweiler",
+   "Bingo"
+  ],
+  "caption": "Dom completely lost it at this weird furry question #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "title": "Dom completely lost it at this weird furry question",
+  "bed": null,
+  "campaign": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
+  "created": "2026-12-13T07:53:11.460795+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/AK4RyxA5BKo",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m98fx9v6qwes7td41p1g46pd.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/dasgasd3m-kick-kc-clip-01m98fx9v6qwes7td41p1g46pd.tt.mp4",
+  "tiktok_caption": "Dom completely lost it at this weird furry question #dasgasdom3 kick.com/dasgasd3m #GTA6 #GTAVI",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 22,
+   "transcribe+edit+render": 264,
+   "publish+submit": 19,
+   "total": 306
+  }
+ },
+ {
+  "file": "marlon-twitch-tw-2935183263-48132.mp4",
+  "creator": "Marlon (Twitch)",
+  "source": "https://www.twitch.tv/videos/2935183263",
+  "start": 48152.0,
+  "end": 48198.28,
+  "cuts": 8,
+  "length": 25.5,
+  "layout": "face",
+  "style": "blur",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 85,
+  "hook": "He lost his Waffle House",
+  "hook_type": "stakes",
+  "emphasis": [
+   "waffle house",
+   "closed",
+   "bitch",
+   "24-7"
+  ],
+  "caption": "Marlon lost his mind over Waffle House #GTA6 #GTAVI\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Marlon lost his mind over Waffle House",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": null,
+  "created": "2026-12-13T07:39:42.975812+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/uLWMAOlk2fQ",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/marlon-twitch-tw-2935183263-48132.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/marlon-twitch-tw-2935183263-48132.tt.mp4",
+  "tiktok_caption": "Marlon lost his mind over Waffle House #GTA6 #GTAVI",
+  "account": 2,
+  "timing_s": {
+   "download": 4,
+   "transcribe+edit+render": 280,
+   "publish+submit": 8,
+   "total": 291
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m98frgpkk0jcmnn666cct6h8.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/22/clip_01M98FRGPKK0JCMNN666CCT6H8/master.m3u8",
