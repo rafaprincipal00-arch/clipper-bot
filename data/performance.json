@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-13T07:32:50+00:00",
- "clips": 360,
+ "updated": "2026-12-14T07:32:48+00:00",
+ "clips": 364,
  "by_creator": {
   "Dasgasd3m (Kick)": {
-   "clips": 24,
-   "views": 11752,
-   "avg_views": 490
+   "clips": 27,
+   "views": 13761,
+   "avg_views": 510
+  },
+  "Kai Cenat (Twitch)": {
+   "clips": 42,
+   "views": 36701,
+   "avg_views": 874
   },
   "Marlon (Twitch)": {
    "clips": 10,
    "views": 5351,
    "avg_views": 535
-  },
-  "Kai Cenat (Twitch)": {
-   "clips": 41,
-   "views": 35081,
-   "avg_views": 856
   },
   "Clix (Twitch)": {
    "clips": 26,
@@ -74,17 +74,17 @@
   },
   "CaseOh (Twitch)": {
    "clips": 16,
-   "views": 7307,
+   "views": 7308,
    "avg_views": 457
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23423,
-   "avg_views": 1115
+   "views": 23428,
+   "avg_views": 1116
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11203,
+   "views": 11204,
    "avg_views": 1120
   },
   "Auronplay (Twitch)": {
@@ -144,8 +144,8 @@
   },
   "Harrison Webb ($7 vs $115 English Breakfast)": {
    "clips": 1,
-   "views": 2443,
-   "avg_views": 2443
+   "views": 2444,
+   "avg_views": 2444
   },
   "TJR": {
    "clips": 17,
@@ -154,8 +154,8 @@
   },
   "Michael Porter Jr. (Curious Mike)": {
    "clips": 1,
-   "views": 2600,
-   "avg_views": 2600
+   "views": 2603,
+   "avg_views": 2603
   }
  },
  "top": [
@@ -221,7 +221,7 @@
    "mood": "chaos",
    "hook_type": "stakes",
    "score": 88,
-   "views": 3054,
+   "views": 3055,
    "likes": 14,
    "id": "aOoYb8ZCUwE"
   },
