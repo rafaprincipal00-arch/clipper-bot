@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T07:32:42+00:00",
+ "updated": "2026-12-21T07:32:45+00:00",
  "clips": 370,
  "by_creator": {
   "Dasgasd3m (Kick)": {
    "clips": 32,
-   "views": 17820,
-   "avg_views": 557
+   "views": 17869,
+   "avg_views": 558
   },
   "Marlon (Twitch)": {
    "clips": 11,
-   "views": 6588,
+   "views": 6590,
    "avg_views": 599
   },
   "Kai Cenat (Twitch)": {
    "clips": 42,
-   "views": 36816,
+   "views": 36819,
    "avg_views": 877
   },
   "Clix (Twitch)": {
@@ -34,7 +34,7 @@
   },
   "Stable Ronaldo (Twitch)": {
    "clips": 18,
-   "views": 8074,
+   "views": 8075,
    "avg_views": 449
   },
   "KreekCraft (Twitch)": {
@@ -54,7 +54,7 @@
   },
   "Cuffem (Kick)": {
    "clips": 5,
-   "views": 3537,
+   "views": 3536,
    "avg_views": 707
   },
   "Spreen (Kick)": {
@@ -79,17 +79,17 @@
   },
   "Lanah Cherry (Twitch)": {
    "clips": 21,
-   "views": 23459,
+   "views": 23462,
    "avg_views": 1117
   },
   "Rivers (Twitch)": {
    "clips": 10,
-   "views": 11221,
+   "views": 11222,
    "avg_views": 1122
   },
   "Auronplay (Twitch)": {
    "clips": 23,
-   "views": 25386,
+   "views": 25387,
    "avg_views": 1104
   },
   "xQc (Kick)": {
@@ -109,7 +109,7 @@
   },
   "Jynxzi (Twitch)": {
    "clips": 13,
-   "views": 13179,
+   "views": 13180,
    "avg_views": 1014
   },
   "Westcol (Kick)": {
@@ -154,8 +154,8 @@
   },
   "Michael Porter Jr. (Curious Mike)": {
    "clips": 1,
-   "views": 2604,
-   "avg_views": 2604
+   "views": 2605,
+   "avg_views": 2605
   }
  },
  "top": [
@@ -167,7 +167,7 @@
    "hook_type": "stakes",
    "score": 88,
    "views": 5347,
-   "likes": 45,
+   "likes": 44,
    "id": "J1P_cwbirK0"
   },
   {
@@ -250,6 +250,17 @@
  ],
  "bottom": [
   {
+   "creator": "Stable Ronaldo (Twitch)",
+   "hook": "Stable Ronaldo caught in 4K",
+   "title": "Stable Ronaldo was NOT ready for Jada to walk in",
+   "mood": "chaos",
+   "hook_type": "revelation",
+   "score": 85,
+   "views": 0,
+   "likes": 0,
+   "id": "bicbEfXWx_0"
+  },
+  {
    "creator": "IlloJuan (Twitch)",
    "hook": "Borró el juego por memoria muscular",
    "title": "IlloJuan borró el juego entero en directo por error",
@@ -325,17 +336,6 @@
    "views": 0,
    "likes": 0,
    "id": "ndRJKRBoCdE"
-  },
-  {
-   "creator": "Lanah Cherry (Twitch)",
-   "hook": "THEY LET THIS SHIT SLIDE",
-   "title": null,
-   "mood": null,
-   "hook_type": null,
-   "score": 75,
-   "views": 0,
-   "likes": 0,
-   "id": "Tv0M9ZRfVTc"
   }
  ]
 }
