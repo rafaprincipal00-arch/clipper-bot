@@ -1,5 +1,49 @@
 [
  {
+  "file": "kai-cenat-twitch-tw-2967878539-2414.mp4",
+  "creator": "Kai Cenat (Twitch)",
+  "source": "https://www.twitch.tv/videos/2967878539",
+  "start": 2399.47,
+  "end": 2453.29,
+  "cuts": 10,
+  "length": 27.9,
+  "layout": "face",
+  "style": "blur",
+  "mood": "chaos",
+  "signal": "twitch-clip",
+  "score": 85,
+  "hook": "GTA 6 ruined his budget",
+  "hook_type": "revelation",
+  "emphasis": [
+   "GTA 6",
+   "over budget"
+  ],
+  "caption": "Kai Cenat completely forgot his budget because of GTA 6 #KaiCenat #GTA6 #GTAVI #KaiCenat #twitch\nMusic: Kevin MacLeod (incompetech.com) CC BY 4.0",
+  "title": "Kai Cenat completely forgot his budget because of GTA 6",
+  "bed": "Local_Forecast_Elevator",
+  "campaign": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86",
+  "created": "2026-12-26T07:36:48.728883+00:00",
+  "posts": {
+   "youtube": "https://youtube.com/shorts/Jsaxhgpsm0o",
+   "tiktok": "scheduled (PC poster)",
+   "instagram": "skipped (no credentials)"
+  },
+  "video_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/kai-cenat-twitch-tw-2967878539-2414.mp4",
+  "tiktok_url": "https://github.com/rafaprincipal00-arch/clipper-bot/releases/download/clips/kai-cenat-twitch-tw-2967878539-2414.tt.mp4",
+  "tiktok_caption": "Kai Cenat completely forgot his budget because of GTA 6 #KaiCenat #GTA6 #GTAVI #KaiCenat #twitch",
+  "account": 1,
+  "submission": {
+   "error": "Content Rewards session expired: refresh the CR_STATE secret",
+   "fallback": "queued for the PC (Brave)"
+  },
+  "timing_s": {
+   "download": 2,
+   "transcribe+edit+render": 245,
+   "publish+submit": 22,
+   "total": 270
+  }
+ },
+ {
   "file": "dasgasd3m-kick-kc-clip-01m9wwmcrr82sew7dvvy78t1y7.mp4",
   "creator": "Dasgasd3m (Kick)",
   "source": "https://clips.kick.com/clips/2e/clip_01M9WWMCRR82SEW7DVVY78T1Y7/master.m3u8",
