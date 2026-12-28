@@ -12,7 +12,7 @@ import urllib.request
 from html import unescape
 from pathlib import Path
 
-DISCOVER_URL = "https://contentrewards.com/discover"
+DISCOVER_URL = "https://contentrewards.com/c/discover"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"
 STREAM_WORDS = re.compile(r"stream|twitch|kick|livestream|vod|gaming|podcast|youtube|interview|clipping", re.I)
 SKIP_TYPES = re.compile(r"slideshow|UGC|logo|song|music|AI slideshow", re.I)
@@ -68,9 +68,9 @@ def parse_campaigns(html: str) -> list[dict]:
             "platforms": re.findall(r'"(\w+)"', platforms),
             "requires_application": field("requiresApplication", r"(true|false)") == "true",
             "clippers": int(field("creatorCountRaw", r"(\d+)") or 0),
-            "url": f"https://contentrewards.com/discover/{field('id')}",
+            "url": f"https://contentrewards.com/c/campaigns/{field('id')}",
         })
-    return [c for c in out if c["id"]]
+    return list({c["id"]: c for c in out if c["id"]}.values())  # featured campaigns appear more than once
 
 
 def score(c: dict) -> float:

@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-23",
+ "checked": "2026-12-28",
  "note": "Programas de clipping de pago de creadores grandes. Orden: score = CPM base x facilidad (1-5); rank 1 = mejor. 'track' = creadores de config/sources.json cuyas vistas cuentan para el portfolio de ese programa. 'min_views' = umbral publico para empezar a cobrar o para que la solicitud tenga sentido. Datos de paginas publicas; las reglas finas estan dentro de cada Discord/campana y hay que releerlas al entrar.",
  "programs": [
   {
@@ -7,15 +7,15 @@
    "id": "vyro-mrbeast",
    "name": "Vyro (MrBeast / Beast Industries)",
    "lang": "en",
-   "creators": "MrBeast y marcas (MrBeast x Kizik, MrBeast 'Lose 150 Lbs Together', Total Drama Roblox Streamer Tournament...)",
+   "creators": "MrBeast y marcas (Beast Games Season 3, Tastebuds, iHeartPodcasts, Smitty The Goat...)",
    "where": {
     "type": "plataforma",
     "url": "https://vyro.com/campaigns",
     "how": "Cuenta en vyro.com (18+); todas las campanas piden solicitud"
    },
-   "pay": "Vyro: 3 campanas vivas, mediana $1.75/1K ($1.40-2.00), $17.028 libres, 0 nuevas esta semana (clippingalpha 23/11). Marcas: The Drop $11,4K ($2), Guess the Mystery Man $4,5K ($1.75), Ask the Dentist $1,1K ($1.40). Ninguna de MrBeast abierta",
-   "cpm": 1.75,
-   "cpm_max": 2.0,
+   "pay": "Vyro: 6 campanas vivas, mediana $1.88/1K ($1.05-2.10), $11.806 libres, 0 nuevas esta semana (clippingalpha 28/12). Con mas saldo: Tastebuds 'I Cooked For a Monkey' $7,1K ($2, solo YouTube) y Post Run High $2K ($2). Beast Games 3 (episodios 1-5) a $0.75/1K, todas cerradas a nuevos posts",
+   "cpm": 1.88,
+   "cpm_max": 2.1,
    "requirements": "Sin seguidores minimos; solicitud por campana; minimo de vistas por post (mediana 5.000); retiro minimo $10 (Stripe/PayPal)",
    "rules": "Clip aprobado y por encima del minimo de la campana",
    "ease": 3,
@@ -26,218 +26,187 @@
     "https://vyro.com/about",
     "https://clippingalpha.com/boards/vyro"
    ],
-   "score": 5.25,
+   "score": 5.64,
    "who": "MrBeast-related campaigns",
-   "status": "activo (plataforma); ninguna campana de MrBeast abierta (23/11)"
+   "status": "activo (plataforma); las de MrBeast (Beast Games 3) estan 'Locked for new posts' (28/12)"
   },
   {
-   "id": "cr-sypherpk-reach",
-   "name": "SypherPK $7,500 Clipping Campaign (Reach en Content Rewards)",
+   "id": "cr-hamzah-reach",
+   "name": "$8,500 Hamzah Clipping Campaign (Reach en Content Rewards)",
    "lang": "en",
-   "creators": "SypherPK, Replays y Maddynf (Twitch)",
+   "creators": "Hamzah (YouTube @hamzahsaadah, TikTok @hamzah)",
    "where": {
     "type": "plataforma",
-    "url": "https://contentrewards.com/discover/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f",
-    "how": "Content Rewards con la cuenta 1 (unido el 19/11 desde Brave; enviar requiere CR_STATE valido). Reglas en reachclipping.com/SypherPK"
+    "url": "https://contentrewards.com/c/campaigns/4f0a64cd-3751-45cd-bb68-5e6fa74b07d6",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
    },
-   "pay": "$2/1K en TikTok, IG, YouTube y X, min $20 y max $500 por clip; $6.514 de $7.500 libres, 14 clippers (23/11, lanzada el 17/11)",
-   "cpm": 2.0,
-   "cpm_max": 2.0,
-   "requirements": "10.000 vistas minimas por clip ($20). Solo los VODs del stream del 15/11 de Sypher, Replays o Maddynf (timestamps en Resources, visibles al unirse), con los 3 jugando juntos como foco; #SypherPK; audiencia >=50% EN nativa y nicho parecido",
-   "rules": "Reglas de Reach: sin bots, reposts ni collabs; nada negativo",
+   "pay": "$1/1K en TikTok, IG y YouTube, min $10 y max $500 por clip; $8.500 de $8.500 libres, 0 clippers (28/12)",
+   "cpm": 1.0,
+   "cpm_max": 1.0,
+   "requirements": "10.000 vistas por clip. Vale cualquier stream, video o red de Hamzah (incluye el IRL del 26-28/12); el como foco a pantalla completa, sin split screen; nombre en caption/texto y #Hamzah; audiencia >=50% EN nativa",
+   "rules": "Reglas de Reach: enviar en <30 min; sin bots, reposts, collabs, IA ni logos",
    "ease": 2,
    "account": 1,
    "min_views": 10000,
-   "track": [
-    "SypherPK (Twitch)"
-   ],
+   "track": [],
    "sources": [
-    "https://reachclipping.com/SypherPK",
-    "https://contentrewards.com/discover/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f",
-    "https://www.clyper.io/clipping-programs/sypherpk"
+    "https://contentrewards.com/c/campaigns/4f0a64cd-3751-45cd-bb68-5e6fa74b07d6",
+    "https://reachclipping.whop.site/brief/2XVRsFZz0FlxEwxo5KcQ8N0F"
    ],
-   "status": "activo (23/11)",
-   "note": "Fuente fijada al VOD de Twitch del 15/11 (v2929935152, 'FINDING THE PIRATE TOKEN', 2:44 h): sin confirmar con los timestamps de Resources",
-   "score": 4.0,
+   "status": "activo, sin competencia (28/12)",
+   "note": "Sustituye a 'Absorber Fortnite' en la misma ficha. Fuente solo en YouTube/TikTok (YouTube bloqueado en servidor y Actions): fuente apagada en sources.json",
+   "score": 2.0,
    "rank": 2
   },
   {
-   "id": "cr-marlon-reach",
-   "name": "$5,000 Marlon Clipping Campaign, ronda 2 (Reach en Content Rewards)",
+   "id": "cr-xchocobars-reach",
+   "name": "xChocoBars, JoshSeki & Astabush Gaming Campaign (Reach en Content Rewards)",
    "lang": "en",
-   "creators": "Marlon (CORE; Twitch)",
+   "creators": "xChocoBars, JoshSeki y AstaBush (Twitch)",
    "where": {
     "type": "plataforma",
-    "url": "https://contentrewards.com/discover/e32128fa-fba4-4b01-bebc-f167ed68d1ea",
-    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido, caducado a 16/11). Reglas en reachclipping.com/Marlon (contrasena en la ficha)"
+    "url": "https://contentrewards.com/c/campaigns/18894f79-eb6f-4d22-a7a5-79ca709ab206",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
    },
-   "pay": "Ronda 2: $2.50/1K en TikTok e IG, min $25 y max $300 por clip; solo $60 de $5.000 libres, 17 clippers (23/11). Ronda 1 (6a478a78, $3/1K) Paused con $0",
-   "cpm": 2.5,
-   "cpm_max": 2.5,
-   "requirements": "10.000 vistas minimas por clip (min $25 a $2.50/1K); solo TikTok e Instagram; 1 requisito y 3 archivos ocultos hasta unirse. Ronda 1: solo footage del viaje de Marlon",
-   "rules": "Reglas de Reach: enviar en <30 min, sin bots ni IA (un strike = fuera de todas las campanas de Reach)",
-   "ease": 1,
+   "pay": "$1/1K en TikTok, IG, YouTube y X, min $10 y max $750 por clip; $3.519 de $4.000 libres, 3 clippers (28/12)",
+   "cpm": 1.0,
+   "cpm_max": 1.0,
+   "requirements": "10.000 vistas por clip. Solo su stream de Fortnite del 22/12 (12:00 PST) o el VOD; los tres como foco; nombrar al menos a uno; #fortnitecreative #uefn; audiencia >=50% EN nativa",
+   "rules": "Reglas de Reach: enviar en <30 min; sin bots, reposts, collabs, IA ni logos",
+   "ease": 2,
    "account": 1,
    "min_views": 10000,
    "track": [
-    "Marlon (Twitch)"
+    "xChocoBars (Twitch)"
    ],
    "sources": [
-    "https://contentrewards.com/discover/e32128fa-fba4-4b01-bebc-f167ed68d1ea",
-    "https://contentrewards.com/discover/6a478a78-d3fe-4e07-80fc-4bde2fd215aa",
-    "https://reachclipping.com/Marlon"
+    "https://contentrewards.com/c/campaigns/18894f79-eb6f-4d22-a7a5-79ca709ab206",
+    "https://reachclipping.whop.site/brief/oqkg8cLT94qhzdJMWDdt8CHg",
+    "https://clippingalpha.com/campaigns/xchocobars/joshseki-and-astabush-gaming"
    ],
-   "status": "casi agotado: $60 libres (23/11); reachclipping.com/Marlon ahora pide codigo de acceso",
-   "score": 2.5,
+   "status": "activo (28/12)",
+   "note": "Minutos validos: xChocoBars twitch.tv/videos/2966101790 (6:00-2:16:00), JoshSeki /2965886603 (4:42:00-final), Astabush /2966088493 (22:52-2:24:20)",
+   "score": 2.0,
    "rank": 3
   },
   {
-   "rank": 4,
-   "id": "cn-clix-lacy-tapcap",
-   "name": "Clix & Lacy - TapCap (clipping.net)",
+   "id": "cr-sydeon-qj-masayoshi",
+   "name": "Sydeon, QuarterJade & Masayoshi Gaming Campaign (Reach en Content Rewards)",
    "lang": "en",
-   "creators": "Clix y Lacy (segmentos de la marca TapCap)",
+   "creators": "Sydeon, QuarterJade y Masayoshi (Twitch)",
    "where": {
     "type": "plataforma",
-    "url": "https://clipping.net/c/clix-lacy-tapcap-x-clipping",
-    "how": "Unirse desde clipping.net con Discord"
+    "url": "https://contentrewards.com/c/campaigns/5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
    },
-   "pay": "Bounties 'gamestop' $110/100k ($1.10/1K), 'tapcap' y 'tapcaps-2' $50/100k, PayPal (23/11)",
-   "cpm": 1.1,
-   "cpm_max": 1.1,
-   "requirements": "Sin solicitud. 100.000 vistas combinadas entre bounties; solo los segmentos de marca (Gamestop/TapCap). La campana TapCap de Reach ($1.35/1K) exige video 100% IA: no encaja",
-   "rules": "Reglas de marca en Google Docs de la campana",
-   "ease": 2,
-   "account": 2,
-   "min_views": 100000,
-   "track": [],
-   "sources": [
-    "https://clipping.net/c/clix-lacy-tapcap-x-clipping"
-   ],
-   "score": 2.2,
-   "status": "activo, 3 bounties (23/11)"
-  },
-  {
-   "id": "cr-ishowspeed-expedia-nov",
-   "name": "$8,000 Expedia x IShowSpeed Campaign, stream 06/11 (Reach en Content Rewards)",
-   "lang": "en",
-   "creators": "IShowSpeed (YouTube)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://contentrewards.com/discover/afeca1a0-f44c-46ad-8194-09d62b56589e",
-    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Footage en los 3 archivos de la campana (visibles al unirse)"
-   },
-   "pay": "$1/1K en TikTok, IG y YouTube, min $10 y max $500 por clip; $7.268 de $8.000 libres, 26 clippers (23/11)",
+   "pay": "$1/1K en TikTok, IG, YouTube y X, min $10 y max $750 por clip; $3.648 de $4.000 libres, 16 clippers (28/12)",
    "cpm": 1.0,
    "cpm_max": 1.0,
-   "requirements": "10.000 vistas minimas por clip (min $10). Solo el stream de IShowSpeed del 06/11/2026, desde 2:46:29 hasta el final; otro footage = rechazo. Speed como foco, #IShowSpeed #Expedia, sin otros logos, cuentas de nicho streamer/viajes",
-   "rules": "Reglas de Reach: enviar en <30 min, sin bots ni IA (un strike = fuera de Reach)",
+   "requirements": "10.000 vistas por clip. Solo Fortnite de sus streams desde el 21/12 a las 19:00 EST; los tres como foco; nombrar al menos a uno; #fortnitecreative #uefn; audiencia >=50% EN nativa",
+   "rules": "Reglas de Reach: enviar en <30 min; sin bots, reposts, collabs, IA ni logos",
    "ease": 2,
    "account": 1,
    "min_views": 10000,
-   "track": [],
-   "sources": [
-    "https://contentrewards.com/discover/afeca1a0-f44c-46ad-8194-09d62b56589e"
+   "track": [
+    "QuarterJade, Sydeon & Masayoshi (Twitch)"
    ],
-   "status": "activo (23/11)",
-   "note": "Fuente en YouTube (bloqueado en servidor y Actions). VOD candidato sin confirmar: youtube.com/watch?v=Kyv61l2vF6M (3:04:11, el mas reciente de /streams)",
+   "sources": [
+    "https://contentrewards.com/c/campaigns/5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+    "https://reachclipping.whop.site/brief/h1VGiW6kjHcarS5gnkNbXxsJ"
+   ],
+   "status": "activo (28/12)",
+   "note": "Minutos validos: QuarterJade twitch.tv/videos/2965352724 (45:50-2:35:45), Sydeon /2965361933 (34:00-final), Masayoshi /2965367354 (26:50-2:34:30)",
+   "score": 2.0,
+   "rank": 4
+  },
+  {
+   "id": "cr-nalopia-jacque",
+   "name": "$4,000 Nalopia & Jacque Gaming Campaign (Reach en Content Rewards)",
+   "lang": "en",
+   "creators": "Nalopia y Jacque (Twitch)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/c/campaigns/97924902-e644-4a71-9215-2b6ac8505e3d",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
+   },
+   "pay": "$1/1K en TikTok, IG, YouTube y X, min $10 y max $750 por clip; $3.640 de $4.000 libres, 11 clippers (28/12)",
+   "cpm": 1.0,
+   "cpm_max": 1.0,
+   "requirements": "10.000 vistas por clip. Solo los VODs del 17/12 (minutos en Resources); Nalopia y/o Jacque como foco y su nombre en caption/texto; #fortnitecreative #uefn; audiencia >=50% EN nativa",
+   "rules": "Reglas de Reach: enviar en <30 min; sin bots, reposts, collabs, IA ni logos",
+   "ease": 2,
+   "account": 1,
+   "min_views": 10000,
+   "track": [
+    "Nalopia & Jacque (Twitch)"
+   ],
+   "sources": [
+    "https://contentrewards.com/c/campaigns/97924902-e644-4a71-9215-2b6ac8505e3d",
+    "https://reachclipping.whop.site/brief/TtvisubrVoaKaSCijuioBka2"
+   ],
+   "status": "activo (28/12)",
+   "note": "Minutos validos: Jacque twitch.tv/videos/2960995237 (15:25-4:18:25) y Nalopia /2960924612 (2:23:24-4:45:47)",
    "score": 2.0,
    "rank": 5
   },
   {
-   "id": "cn-daph",
-   "name": "Daph x Clipping (clipping.net)",
+   "id": "cr-foltyn-gta6",
+   "name": "GTA 6 x Foltyn (Clipping Hall of Fame en Content Rewards)",
    "lang": "en",
-   "creators": "39daph (Twitch, Streamers & IRL)",
+   "creators": "Foltyn (YouTube)",
    "where": {
     "type": "plataforma",
-    "url": "https://clipping.net/c/daph-x-clipping",
-    "how": "Entrar en clipping.net con Discord y unirse"
+    "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
    },
-   "pay": "Bounty 'Clip Daph' $100/100k ($1/1K), 69 clippers (23/11, campana nueva del 20/11)",
-   "cpm": 1.0,
-   "cpm_max": 1.0,
-   "requirements": "50.000 vistas minimas por bounty; brief visible solo tras registrarse",
-   "rules": "Solo views organicas; reglas del bounty dentro de la campana",
-   "ease": 2,
-   "account": 2,
-   "min_views": 50000,
-   "track": [
-    "39daph (Twitch)"
-   ],
+   "pay": "$1.50/1K en TikTok y YouTube, min $30 (TikTok) / $37.50 (YouTube) y max $300 por clip; $3.400 de $4.500 libres, 16 clippers (28/12)",
+   "cpm": 1.5,
+   "cpm_max": 1.5,
+   "requirements": "20.000 vistas por clip en TikTok y 25.000 en YouTube. Cualquier video de GTA 6 de Foltyn; 1 archivo oculto hasta unirse",
+   "rules": "Revision de Content Rewards",
+   "ease": 1,
+   "account": 1,
+   "min_views": 20000,
+   "track": [],
    "sources": [
-    "https://clipping.net/c/daph-x-clipping",
-    "https://clipping.net/sitemap.xml"
+    "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
+    "https://clippingalpha.com/campaigns/kash/gta-6-foltyn"
    ],
-   "status": "activo (23/11)",
-   "note": "Humor negro/edgy: evitar clips de violencia o insultos (riesgo en TikTok)",
-   "score": 2.0,
+   "status": "activo; el saldo dura hasta ~04/01 (28/12)",
+   "note": "Sin fuente en sources.json: contenido en YouTube (bloqueado en servidor y Actions)",
+   "score": 1.5,
    "rank": 6
   },
   {
-   "id": "cr-dasgasd3m-ruckus",
-   "name": "Dasgasd3m x RUCKUS | GTA 6 (Content Rewards)",
+   "id": "cr-caylus-gta6",
+   "name": "CAYLUS GTA 6 (Clipping Hall of Fame en Content Rewards)",
    "lang": "en",
-   "creators": "Dasgasd3m (Kick)",
+   "creators": "Caylus (YouTube, 21,9M)",
    "where": {
     "type": "plataforma",
-    "url": "https://contentrewards.com/discover/051002dd-5c46-43d0-a446-43f2957ba3a9",
-    "how": "Content Rewards con la cuenta 1 (unido el 19/11 desde Brave)"
+    "url": "https://contentrewards.com/c/campaigns/f7ccafae-9229-4271-a843-e1356139c066",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
    },
-   "pay": "$2/1K en TikTok y Shorts, min $20 y max $150 por clip; $911 de $1.000 libres, 65 clippers (23/11)",
-   "cpm": 2.0,
-   "cpm_max": 2.0,
-   "requirements": "10.000 vistas por clip ($20). Momentos de GTA 6 de Dom; pide cuentas especificas de GTA 6; 1 requisito oculto hasta unirse",
-   "rules": "Revision de Content Rewards; organizacion no verificada",
+   "pay": "$1.50/1K en TikTok, IG y YouTube, min $30 / $37.50 (YouTube) y max $300 por clip; $1.613 de $2.437 libres, 8 clippers (28/12)",
+   "cpm": 1.5,
+   "cpm_max": 1.5,
+   "requirements": "20.000 vistas por clip (25.000 en YouTube). Cualquier video de GTA 6 de Caylus; 1 archivo oculto hasta unirse",
+   "rules": "Revision de Content Rewards",
    "ease": 1,
    "account": 1,
-   "min_views": 10000,
-   "track": [
-    "Dasgasd3m (Kick)"
-   ],
+   "min_views": 20000,
+   "track": [],
    "sources": [
-    "https://contentrewards.com/discover/051002dd-5c46-43d0-a446-43f2957ba3a9",
-    "https://www.clyper.io/clipping-programs/dasgasd3m"
+    "https://contentrewards.com/c/campaigns/f7ccafae-9229-4271-a843-e1356139c066",
+    "https://clippingalpha.com/campaigns/clipping-hall-of-fame/caylus-gta-6"
    ],
-   "status": "activo (23/11)",
-   "score": 2.0,
+   "status": "activo; el saldo dura hasta ~30/12 (28/12)",
+   "note": "Sin fuente en sources.json: contenido en YouTube (bloqueado en servidor y Actions)",
+   "score": 1.5,
    "rank": 7
   },
   {
    "rank": 8,
-   "id": "cr-clix-reach",
-   "name": "$5,000 Clix Pool Campaign [November] (Reach en Content Rewards)",
-   "lang": "en",
-   "creators": "Clix",
-   "where": {
-    "type": "plataforma",
-    "url": "https://reachclipping.com/Clix",
-    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). El id de la campana de noviembre no sale en la lista publica: sacarlo del cr_scan logueado"
-   },
-   "pay": "Bote de $5.000 de noviembre (MVR 500.000) + '$5,000 CLIX GTA VI Marathon Pool' (MVR 400.000, footage del maraton GTA desde el 18/11) + '$4,000 Clix x JBL' a $1/1K (min $10, MVR 10.000, solo el evento JBL Miami del 18/11 y marca de agua JBL obligatoria) (23/11)",
-   "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "500.000 vistas minimas en total; solo footage de 2026; nombre de Clix en caption o texto y #Clix; audiencia >=50% EN nativa",
-   "rules": "Nada negativo sobre el, nada generado por IA, sin logos, sin reposts ni collabs. Un strike te saca de todas las campanas de Reach",
-   "ease": 5,
-   "account": 1,
-   "min_views": 500000,
-   "track": [
-    "Clix (Twitch)",
-    "Clix x Yeat (Twitch)"
-   ],
-   "sources": [
-    "https://reachclipping.com/Clix",
-    "https://reachclipping.com/ClixGTA",
-    "https://reachclipping.com/ClixMiami",
-    "https://contentrewards.com/discover/20141a1a-3147-40a6-87b7-c30525962093"
-   ],
-   "score": 1.5,
-   "status": "activo: 3 campanas de Clix en Reach (23/11)",
-   "note": "Clix x JBL pide la marca de agua de JBL (el pipeline no superpone PNG de marca salvo 'logo' en sources.json). Pro League Endgame (20141a1a) en pausa con $0"
-  },
-  {
-   "rank": 9,
    "id": "cn-kick-clipping",
    "name": "Kick Clipping (clipping.net)",
    "lang": "en",
@@ -247,7 +216,7 @@
     "url": "https://clipping.net/c/kick-clipping",
     "how": "Entrar en clipping.net con Discord, conectar las cuentas de TikTok/Shorts y unirse (sin solicitud)"
    },
-   "pay": "$10 a $300 por 100k vistas ($0.10-3/1K), 102 bounties vivos, 7.697 clippers (23/11). Pago en USDT",
+   "pay": "$10 a $300 por 100k vistas ($0.10-3/1K), 110 bounties vivos, 8.060 clippers (28/12). Pago en USDT",
    "cpm": 0.4,
    "cpm_max": 3.0,
    "requirements": "Ahora SOLO POR INVITACION: bounties, brief y archivos se abren tras ser aprobado (solicitud en el Discord de clipping.net). 100.000 vistas combinadas entre todos los bounties antes de cobrar; cada clip >= 1.000 vistas. Max. 2 cuentas por plataforma y 1 cuenta de clipper por usuario de Discord",
@@ -269,68 +238,36 @@
    ],
    "score": 1.2,
    "who": "top Kick streamers (N3on, xQc, Adin Ross)",
-   "status": "activo pero invite-only (23/11)"
+   "status": "activo pero invite-only (28/12)"
   },
   {
-   "id": "cr-asianjeff-reach",
-   "name": "$2,500 AsianJeff Clipping Campaign (Reach)",
+   "rank": 9,
+   "id": "cn-plaqueboymax",
+   "name": "PlaqueBoyMax x Clipping (clipping.net)",
    "lang": "en",
-   "creators": "AsianJeff (Twitch)",
+   "creators": "PlaqueBoyMax",
    "where": {
     "type": "plataforma",
-    "url": "https://reachclipping.com/AsianJeff",
-    "how": "Content Rewards con la cuenta 1 (cr_join; id no esta en la lista publica)"
+    "url": "https://clipping.net/c/plaqueboymax-x-clipping",
+    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
    },
-   "pay": "$1/1K en TikTok, IG, YouTube y X, min $10 y max $300 por clip; presupuesto $2.500 (23/11)",
+   "pay": "Bounty nuevo 'Music Video' $100/100k ($1/1K, desde el 04/12) y bote 'Pbm' de $4.000; 1.800 clippers (28/12)",
    "cpm": 1.0,
    "cpm_max": 1.0,
-   "requirements": "10.000 vistas por clip. Solo su partida de GTA 6 desde el 19/11; AsianJeff como foco; #AsianJeff; audiencia >=50% EN nativa; sin logos ni hate farming",
-   "rules": "Reglas de Reach",
+   "requirements": "Sin solicitud, pero cada bounty limita a 2 categorias de cuenta. Desde 50.000 vistas (Music Video). Brief tras registrarse; la ficha antigua exigia marca de agua PBM (no tenemos el logo)",
+   "rules": "Sin otros logos; marca de agua PBM ni escondida ni diminuta. Streams de musica: riesgo de copyright",
    "ease": 1,
-   "account": 1,
-   "min_views": 10000,
+   "account": 2,
+   "min_views": 50000,
    "track": [],
    "sources": [
-    "https://reachclipping.com/AsianJeff",
-    "https://reachclipping.com/campaigns"
+    "https://clipping.net/c/plaqueboymax-x-clipping"
    ],
-   "status": "activo (23/11)",
-   "note": "Sin fuente en sources.json: falta el id de Content Rewards (sacarlo del cr_scan logueado cuando vuelva CR_STATE)",
    "score": 1.0,
-   "rank": 10
+   "status": "activo, 2 bounties (28/12)"
   },
   {
-   "id": "cr-diegoloveless-gta6",
-   "name": "DiegoLoveless GTA 6 Clipping (ClipLaunch en Content Rewards)",
-   "lang": "en",
-   "creators": "DiegoLoveless (Twitch)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://contentrewards.com/discover/5d37d3dd-adf3-401f-9c62-24bb54d5087a",
-    "how": "Content Rewards con la cuenta 1 (cr_join)"
-   },
-   "pay": "$1/1K en TikTok, IG y YouTube, min $2 y max $300 por clip; $448 de $1.400 libres, 127 clippers. La de Marvel Rivals (7c1c6e53, $2/1K) casi agotada: $145 (23/11)",
-   "cpm": 1.0,
-   "cpm_max": 2.0,
-   "requirements": "2.000 vistas por clip ($2). Solo Diego jugando GTA 6, con CTA claro a su Twitch",
-   "rules": "Revision de Content Rewards",
-   "ease": 1,
-   "account": 1,
-   "min_views": 2000,
-   "track": [
-    "DiegoLoveless (Twitch)"
-   ],
-   "sources": [
-    "https://contentrewards.com/discover/5d37d3dd-adf3-401f-9c62-24bb54d5087a",
-    "https://www.clyper.io/clipping-programs/diegoloveless"
-   ],
-   "status": "activo, casi agotado (23/11)",
-   "note": "La entrada de sources.json sigue apuntando a Marvel Rivals y apagada",
-   "score": 1.0,
-   "rank": 11
-  },
-  {
-   "rank": 12,
+   "rank": 10,
    "id": "n3on-direct",
    "name": "Programa de clippers de N3on (Discord propio)",
    "lang": "en",
@@ -354,55 +291,28 @@
     "Michael Porter Jr. (Curious Mike)"
    ],
    "sources": [
+    "https://www.clyper.io/clipping-programs/n3on",
     "https://www.tubefilter.com/2026/04/29/n3on-spending-millions-stream-clippers-tiktok-kick/",
     "https://www.businessinsider.com/kick-streamer-spent-over-a-million-dollars-on-clippers-2026-4"
    ],
    "score": 0.9,
-   "status": "activo"
+   "status": "activo segun prensa (abr. 2026) y clyper; sin pagina publica de alta (28/12)"
   },
   {
-   "id": "cn-jasontheween",
-   "name": "JasonTheWeen x Clipping (clipping.net)",
-   "lang": "en",
-   "creators": "JasonTheWeen (Twitch)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://clipping.net/c/jasontheween-x-clipping",
-    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
-   },
-   "pay": "Bote 'Jason' de $7.500 repartido por vistas, hasta el 01/12; 1.464 clippers (23/11)",
-   "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "Sin solicitud. 700.000 vistas combinadas",
-   "rules": "Solo views organicas",
-   "ease": 3,
-   "account": 2,
-   "min_views": 700000,
-   "track": [
-    "JasonTheWeen (Twitch)"
-   ],
-   "sources": [
-    "https://clipping.net/c/jasontheween-x-clipping"
-   ],
-   "status": "activo hasta el 01/12 (16/11)",
-   "score": 0.9,
-   "rank": 13
-  },
-  {
-   "rank": 14,
+   "rank": 11,
    "id": "cr-lacy-reach",
-   "name": "$25,000 Lacy 30 Day Campaign (Reach en Content Rewards)",
+   "name": "$30,000 Lacy Pool Campaign (Reach en Content Rewards)",
    "lang": "en",
    "creators": "Lacy",
    "where": {
     "type": "plataforma",
-    "url": "https://contentrewards.com/discover/4479e5e2-9a00-489e-8b0c-345834f37cc7",
+    "url": "https://contentrewards.com/c/campaigns/9994e5a7-0b76-4ff9-92ee-3d86a9640abf",
     "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Reglas en reachclipping.com/Lacy"
    },
-   "pay": "Bote de $25.000 en Content Rewards ($30.000 en reachclipping.com/Lacy, con $5.000 para X) por vistas aprobadas. Nuevo: '$12,500 LACY GTA VI Marathon Pool' (MVR 750.000, footage desde el 18/11) (23/11)",
+   "pay": "Bote nuevo de $30.000 (lanzado el 23/12) repartido por vistas aprobadas, 1,7K clippers; aparte $5.000 solo para X (f1c7be6e) (28/12)",
    "cpm": 0.3,
    "cpm_max": 1.0,
-   "requirements": "1.000.000 de vistas aprobadas (MVR) para entrar en el reparto. Cualquier video/stream con Lacy como foco; TikTok, Reels, Shorts y X; audiencia >=50% EN nativa; nombre de Lacy en caption/texto y #Lacy; sin logos",
+   "requirements": "1.000.000 de vistas aprobadas (MVR) para entrar en el reparto. Lacy como foco en todo el clip (no solo en el gancho); TikTok, Reels y Shorts; nombre en caption/texto y #Lacy; audiencia >=50% EN nativa; sin logos",
    "rules": "Enviar en <30 min; sin bots ni IA",
    "ease": 3,
    "account": 1,
@@ -412,10 +322,10 @@
    ],
    "sources": [
     "https://reachclipping.com/Lacy",
-    "https://reachclipping.com/LACYGTA",
-    "https://contentrewards.com/discover/4479e5e2-9a00-489e-8b0c-345834f37cc7"
+    "https://contentrewards.com/c/campaigns/9994e5a7-0b76-4ff9-92ee-3d86a9640abf",
+    "https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY"
    ],
-   "status": "activo (23/11)",
+   "status": "activo, ronda nueva (28/12)",
    "score": 0.9
   },
   {
@@ -425,10 +335,10 @@
    "creators": "JasonTheWeen",
    "where": {
     "type": "plataforma",
-    "url": "https://contentrewards.com/discover/0b178e3c-fbd3-4294-8ded-394e3da9c62f",
+    "url": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
     "how": "Content Rewards con la cuenta 1 (cr_join). Reglas en reachclipping.com/JasonTheWeen"
    },
-   "pay": "Bote de $9.000 repartido por vistas aprobadas, pagado al cerrar; 3.106 clippers (23/11)",
+   "pay": "Bote de $9.000 (ronda de diciembre) repartido por vistas aprobadas, pagado al cerrar; 1,2K clippers (28/12)",
    "cpm": 0.3,
    "cpm_max": 1.0,
    "requirements": "700.000 vistas aprobadas (MVR); Jason como foco; nombre en caption/texto y #JasonTheWeen; audiencia >=50% EN nativa; sin logos",
@@ -441,26 +351,26 @@
    ],
    "sources": [
     "https://reachclipping.com/JasonTheWeen",
-    "https://contentrewards.com/discover/0b178e3c-fbd3-4294-8ded-394e3da9c62f"
+    "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33"
    ],
-   "status": "activo, 'Accepting clips' (23/11)",
+   "status": "activo, 'Accepting clips' (28/12)",
    "score": 0.9,
-   "rank": 15
+   "rank": 12
   },
   {
    "id": "cr-core-pool",
-   "name": "$20,000 CORE Pool Campaign (Reach en Content Rewards)",
+   "name": "$30,000 CORE Pool Campaign (Reach en Content Rewards)",
    "lang": "en",
    "creators": "CORE (Marlon, Lacy, JasonTheWeen, Silky, Stable Ronaldo, Adapt)",
    "where": {
     "type": "plataforma",
-    "url": "https://contentrewards.com/discover/2886f500-f062-48dd-a9b4-9de5725f8186",
-    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Reglas en reachclipping.com/CORE"
+    "url": "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Reglas en reachclipping.com/CORE30k"
    },
-   "pay": "Bote de $20.000 por cuota de vistas aprobadas, pagado al cerrar el 30/11; 840 clippers (23/11). Tambien '$25,000 CORE Pool' (da3d9c5c, 1.584 clippers) y '$5,000 CORE YouTube Pool' (MVR 750.000)",
+   "pay": "Bote de $30.000 por cuota de vistas aprobadas, pagado al cerrar el 10/01/2027; 1,8K clippers (28/12)",
    "cpm": 0.3,
    "cpm_max": 1.0,
-   "requirements": "2.000.000 de vistas aprobadas (MVR) para entrar en el reparto. Cualquier video/stream con 2+ miembros de CORE (el YouTube de CORE va al bote de $5K); TikTok, Reels, Shorts y X; audiencia >=50% EN nativa; CORE o nombres de miembros en caption/texto, #CORE + # de cada miembro; solo ingles; sin logos ni collabs. El mismo clip vale tambien para los botes de Lacy y JasonTheWeen",
+   "requirements": "2.000.000 de vistas aprobadas (MVR). Minimo 2 miembros de CORE juntos fisicamente en el mismo clip (montar clips sueltos no cuenta); gancho y clip entero de CORE; CORE o nombres en caption/texto, #CORE + # de cada miembro; audiencia >=50% EN nativa; solo ingles; sin logos, IA ni collabs. El mismo clip vale para las campanas de cada miembro",
    "rules": "Enviar en <30 min; nada negativo ni 'hate farm'; sin bots (un strike = fuera de Reach)",
    "ease": 3,
    "account": 1,
@@ -473,44 +383,16 @@
     "Silky (Twitch)"
    ],
    "sources": [
-    "https://reachclipping.com/CORE",
-    "https://contentrewards.com/discover/2886f500-f062-48dd-a9b4-9de5725f8186",
+    "https://reachclipping.com/CORE30k",
+    "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe",
     "https://www.clyper.io/clipping-programs/silky"
    ],
-   "status": "activo hasta el 30/11 (23/11)",
+   "status": "activo hasta el 10/01/2027 (28/12)",
    "score": 0.9,
-   "rank": 16
+   "rank": 13
   },
   {
-   "id": "cr-silky-reach",
-   "name": "$7,500 Silky Pool Campaign (Reach)",
-   "lang": "en",
-   "creators": "Silky (Twitch, CORE)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://reachclipping.com/Silky",
-    "how": "Content Rewards con la cuenta 1 (cr_join)"
-   },
-   "pay": "Bote de $7.500 repartido por vistas aprobadas (23/11)",
-   "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "250.000 vistas aprobadas (MVR). Solo su maraton de GTA desde el 19/11; Silky como foco; nombre en caption/texto y #Silky; audiencia >=50% EN nativa",
-   "rules": "Reglas de Reach",
-   "ease": 3,
-   "account": 1,
-   "min_views": 250000,
-   "track": [
-    "Silky (Twitch)"
-   ],
-   "sources": [
-    "https://reachclipping.com/Silky"
-   ],
-   "status": "activo (23/11)",
-   "score": 0.9,
-   "rank": 17
-  },
-  {
-   "rank": 18,
+   "rank": 14,
    "id": "cn-sketch",
    "name": "Sketch x Clipping (clipping.net)",
    "lang": "en",
@@ -520,7 +402,7 @@
     "url": "https://clipping.net/c/sketch-x-clipping",
     "how": "Unirse desde clipping.net con Discord (sin solicitud)"
    },
-   "pay": "Bote de $5.000 repartido por vistas, hasta el 30/11; 311 clippers (23/11)",
+   "pay": "Bote de $5.000 repartido por vistas, ahora sin fecha de cierre; 426 clippers (28/12)",
    "cpm": 0.4,
    "cpm_max": 1.0,
    "requirements": "Sin solicitud. 300.000 vistas minimas (bajo de 500.000 el 09/11)",
@@ -534,7 +416,7 @@
    ],
    "note": "Sin fuente en sources.json: no se ha confirmado su canal (twitch.tv/sketch es otro streamer)",
    "score": 0.8,
-   "status": "activo hasta el 30/11 (23/11)"
+   "status": "activo, 1 bounty (28/12)"
   },
   {
    "id": "cn-curry-barker",
@@ -546,7 +428,7 @@
     "url": "https://clipping.net/c/curry-barker-x-clipping",
     "how": "Unirse desde clipping.net con Discord"
    },
-   "pay": "Bounty 'Stokes Twins' $75/100k ($0.75/1K), 193 clippers (23/11)",
+   "pay": "Bounty 'Stokes Twins' $75/100k ($0.75/1K), 358 clippers (28/12)",
    "cpm": 0.75,
    "cpm_max": 0.75,
    "requirements": "100.000 vistas minimas por bounty; brief tras registrarse",
@@ -558,158 +440,72 @@
    "sources": [
     "https://clipping.net/c/curry-barker-x-clipping"
    ],
-   "status": "activo (23/11)",
+   "status": "activo (28/12)",
    "note": "Fuente en YouTube (bloqueado en servidor y Actions)",
    "score": 0.75,
-   "rank": 19
-  },
-  {
-   "id": "cr-jshock-reach",
-   "name": "$3,000 JShock Pool Campaign (Reach en Content Rewards)",
-   "lang": "en",
-   "creators": "JShock (Twitch jshock9nine, YouTube @Jshock9nine)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://contentrewards.com/discover/fb463a98-3b5b-476d-a789-529b4a7120bd",
-    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Reglas en reachclipping.com/JShock"
-   },
-   "pay": "Bote de $3.000 repartido por vistas aprobadas, hasta el 27/11; 278 clippers. La campana de $2.000 a $0.50/1K ya no aparece (23/11)",
-   "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "100.000 vistas aprobadas (MVR). Solo streams de Twitch o videos de YouTube recientes; #JShock; marca de agua 'JShock' obligatoria; audiencia >=50% EN nativa y de nicho parecido; sin logos ni IA",
-   "rules": "Reglas de Reach: sin bots ni IA; nada negativo sobre el",
-   "ease": 2,
-   "account": 1,
-   "min_views": 100000,
-   "track": [
-    "JShock (Twitch)"
-   ],
-   "sources": [
-    "https://reachclipping.com/JShock",
-    "https://contentrewards.com/discover/fb463a98-3b5b-476d-a789-529b4a7120bd",
-    "https://www.clyper.io/clipping-programs/jshock"
-   ],
-   "status": "activo hasta el 27/11 (23/11)",
-   "note": "Fuente en sources.json apagada: el pipeline no superpone marcas de agua (PNG: drive.google.com/file/d/1CKPGXWpXBiG3a2s_d5ZF6wzWU2l-P-h6)",
-   "score": 0.6,
-   "rank": 20
-  },
-  {
-   "rank": 21,
-   "id": "cn-kreekcraft",
-   "name": "Kreekcraft x Clipping (clipping.net)",
-   "lang": "en",
-   "creators": "KreekCraft (YouTube, 17.3M subs, Roblox)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://clipping.net/c/kreekcraft-x-clipping",
-    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
-   },
-   "pay": "Bote 'Kreekcraft' de $15.000 repartido por vistas, hasta el 01/01/2027; 357 clippers (23/11). En CR, 'KreekCraft GTA 6 Clipping' (ClipLaunch, 2eaa14fb) bajo a $0.50/1K y esta Paused con $0 de $6.824",
-   "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "Sin solicitud. 750.000 vistas por bounty para entrar en el reparto; TikTok, Shorts e IG",
-   "rules": "Solo views organicas; reglas en el doc de la campana",
-   "ease": 2,
-   "account": 2,
-   "min_views": 100000,
-   "track": [
-    "KreekCraft (YouTube)"
-   ],
-   "sources": [
-    "https://clipping.net/c/kreekcraft-x-clipping",
-    "https://contentrewards.com/discover/2eaa14fb-6927-4136-897e-b096e0d907d6"
-   ],
-   "score": 0.6,
-   "status": "activo hasta el 01/01/2027 (23/11)"
-  },
-  {
-   "id": "cr-kai-gta-pool",
-   "name": "Kai Cenat - $10,000 GTA 6 Pool Campaign (Clipped & Shipped en Content Rewards)",
-   "lang": "en",
-   "creators": "Kai Cenat (Twitch/YouTube)",
-   "where": {
-    "type": "plataforma",
-    "url": "https://contentrewards.com/discover/1d2bcb00-c904-415f-aa82-f95b96baad86",
-    "how": "Content Rewards con la cuenta 1 (unido el 19/11 desde Brave)"
-   },
-   "pay": "Bote de $10.000 repartido por vistas, pagado al cerrar; 2.468 clippers (23/11, lanzado el 18/11). Organizacion no verificada",
-   "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "Kai jugando GTA 6 como foco (maraton de GTA 6); TikTok, Shorts, Reels y X; reglas en 3 archivos al unirse",
-   "rules": "Revision de Content Rewards",
-   "ease": 2,
-   "account": 1,
-   "min_views": null,
-   "track": [
-    "Kai Cenat (Twitch)"
-   ],
-   "sources": [
-    "https://contentrewards.com/discover/1d2bcb00-c904-415f-aa82-f95b96baad86",
-    "https://www.clyper.io/clipping-programs/kai-cenat"
-   ],
-   "status": "activo (23/11)",
-   "score": 0.6,
-   "rank": 22
+   "rank": 15
   },
   {
    "id": "cr-yourrage-reach",
-   "name": "YourRAGE $7,500 Pool + $5,000 GTA 6 Pool (Reach)",
+   "name": "YourRAGE $10,000 Pool Campaign (Reach en Content Rewards)",
    "lang": "en",
    "creators": "YourRAGE (Twitch yourragegaming)",
    "where": {
     "type": "plataforma",
-    "url": "https://reachclipping.com/YourRAGEPool",
+    "url": "https://contentrewards.com/c/campaigns/0649d617-c731-43ea-a825-5860c7e2b59f",
     "how": "Content Rewards con la cuenta 1 (cr_join)"
    },
-   "pay": "Dos botes: $7.500 (30 dias, cualquier contenido oficial) y $5.000 (solo maraton de GTA 6), repartidos por vistas aprobadas (23/11)",
+   "pay": "Bote nuevo de $10.000 (lanzado el 24/12, hasta el 22/01/2027) repartido por vistas aprobadas; 268 clippers (28/12)",
    "cpm": 0.3,
    "cpm_max": 1.0,
-   "requirements": "250.000 vistas aprobadas (MVR) en cada bote; Rage como foco; nombre en caption/texto y #YourRAGE; audiencia >=50% EN nativa",
-   "rules": "Reglas de Reach",
+   "requirements": "250.000 vistas aprobadas (MVR). Solo contenido oficial de YourRAGE, con el como foco a pantalla completa: sin split screen ni gameplay al lado; #YourRAGE; audiencia >=50% EN nativa; sin logos",
+   "rules": "Enviar en <30 min; sin bots, reposts ni collabs",
    "ease": 2,
    "account": 1,
    "min_views": 250000,
-   "track": [],
-   "sources": [
-    "https://reachclipping.com/YourRAGEPool",
-    "https://reachclipping.com/yourRAGE"
+   "track": [
+    "YourRAGE (Twitch)"
    ],
-   "status": "activo (23/11)",
-   "note": "Sin fuente en sources.json todavia (twitch.tv/yourragegaming)",
+   "sources": [
+    "https://contentrewards.com/c/campaigns/0649d617-c731-43ea-a825-5860c7e2b59f",
+    "https://reachclipping.whop.site/brief/He88OtOXA7F1hy5AtJTq6tB0",
+    "https://reachclipping.com/YourRAGEPool"
+   ],
+   "status": "activo hasta el 22/01/2027 (28/12)",
+   "note": "Fuente anadida el 28/12 (twitch.tv/yourragegaming). Es la barrera mas baja (250K) de los botes de Reach grandes",
    "score": 0.6,
-   "rank": 23
+   "rank": 16
   },
   {
-   "rank": 24,
-   "id": "cn-streamer-u",
-   "name": "Streamer U x Clipping (clipping.net)",
+   "id": "cn-ksi",
+   "name": "KSI x Clipping (clipping.net)",
    "lang": "en",
-   "creators": "Streamer University (evento de Kai Cenat)",
+   "creators": "KSI (YouTube)",
    "where": {
     "type": "plataforma",
-    "url": "https://clipping.net/c/streamer-u-x-clipping",
-    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
+    "url": "https://clipping.net/c/ksi-x-clipping",
+    "how": "Unirse desde clipping.net con Discord"
    },
-   "pay": "$50 por 100k vistas ($0.50/1K), PayPal",
-   "cpm": 0.5,
-   "cpm_max": 0.5,
-   "requirements": "Sin solicitud. 100.000 vistas minimas por bounty; footage de Streamer University",
+   "pay": "1 bounty a $60/100k ($0.60/1K), 257 clippers (28/12, campana del 24/12). Es la que mas clips recibe de la semana",
+   "cpm": 0.6,
+   "cpm_max": 0.6,
+   "requirements": "50.000 vistas por bounty; brief visible tras registrarse",
    "rules": "Solo views organicas",
    "ease": 1,
    "account": 2,
-   "min_views": 100000,
-   "track": [
-    "Kai Cenat (Twitch)"
-   ],
+   "min_views": 50000,
+   "track": [],
    "sources": [
-    "https://clipping.net/c/streamer-u-x-clipping"
+    "https://clipping.net/c/ksi-x-clipping",
+    "https://clipping.net/c/discover"
    ],
-   "status": "'Paused' con 1 bounty a $50/100k, 99 clippers (23/11)",
-   "score": 0.5
+   "status": "activo (28/12)",
+   "note": "Sin fuente en sources.json: no se sabe que video cubre el bounty y KSI publica en YouTube (bloqueado en servidor y Actions)",
+   "score": 0.6,
+   "rank": 17
   },
   {
-   "rank": 25,
+   "rank": 18,
    "id": "cn-kick-hispano",
    "name": "Kick Hispano (clipping.net)",
    "lang": "es",
@@ -719,7 +515,7 @@
     "url": "https://clipping.net/c/kick-hispano",
     "how": "Unirse desde clipping.net (sin solicitud)"
    },
-   "pay": "Bote de $75.000 repartido por cuota de vistas, USDT; vuelve a 'Accepting clips' pero solo por invitacion, 81 clippers (23/11)",
+   "pay": "Bote de $75.000 repartido por cuota de vistas, USDT; reabierto el 13/12, solo por invitacion, 82 clippers (28/12)",
    "cpm": 0.4,
    "cpm_max": 1.0,
    "requirements": "Solicitud de acceso en clipping.net (invite-only). 1.000.000 de vistas combinadas para entrar en el reparto",
@@ -738,33 +534,502 @@
    ],
    "score": 0.4,
    "who": "los streamers hispanos de Kick (Westcol, Spreen, elZeein, Juansguarnizo)",
-   "status": "activo, invite-only (23/11)"
+   "status": "activo, invite-only (28/12)"
   },
   {
-   "rank": 26,
-   "id": "cn-plaqueboymax",
-   "name": "PlaqueBoyMax x Clipping (clipping.net)",
+   "id": "cr-yugi-reach",
+   "name": "Yugi $3,000 Pool Campaign (Reach en Content Rewards)",
    "lang": "en",
-   "creators": "PlaqueBoyMax",
+   "creators": "Yugi (Twitch yugi2x)",
    "where": {
     "type": "plataforma",
-    "url": "https://clipping.net/c/plaqueboymax-x-clipping",
-    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
+    "url": "https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido)"
    },
-   "pay": "Bote 'Pbm' de $4.000 repartido por vistas, hasta el 01/12; 1.541 clippers (23/11)",
+   "pay": "Bote de $3.000 repartido por vistas aprobadas; 215 clippers (28/12)",
    "cpm": 0.3,
-   "cpm_max": 1.0,
-   "requirements": "Sin solicitud. 650.000 vistas por bounty. La ficha anterior exigia marca de agua PBM bien visible (no tenemos el logo): revisar al entrar",
-   "rules": "Sin otros logos; marca de agua PBM ni escondida ni diminuta. Streams de musica: riesgo de copyright",
+   "cpm_max": 0.3,
+   "requirements": "250.000 vistas aprobadas (MVR); Yugi como foco; #Yugi2x; audiencia >=50% EN nativa",
+   "rules": "Reglas de Reach: enviar en <30 min; sin bots, reposts, collabs, IA ni logos",
    "ease": 1,
-   "account": 2,
-   "min_views": 650000,
+   "account": 1,
+   "min_views": 250000,
    "track": [],
    "sources": [
-    "https://clipping.net/c/plaqueboymax-x-clipping"
+    "https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d",
+    "https://reachclipping.com/Yugi"
    ],
+   "status": "activo; cierra el 04/01 segun Content Rewards y el 16/01 segun Reach (28/12)",
+   "note": "Sin fuente en sources.json: bote pequeno para 250K vistas",
    "score": 0.3,
-   "status": "activo hasta el 01/12 (23/11)"
+   "rank": 19
+  },
+  {
+   "rank": 20,
+   "id": "clavicular-clipmaxer",
+   "name": "Clavicular (Clip Maxer, Discord)",
+   "lang": "en",
+   "creators": "Clavicular",
+   "where": {
+    "type": "discord",
+    "url": "https://www.clipmaxer.com/",
+    "how": "Discord de Clip Maxer, vincular la cuenta"
+   },
+   "pay": "Bajo a $0.09/1K (USDT); bote de $100.000 con $51.347 libres (clipmaxer.com 28/12)",
+   "cpm": 0.09,
+   "cpm_max": 0.09,
+   "requirements": "Para entrar: 500+ seguidores y 500K vistas en 30 dias, o pagina dedicada a Clavicular. 250.000 vistas totales para cobrar; 3.000 minimas por clip, maximo 4,9M ($440); engagement >=1%; solo desde su college tour; captions en ingles",
+   "rules": "'Clavicular' en el texto en pantalla y #clavicular; sin logos ni marcas de agua",
+   "ease": 1,
+   "account": null,
+   "min_views": 250000,
+   "track": [],
+   "sources": [
+    "https://www.clipmaxer.com/"
+   ],
+   "score": 0.09,
+   "status": "activo pero pago muy bajo (28/12)"
+  },
+  {
+   "id": "cr-sypherpk-reach",
+   "name": "SypherPK $7,500 Clipping Campaign (Reach en Content Rewards)",
+   "lang": "en",
+   "creators": "SypherPK, Replays y Maddynf (Twitch)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f",
+    "how": "Content Rewards con la cuenta 1 (unido el 19/11 desde Brave; enviar requiere CR_STATE valido). Reglas en reachclipping.com/SypherPK"
+   },
+   "pay": "$2/1K, min $20 y max $500 por clip; Paused con $0 de $7.500 libres, 47 clippers (28/12)",
+   "cpm": 2.0,
+   "cpm_max": 2.0,
+   "requirements": "10.000 vistas minimas por clip ($20). Solo los VODs del stream del 15/11 de Sypher, Replays o Maddynf (timestamps en Resources, visibles al unirse), con los 3 jugando juntos como foco; #SypherPK; audiencia >=50% EN nativa y nicho parecido",
+   "rules": "Reglas de Reach: sin bots, reposts ni collabs; nada negativo",
+   "ease": 0,
+   "account": 1,
+   "min_views": 10000,
+   "track": [
+    "SypherPK (Twitch)"
+   ],
+   "sources": [
+    "https://reachclipping.com/SypherPK",
+    "https://contentrewards.com/discover/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f",
+    "https://www.clyper.io/clipping-programs/sypherpk"
+   ],
+   "status": "agotado: Paused con $0 (28/12); reachclipping.com aun la lista como Live",
+   "note": "La fuente fijada (VOD 2929935152, 45:50 en adelante) si era la correcta segun Resources",
+   "score": 0.0,
+   "rank": 21
+  },
+  {
+   "id": "cr-marlon-reach",
+   "name": "$5,000 Marlon Clipping Campaign, ronda 2 (Reach en Content Rewards)",
+   "lang": "en",
+   "creators": "Marlon (CORE; Twitch)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/e32128fa-fba4-4b01-bebc-f167ed68d1ea",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido, caducado a 16/11). Reglas en reachclipping.com/Marlon (contrasena en la ficha)"
+   },
+   "pay": "Ronda 2 ($2.50/1K) y ronda 1 ($3/1K): Paused con $0 de $5.000 (28/12)",
+   "cpm": 2.5,
+   "cpm_max": 2.5,
+   "requirements": "10.000 vistas minimas por clip (min $25 a $2.50/1K); solo TikTok e Instagram; 1 requisito y 3 archivos ocultos hasta unirse. Ronda 1: solo footage del viaje de Marlon",
+   "rules": "Reglas de Reach: enviar en <30 min, sin bots ni IA (un strike = fuera de todas las campanas de Reach)",
+   "ease": 0,
+   "account": 1,
+   "min_views": 10000,
+   "track": [
+    "Marlon (Twitch)"
+   ],
+   "sources": [
+    "https://contentrewards.com/discover/e32128fa-fba4-4b01-bebc-f167ed68d1ea",
+    "https://contentrewards.com/discover/6a478a78-d3fe-4e07-80fc-4bde2fd215aa",
+    "https://reachclipping.com/Marlon"
+   ],
+   "status": "agotado: las dos rondas en Paused con $0 (28/12)",
+   "score": 0.0,
+   "rank": 22
+  },
+  {
+   "rank": 23,
+   "id": "cn-clix-lacy-tapcap",
+   "name": "Clix & Lacy - TapCap (clipping.net)",
+   "lang": "en",
+   "creators": "Clix y Lacy (segmentos de la marca TapCap)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://clipping.net/c/clix-lacy-tapcap-x-clipping",
+    "how": "Unirse desde clipping.net con Discord"
+   },
+   "pay": "Sin bounties abiertos, 276 clippers (28/12). Queda '$10,000 TapCaps' de Reach en CR: $0.70/1K, $2.835 libres, min 10.000 vistas",
+   "cpm": 1.1,
+   "cpm_max": 1.1,
+   "requirements": "Sin solicitud. 100.000 vistas combinadas entre bounties; solo los segmentos de marca (Gamestop/TapCap). La campana TapCap de Reach ($1.35/1K) exige video 100% IA: no encaja",
+   "rules": "Reglas de marca en Google Docs de la campana",
+   "ease": 0,
+   "account": 2,
+   "min_views": 100000,
+   "track": [],
+   "sources": [
+    "https://clipping.net/c/clix-lacy-tapcap-x-clipping"
+   ],
+   "score": 0.0,
+   "status": "sin bounties abiertos (28/12)"
+  },
+  {
+   "id": "cr-ishowspeed-expedia-nov",
+   "name": "$8,000 Expedia x IShowSpeed Campaign, stream 06/11 (Reach en Content Rewards)",
+   "lang": "en",
+   "creators": "IShowSpeed (YouTube)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/afeca1a0-f44c-46ad-8194-09d62b56589e",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Footage en los 3 archivos de la campana (visibles al unirse)"
+   },
+   "pay": "$1/1K, min $10 y max $500 por clip; en pausa con $7.158 de $8.000 sin gastar, 28 clippers (28/12)",
+   "cpm": 1.0,
+   "cpm_max": 1.0,
+   "requirements": "10.000 vistas minimas por clip (min $10). Solo el stream de IShowSpeed del 06/11/2026, desde 2:46:29 hasta el final; otro footage = rechazo. Speed como foco, #IShowSpeed #Expedia, sin otros logos, cuentas de nicho streamer/viajes",
+   "rules": "Reglas de Reach: enviar en <30 min, sin bots ni IA (un strike = fuera de Reach)",
+   "ease": 0,
+   "account": 1,
+   "min_views": 10000,
+   "track": [],
+   "sources": [
+    "https://contentrewards.com/discover/afeca1a0-f44c-46ad-8194-09d62b56589e"
+   ],
+   "status": "en pausa desde el 15/12 (28/12): no acepta clips",
+   "note": "Fuente en YouTube (bloqueado en servidor y Actions). VOD candidato sin confirmar: youtube.com/watch?v=Kyv61l2vF6M (3:04:11, el mas reciente de /streams)",
+   "score": 0.0,
+   "rank": 24
+  },
+  {
+   "id": "cn-daph",
+   "name": "Daph x Clipping (clipping.net)",
+   "lang": "en",
+   "creators": "39daph (Twitch, Streamers & IRL)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://clipping.net/c/daph-x-clipping",
+    "how": "Entrar en clipping.net con Discord y unirse"
+   },
+   "pay": "En pausa, sin bounties, 97 clippers (28/12). Antes $100/100k",
+   "cpm": 1.0,
+   "cpm_max": 1.0,
+   "requirements": "50.000 vistas minimas por bounty; brief visible solo tras registrarse",
+   "rules": "Solo views organicas; reglas del bounty dentro de la campana",
+   "ease": 0,
+   "account": 2,
+   "min_views": 50000,
+   "track": [
+    "39daph (Twitch)"
+   ],
+   "sources": [
+    "https://clipping.net/c/daph-x-clipping",
+    "https://clipping.net/sitemap.xml"
+   ],
+   "status": "en pausa, 0 bounties (28/12)",
+   "note": "Humor negro/edgy: evitar clips de violencia o insultos (riesgo en TikTok)",
+   "score": 0.0,
+   "rank": 25
+  },
+  {
+   "id": "cr-dasgasd3m-ruckus",
+   "name": "Dasgasd3m x RUCKUS | GTA 6 (Content Rewards)",
+   "lang": "en",
+   "creators": "Dasgasd3m (Kick)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/051002dd-5c46-43d0-a446-43f2957ba3a9",
+    "how": "Content Rewards con la cuenta 1 (unido el 19/11 desde Brave)"
+   },
+   "pay": "$2/1K en TikTok y Shorts, min $20 y max $150 por clip; quedan $20 de $1.000, 5.948 clippers (28/12)",
+   "cpm": 2.0,
+   "cpm_max": 2.0,
+   "requirements": "10.000 vistas por clip ($20). Momentos de GTA 6 de Dom; pide cuentas especificas de GTA 6; 1 requisito oculto hasta unirse",
+   "rules": "Revision de Content Rewards; organizacion no verificada",
+   "ease": 0,
+   "account": 1,
+   "min_views": 10000,
+   "track": [
+    "Dasgasd3m (Kick)"
+   ],
+   "sources": [
+    "https://contentrewards.com/discover/051002dd-5c46-43d0-a446-43f2957ba3a9",
+    "https://www.clyper.io/clipping-programs/dasgasd3m"
+   ],
+   "status": "agotado de hecho: $20 libres = 1 clip minimo (28/12). Cobrar exige estar en el Discord de RUCKUS",
+   "score": 0.0,
+   "rank": 26
+  },
+  {
+   "rank": 27,
+   "id": "cr-clix-reach",
+   "name": "$5,000 Clix Pool Campaign [November] (Reach en Content Rewards)",
+   "lang": "en",
+   "creators": "Clix",
+   "where": {
+    "type": "plataforma",
+    "url": "https://reachclipping.com/Clix",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). El id de la campana de noviembre no sale en la lista publica: sacarlo del cr_scan logueado"
+   },
+   "pay": "Cerradas: bote de noviembre, bote GTA VI, Clix x JBL, Clixmas x JBL y Clixmas x Buffalo Wild Wings ($1.25/1K, $0 de $5.000) (28/12)",
+   "cpm": 0.3,
+   "cpm_max": 1.0,
+   "requirements": "500.000 vistas minimas en total; solo footage de 2026; nombre de Clix en caption o texto y #Clix; audiencia >=50% EN nativa",
+   "rules": "Nada negativo sobre el, nada generado por IA, sin logos, sin reposts ni collabs. Un strike te saca de todas las campanas de Reach",
+   "ease": 0,
+   "account": 1,
+   "min_views": 500000,
+   "track": [
+    "Clix (Twitch)",
+    "Clix x Yeat (Twitch)"
+   ],
+   "sources": [
+    "https://contentrewards.com/c/campaigns/78632a7e-a207-495a-aeae-aecaad4fa3c3",
+    "https://reachclipping.com/ClixBWW",
+    "https://reachclipping.com/Clix",
+    "https://reachclipping.com/ClixGTA",
+    "https://reachclipping.com/ClixMiami",
+    "https://contentrewards.com/discover/20141a1a-3147-40a6-87b7-c30525962093"
+   ],
+   "score": 0.0,
+   "status": "terminado: ninguna campana de Clix abierta (28/12)",
+   "note": "Reach relanza campanas de Clix casi cada mes: volver a mirar en enero"
+  },
+  {
+   "id": "cr-asianjeff-reach",
+   "name": "$2,500 AsianJeff Clipping Campaign (Reach)",
+   "lang": "en",
+   "creators": "AsianJeff (Twitch)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://reachclipping.com/AsianJeff",
+    "how": "Content Rewards con la cuenta 1 (cr_join; id no esta en la lista publica)"
+   },
+   "pay": "$1/1K, presupuesto $2.500: terminada (28/12)",
+   "cpm": 1.0,
+   "cpm_max": 1.0,
+   "requirements": "10.000 vistas por clip. Solo su partida de GTA 6 desde el 19/11; AsianJeff como foco; #AsianJeff; audiencia >=50% EN nativa; sin logos ni hate farming",
+   "rules": "Reglas de Reach",
+   "ease": 0,
+   "account": 1,
+   "min_views": 10000,
+   "track": [],
+   "sources": [
+    "https://reachclipping.com/AsianJeff",
+    "https://reachclipping.com/campaigns"
+   ],
+   "status": "terminado (28/12)",
+   "note": "",
+   "score": 0.0,
+   "rank": 28
+  },
+  {
+   "id": "cr-diegoloveless-gta6",
+   "name": "DiegoLoveless GTA 6 Clipping (ClipLaunch en Content Rewards)",
+   "lang": "en",
+   "creators": "DiegoLoveless (Twitch)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/5d37d3dd-adf3-401f-9c62-24bb54d5087a",
+    "how": "Content Rewards con la cuenta 1 (cr_join)"
+   },
+   "pay": "$1/1K: Paused con $0 de $1.400, 154 clippers (28/12)",
+   "cpm": 1.0,
+   "cpm_max": 2.0,
+   "requirements": "2.000 vistas por clip ($2). Solo Diego jugando GTA 6, con CTA claro a su Twitch",
+   "rules": "Revision de Content Rewards",
+   "ease": 0,
+   "account": 1,
+   "min_views": 2000,
+   "track": [
+    "DiegoLoveless (Twitch)"
+   ],
+   "sources": [
+    "https://contentrewards.com/discover/5d37d3dd-adf3-401f-9c62-24bb54d5087a",
+    "https://www.clyper.io/clipping-programs/diegoloveless"
+   ],
+   "status": "agotado: Paused con $0 (28/12)",
+   "note": "La entrada de sources.json sigue apuntando a Marvel Rivals y apagada",
+   "score": 0.0,
+   "rank": 29
+  },
+  {
+   "id": "cn-jasontheween",
+   "name": "JasonTheWeen x Clipping (clipping.net)",
+   "lang": "en",
+   "creators": "JasonTheWeen (Twitch)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://clipping.net/c/jasontheween-x-clipping",
+    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
+   },
+   "pay": "Sin bounties abiertos, 1.501 clippers (28/12)",
+   "cpm": 0.3,
+   "cpm_max": 1.0,
+   "requirements": "Sin solicitud. 700.000 vistas combinadas",
+   "rules": "Solo views organicas",
+   "ease": 0,
+   "account": 2,
+   "min_views": 700000,
+   "track": [
+    "JasonTheWeen (Twitch)"
+   ],
+   "sources": [
+    "https://clipping.net/c/jasontheween-x-clipping"
+   ],
+   "status": "sin bounties abiertos (28/12); para Jason queda cr-jason-reach",
+   "score": 0.0,
+   "rank": 30
+  },
+  {
+   "id": "cr-silky-reach",
+   "name": "$7,500 Silky Pool Campaign (Reach)",
+   "lang": "en",
+   "creators": "Silky (Twitch, CORE)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://reachclipping.com/Silky",
+    "how": "Content Rewards con la cuenta 1 (cr_join)"
+   },
+   "pay": "Bote de $7.500: terminado (28/12)",
+   "cpm": 0.3,
+   "cpm_max": 1.0,
+   "requirements": "250.000 vistas aprobadas (MVR). Solo su maraton de GTA desde el 19/11; Silky como foco; nombre en caption/texto y #Silky; audiencia >=50% EN nativa",
+   "rules": "Reglas de Reach",
+   "ease": 0,
+   "account": 1,
+   "min_views": 250000,
+   "track": [
+    "Silky (Twitch)"
+   ],
+   "sources": [
+    "https://reachclipping.com/Silky"
+   ],
+   "status": "terminado (28/12); Silky sigue contando para cr-core-pool",
+   "score": 0.0,
+   "rank": 31
+  },
+  {
+   "id": "cr-jshock-reach",
+   "name": "$3,000 JShock Pool Campaign (Reach en Content Rewards)",
+   "lang": "en",
+   "creators": "JShock (Twitch jshock9nine, YouTube @Jshock9nine)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/fb463a98-3b5b-476d-a789-529b4a7120bd",
+    "how": "Content Rewards con la cuenta 1 (cr_join; requiere CR_STATE valido). Reglas en reachclipping.com/JShock"
+   },
+   "pay": "Bote de $3.000: terminado (28/12)",
+   "cpm": 0.3,
+   "cpm_max": 1.0,
+   "requirements": "100.000 vistas aprobadas (MVR). Solo streams de Twitch o videos de YouTube recientes; #JShock; marca de agua 'JShock' obligatoria; audiencia >=50% EN nativa y de nicho parecido; sin logos ni IA",
+   "rules": "Reglas de Reach: sin bots ni IA; nada negativo sobre el",
+   "ease": 0,
+   "account": 1,
+   "min_views": 100000,
+   "track": [
+    "JShock (Twitch)"
+   ],
+   "sources": [
+    "https://reachclipping.com/JShock",
+    "https://contentrewards.com/discover/fb463a98-3b5b-476d-a789-529b4a7120bd",
+    "https://www.clyper.io/clipping-programs/jshock"
+   ],
+   "status": "terminado (28/12)",
+   "note": "Fuente en sources.json apagada: el pipeline no superpone marcas de agua (PNG: drive.google.com/file/d/1CKPGXWpXBiG3a2s_d5ZF6wzWU2l-P-h6)",
+   "score": 0.0,
+   "rank": 32
+  },
+  {
+   "rank": 33,
+   "id": "cn-kreekcraft",
+   "name": "Kreekcraft x Clipping (clipping.net)",
+   "lang": "en",
+   "creators": "KreekCraft (YouTube, 17.3M subs, Roblox)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://clipping.net/c/kreekcraft-x-clipping",
+    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
+   },
+   "pay": "Marcada 'Inactive' (28/12): el bote de $15.000 ya no acepta clips. En CR, 'KreekCraft GTA 6' (2eaa14fb) sigue Paused con $0",
+   "cpm": 0.3,
+   "cpm_max": 1.0,
+   "requirements": "Sin solicitud. 750.000 vistas por bounty para entrar en el reparto; TikTok, Shorts e IG",
+   "rules": "Solo views organicas; reglas en el doc de la campana",
+   "ease": 0,
+   "account": 2,
+   "min_views": 100000,
+   "track": [
+    "KreekCraft (YouTube)"
+   ],
+   "sources": [
+    "https://clipping.net/c/kreekcraft-x-clipping",
+    "https://contentrewards.com/discover/2eaa14fb-6927-4136-897e-b096e0d907d6"
+   ],
+   "score": 0.0,
+   "status": "inactivo (28/12), aunque anunciaba cierre el 01/01/2027"
+  },
+  {
+   "id": "cr-kai-gta-pool",
+   "name": "Kai Cenat - $10,000 GTA 6 Pool Campaign (Clipped & Shipped en Content Rewards)",
+   "lang": "en",
+   "creators": "Kai Cenat (Twitch/YouTube)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://contentrewards.com/discover/1d2bcb00-c904-415f-aa82-f95b96baad86",
+    "how": "Content Rewards con la cuenta 1 (unido el 19/11 desde Brave)"
+   },
+   "pay": "Bote de $10.000: cerrado a nuevos clips el 24/11/2026; 6.014 clippers (articulo de Content Rewards)",
+   "cpm": 0.3,
+   "cpm_max": 1.0,
+   "requirements": "Kai jugando GTA 6 como foco (maraton de GTA 6); TikTok, Shorts, Reels y X; reglas en 3 archivos al unirse",
+   "rules": "Revision de Content Rewards",
+   "ease": 0,
+   "account": 1,
+   "min_views": 750000,
+   "track": [
+    "Kai Cenat (Twitch)"
+   ],
+   "sources": [
+    "https://contentrewards.com/articles/kai-cenat-clipping-campaign",
+    "https://contentrewards.com/discover/1d2bcb00-c904-415f-aa82-f95b96baad86",
+    "https://www.clyper.io/clipping-programs/kai-cenat"
+   ],
+   "status": "cerrado desde el 24/11 (comprobado 28/12)",
+   "score": 0.0,
+   "rank": 34,
+   "note": "Los clips de Kai publicados despues del 24/11 no cobran: solo hacen crecer la cuenta 1"
+  },
+  {
+   "rank": 35,
+   "id": "cn-streamer-u",
+   "name": "Streamer U x Clipping (clipping.net)",
+   "lang": "en",
+   "creators": "Streamer University (evento de Kai Cenat)",
+   "where": {
+    "type": "plataforma",
+    "url": "https://clipping.net/c/streamer-u-x-clipping",
+    "how": "Unirse desde clipping.net con Discord (sin solicitud)"
+   },
+   "pay": "$50 por 100k vistas ($0.50/1K), PayPal",
+   "cpm": 0.5,
+   "cpm_max": 0.5,
+   "requirements": "Sin solicitud. 100.000 vistas minimas por bounty; footage de Streamer University",
+   "rules": "Solo views organicas",
+   "ease": 0,
+   "account": 2,
+   "min_views": 100000,
+   "track": [
+    "Kai Cenat (Twitch)"
+   ],
+   "sources": [
+    "https://clipping.net/c/streamer-u-x-clipping"
+   ],
+   "status": "'Paused' con 1 bounty a $50/100k, 98 clippers (28/12)",
+   "score": 0.0
   },
   {
    "id": "cr-duke-dennis-danesh",
@@ -790,9 +1055,9 @@
     "https://www.clyper.io/clipping-programs/duke-dennis"
    ],
    "note": "Fuente en YouTube (bloqueado en servidor y Actions); entradas en sources.json apagadas. Presupuesto casi agotado",
-   "status": "agotado: Paused con $0 libres (23/11)",
+   "status": "agotado: Paused con $0 libres (28/12)",
    "score": 0.0,
-   "rank": 27
+   "rank": 36
   },
   {
    "id": "cn-preme",
@@ -804,7 +1069,7 @@
     "url": "https://clipping.net/c/preme-x-clipping",
     "how": "Unirse desde clipping.net con Discord (sin solicitud)"
    },
-   "pay": "Sin bounties abiertos, 176 clippers (23/11). En CR: 'PREME TAKES OVER AREA 29' $1/1K con $38 de $2.000 libres; 'PREME X DRAKE' en pausa",
+   "pay": "Marcada 'Inactive' (28/12)",
    "cpm": 0.5,
    "cpm_max": 0.5,
    "requirements": "Sin solicitud. 100.000 vistas minimas",
@@ -816,13 +1081,13 @@
    "sources": [
     "https://clipping.net/c/preme-x-clipping"
    ],
-   "status": "sin bounties abiertos (23/11)",
-   "note": "Sin fuente en sources.json: streams de club/fiesta, poco encaje y pago bajo. En Content Rewards: 'PREME X DRAKE' $0.50/1K ($982 de $1.000 libres) y 'PREME TAKES OVER AREA 29' $1/1K ($395 libres) (16/11)",
+   "status": "inactivo (28/12)",
+   "note": "Streams de club/fiesta, poco encaje y pago bajo",
    "score": 0.0,
-   "rank": 28
+   "rank": 37
   },
   {
-   "rank": 29,
+   "rank": 38,
    "id": "vyro-speed-vegas",
    "name": "SPEED VEGAS (IShowSpeed en Vyro)",
    "lang": "en",
@@ -846,7 +1111,7 @@
     "https://vyro.com/campaigns/speed-vegas-lC81wXFS"
    ],
    "score": 0.0,
-   "status": "cerrado: la ficha de Vyro da 404 (23/11)"
+   "status": "cerrado: la ficha de Vyro da 404 (28/12)"
   },
   {
    "id": "cn-n3on",
@@ -858,7 +1123,7 @@
     "url": "https://clipping.net/c/n3on-x-clipping",
     "how": "Entrar en clipping.net con Discord y unirse (sin solicitud)"
    },
-   "pay": "Sin bounties abiertos, 105 clippers (23/11). Antes: bounty 'lizzo' $150/100k",
+   "pay": "Sin bounties abiertos, 103 clippers (28/12). Antes: bounty 'lizzo' $150/100k",
    "cpm": 1.5,
    "cpm_max": 1.5,
    "requirements": "Sin solicitud. 50.000 vistas minimas; bounty 'lizzo' = segmentos de N3on con Lizzo (reglas dentro de la campana)",
@@ -873,12 +1138,12 @@
     "https://clipping.net/c/n3on-x-clipping",
     "https://clipping.net/sitemap.xml"
    ],
-   "status": "sin bounties abiertos (23/11)",
+   "status": "sin bounties abiertos (28/12)",
    "score": 0.0,
-   "rank": 30
+   "rank": 39
   },
   {
-   "rank": 31,
+   "rank": 40,
    "id": "cr-ishowspeed-expedia",
    "name": "IShowSpeed x Expedia, stream 14/10 (Reach en Content Rewards)",
    "lang": "en",
@@ -902,7 +1167,7 @@
     "https://clippingalpha.com/campaigns/ishowspeed/expedia"
    ],
    "score": 0.0,
-   "status": "terminado: 'ended 26 Oct, budget used'. Hay una campana nueva de Expedia (cr-ishowspeed-expedia-nov)"
+   "status": "terminado (28/12); la segunda campana de Expedia tambien esta en pausa"
   },
   {
    "id": "cn-marlon",
@@ -914,7 +1179,7 @@
     "url": "https://clipping.net/c/marlon-x-clipping",
     "how": "Unirse desde clipping.net con Discord (sin solicitud)"
    },
-   "pay": "Sin bounties abiertos, 87 clippers (23/11)",
+   "pay": "Marcada 'Inactive' (28/12)",
    "cpm": 1.0,
    "cpm_max": 1.0,
    "requirements": "Sin solicitud. 100.000 vistas minimas; bounty de marca (Izze): solo esos segmentos",
@@ -928,9 +1193,9 @@
    "sources": [
     "https://clipping.net/c/marlon-x-clipping"
    ],
-   "status": "sin bounties abiertos (23/11); para Marlon queda cr-marlon-reach (casi agotada)",
+   "status": "inactivo (28/12)",
    "score": 0.0,
-   "rank": 32
+   "rank": 41
   },
   {
    "id": "cr-core-shibuya",
@@ -954,13 +1219,13 @@
    "sources": [
     "https://contentrewards.com/discover/432f45b8-ed16-4cc6-95d7-1655e6c7806a"
    ],
-   "status": "agotado: Paused con $0 libres, 19,1M vistas (23/11)",
+   "status": "agotado: Paused con $0 libres (28/12)",
    "note": "Fuente de YouTube: bloqueada en el servidor y en Actions, solo via prefetch",
    "score": 0.0,
-   "rank": 33
+   "rank": 42
   },
   {
-   "rank": 34,
+   "rank": 43,
    "id": "cn-full-squad-gaming",
    "name": "Full Squad Gaming x Clipping (clipping.net)",
    "lang": "en",
@@ -970,7 +1235,7 @@
     "url": "https://clipping.net/c/full-squad-gaming-x-clipping",
     "how": "Unirse desde clipping.net con Discord (sin solicitud)"
    },
-   "pay": "Campana en pausa sin bounties (16/11). Antes $75/100k",
+   "pay": "Marcada 'Inactive' (28/12). Antes $75/100k",
    "cpm": 0.75,
    "cpm_max": 0.75,
    "requirements": "Sin solicitud. 50.000 vistas minimas por bounty",
@@ -982,12 +1247,12 @@
    "sources": [
     "https://clipping.net/c/full-squad-gaming-x-clipping"
    ],
-   "status": "en pausa, 0 bounties, 86 clippers (23/11)",
+   "status": "inactivo (28/12)",
    "note": "Sin fuente en sources.json: es YouTube (solo via prefetch del PC) y no se sabe que canal/video cubre el bounty",
    "score": 0.0
   },
   {
-   "rank": 35,
+   "rank": 44,
    "id": "cn-lacy",
    "name": "Lacy x Clipping (Discord de Lacy = clipping.net)",
    "lang": "en",
@@ -1013,11 +1278,11 @@
     "https://reelshift.app/streamers/lacy"
    ],
    "score": 0.0,
-   "status": "inactivo (23/11)",
+   "status": "inactivo (28/12)",
    "note": "Para Lacy queda el bote de Reach (cr-lacy-reach)"
   },
   {
-   "rank": 36,
+   "rank": 45,
    "id": "cn-trainwreckstv",
    "name": "Trainwreckstv Clipping (clipping.net)",
    "lang": "en",
@@ -1027,7 +1292,7 @@
     "url": "https://clipping.net/c/trainwreckstv-clipping",
     "how": "Igual que Kick Clipping: unirse desde clipping.net"
    },
-   "pay": "En pausa desde el 01/04, sin bounties, invite-only (16/11). Antes $50/100k",
+   "pay": "Marcada 'Inactive' (28/12). Antes $50/100k",
    "cpm": 0.5,
    "cpm_max": 0.5,
    "requirements": "Sin solicitud. 100.000 vistas por bounty antes de cobrar",
@@ -1040,10 +1305,10 @@
     "https://clipping.net/c/trainwreckstv-clipping"
    ],
    "score": 0.0,
-   "status": "en pausa e invite-only, 205 clippers (23/11)"
+   "status": "inactivo (28/12)"
   },
   {
-   "rank": 37,
+   "rank": 46,
    "id": "cn-logan-paul-impaulsive",
    "name": "Logan Paul / Impaulsive x Clipping (clipping.net)",
    "lang": "en",
@@ -1053,7 +1318,7 @@
     "url": "https://clipping.net/c/impaulsive-x-clipping",
     "how": "Unirse desde clipping.net con Discord (sin solicitud)"
    },
-   "pay": "Logan Paul (desde 27/04) e Impaulsive (desde 11/05) en pausa, 0 bounties (16/11)",
+   "pay": "Logan Paul en pausa sin bounties; Impaulsive no sale en la lista de campanas vivas (28/12)",
    "cpm": 0.5,
    "cpm_max": 0.5,
    "requirements": "Sin solicitud. 100.000 vistas minimas por bounty; solo los segmentos del bounty",
@@ -1066,38 +1331,11 @@
     "https://clipping.net/c/logan-paul-x-clipping",
     "https://clipping.net/c/impaulsive-x-clipping"
    ],
-   "status": "en pausa, 0 bounties (23/11)",
+   "status": "en pausa (28/12)",
    "score": 0.0
   },
   {
-   "rank": 38,
-   "id": "clavicular-clipmaxer",
-   "name": "Clavicular (Clip Maxer, Discord)",
-   "lang": "en",
-   "creators": "Clavicular",
-   "where": {
-    "type": "discord",
-    "url": "https://www.clipmaxer.com/",
-    "how": "Discord de Clip Maxer, vincular la cuenta"
-   },
-   "pay": "$0.25/1K (USDT); bote de $50.000 con $0 libres (clipmaxer.com 23/11)",
-   "cpm": 0.25,
-   "cpm_max": 0.25,
-   "requirements": "250.000 vistas totales para cobrar; 3.000 vistas minimas por clip, maximo 2M ($500); captions en ingles",
-   "rules": "'Clavicular' en el texto en pantalla y #clavicular; sin logos ni marcas de agua",
-   "ease": 0,
-   "account": null,
-   "min_views": 500000,
-   "track": [],
-   "sources": [
-    "https://www.clipmaxer.com/"
-   ],
-   "score": 0.0,
-   "status": "agotado: bote de $50.000 con $0 (23/11)",
-   "note": "Alternativa: 'Clavicular Dedicated Clipping' en Content Rewards, $1/1K, $9K de $17.5K libres (02/11), solo TikTok/IG, >=40% audiencia US y pagina dedicada"
-  },
-  {
-   "rank": 39,
+   "rank": 47,
    "id": "cr-kai-cenat-reach",
    "name": "$10,000 Kai Cenat Campaign (Reach en Content Rewards)",
    "lang": "en",
@@ -1114,7 +1352,7 @@
    "rules": "Enviar en <30 min; sin bots ni IA (un strike = fuera de todas las campanas de Reach)",
    "ease": 0,
    "account": 1,
-   "min_views": null,
+   "min_views": 350000,
    "track": [
     "Kai Cenat (Twitch)"
    ],
@@ -1122,7 +1360,7 @@
     "https://contentrewards.com/discover/44a3ffcb-d4a1-492b-94a4-704919950246",
     "https://reachclipping.com/KaiCenat"
    ],
-   "status": "terminado: 'Campaign Ended' (23/11). Para Kai queda cr-kai-gta-pool",
+   "status": "terminado el 31/10 (28/12)",
    "score": 0.0
   },
   {
@@ -1135,7 +1373,7 @@
     "url": "https://contentrewards.com/discover/200ea21b-be80-4db8-b552-8e32b148604e",
     "how": "Content Rewards, requiere solicitud"
    },
-   "pay": "$2/1K en TikTok, IG, YouTube y X, min $10 y max $350 por clip; $7.230 de $8.500 libres, 21 clippers (23/11)",
+   "pay": "$2/1K: Paused con $0 libres, 20 clippers (28/12)",
    "cpm": 2.0,
    "cpm_max": 2.0,
    "requirements": "Solicitud. Solo la emision oficial del FaZe Flank Invitational (twitch.tv/faze, zoomaa, 10-12/11) o POVs de jugadores; logo del torneo todo el clip; @FaZeClan @ZooMaa @TheFlank #FaZeFlankInvitational; 60%+ audiencia US",
@@ -1148,13 +1386,13 @@
     "https://contentrewards.com/discover/200ea21b-be80-4db8-b552-8e32b148604e",
     "https://www.clyper.io/clipping-programs/faze-clan"
    ],
-   "status": "activo, pero requiere solicitud y logo del torneo (23/11)",
+   "status": "terminado: Paused con $0 (28/12)",
    "score": 0.0,
-   "rank": 40
+   "rank": 48
   }
  ],
  "no_program_verified": {
-  "note": "Sin programa propio verificable el 17-18/10/2026 (revisado 26/10: Kai Cenat ya tiene campana de Reach): sus clips solo hacen crecer las cuentas (0 $). Los Discord que usan su nombre para clipping son de terceros. Revisado 02/11: Marlon y JasonTheWeen ya tienen campanas (Reach y clipping.net). Revisado 09/11: reelshift.app sin cambios desde 17-19/10; clyper.io lista campanas de Reach para JShock (anadida) y Braeden (bote de $2K, cerrado el 05/11) y una de Clip Farm para Jake Paul ($0.75/1K, un solo video de YouTube). Revisado 16/11: reelshift.app sin cambios; clyper.io anade campanas de patrocinador para Duke Dennis (Danesh Diamonds, anadida) y Flamingo/StinkyAsher/Sinjin (Total Drama Roblox en Vyro, cerradas el 02-06/11); Reach lanzo botes de CORE (anadido) y Silky x Streamer University ya termino. Revisado 23/11: reelshift.app sin cambios desde el 19/10; clipping.net anade Daph (anadida), Morgan Jay ($1.25/1K) y Dane Cook ($2/1K, 'Funny Money'), estos dos comicos y fuera de alcance; Reach tiene 31 campanas (anadidas SypherPK, AsianJeff, Silky, YourRAGE, botes GTA de Lacy y Clix); clyper.io lista campanas GTA 6 de Kai Cenat, DiegoLoveless, Dasgasd3m y KreekCraft (anadidas).",
+  "note": "Sin programa propio verificable el 17-18/10/2026 (revisado 26/10: Kai Cenat ya tiene campana de Reach): sus clips solo hacen crecer las cuentas (0 $). Los Discord que usan su nombre para clipping son de terceros. Revisado 02/11: Marlon y JasonTheWeen ya tienen campanas (Reach y clipping.net). Revisado 09/11: reelshift.app sin cambios desde 17-19/10; clyper.io lista campanas de Reach para JShock (anadida) y Braeden (bote de $2K, cerrado el 05/11) y una de Clip Farm para Jake Paul ($0.75/1K, un solo video de YouTube). Revisado 16/11: reelshift.app sin cambios; clyper.io anade campanas de patrocinador para Duke Dennis (Danesh Diamonds, anadida) y Flamingo/StinkyAsher/Sinjin (Total Drama Roblox en Vyro, cerradas el 02-06/11); Reach lanzo botes de CORE (anadido) y Silky x Streamer University ya termino. Revisado 23/11: reelshift.app sin cambios desde el 19/10; clipping.net anade Daph (anadida), Morgan Jay ($1.25/1K) y Dane Cook ($2/1K, 'Funny Money'), estos dos comicos y fuera de alcance; Reach tiene 31 campanas (anadidas SypherPK, AsianJeff, Silky, YourRAGE, botes GTA de Lacy y Clix); clyper.io lista campanas GTA 6 de Kai Cenat, DiegoLoveless, Dasgasd3m y KreekCraft (anadidas). Revisado 28/12 (primera revision desde el 23/11): reelshift.app sin cambios desde el 19/10; clyper.io sin cambios desde el 20/11. Cerradas en este mes: SypherPK, Marlon, Clix, Kai (24/11), Silky, JShock, AsianJeff, DiegoLoveless, FaZe, Emiru y Jynxzi. Anadidas: Hamzah, xChocoBars, Sydeon/QuarterJade/Masayoshi, Nalopia/Jacque, Foltyn, Caylus, KSI y Yugi. Vistas y no anadidas: TimTheTatman ($1/1K, 4e8f7d3a) y Dylan Page ($1.20/1K, 39753a1a), 'Not accepting clips'; Avatar Legends (Im_Dontai, Fuslie, Squeex; $1/1K), cierra envios el 28/12; Girlies Cup ($1/1K, evento con lista cerrada de streamers); Kazlic ($0.75/1K, YouTube); Yusuf7n ($0.50/1K, pide marca de agua); SSundee ($170 libres); ohnePixel en Clipster ($0.10/1K); IShowSpeed x Rayhaan (solicitud, min $50). En espanol solo hay marca personal (Carlos Esparraga $0.30/1K en TikTok con solicitud, Daniel Curto), ningun streamer grande.",
   "creators": [
    "IShowSpeed (solo campanas de marca)",
    "Stable Ronaldo",
@@ -1206,6 +1444,10 @@
   {
    "name": "ThreadGuy Clipping (Reach, $1/1K)",
    "why": "trading de memecoins en directo: promo financiera de riesgo"
+  },
+  {
+   "name": "SteveWillDoIt Pool (CR), Stake Media IG / Stake X Amplification (clipping.net), Drew Deals Live Blackjack (CR)",
+   "why": "casino o contenido habitual de apuestas (28/12)"
   }
  ]
 }
