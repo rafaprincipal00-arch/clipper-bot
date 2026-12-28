@@ -1992,8 +1992,8 @@
   },
   {
     "creator": "Nalopia & Jacque (Twitch)",
-    "source": "https://www.twitch.tv/jacque/videos?filter=archives&sort=time",
-    "only_url": "videos/2960995237",
+    "source": "https://www.twitch.tv/nalopia/videos?filter=archives&sort=time",
+    "only_url": "videos/2960924612",
     "account": 1,
     "lang": "English",
     "enabled": false,
@@ -2001,12 +2001,12 @@
     "campaign": "$4,000 Nalopia & Jacque Gaming Campaign",
     "campaign_url": "https://contentrewards.com/c/campaigns/97924902-e644-4a71-9215-2b6ac8505e3d",
     "cpm": 1.0,
-    "mention": "Jacque #fortnitecreative #uefn",
+    "mention": "Nalopia #fortnitecreative #uefn",
     "priority": 2,
     "programs": [
       "cr-nalopia-jacque"
     ],
-    "requirements": "Content ONLY from Jacque's Dec 17 2026 Fortnite UEFN stream with Nalopia (valid footage only from 15:25 to 4:18:25 of the VOD); Jacque and/or Nalopia as the main focus, named in the caption. English captions, no logos, no AI, never show them or Fortnite in a negative light. No casino, slots, betting or gambling sponsor footage on screen or in the caption: if the moment is about gambling, score it 0.",
+    "requirements": "Content ONLY from Nalopia's Dec 17 2026 Fortnite UEFN stream with Jacque (valid footage only from 2:23:24 to 4:45:47 of the VOD); Nalopia and/or Jacque as the main focus, named in the caption. English captions, no logos, no AI, never show them or Fortnite in a negative light. No casino, slots, betting or gambling sponsor footage on screen or in the caption: if the moment is about gambling, score it 0.",
     "join_status": "pendiente: CR_STATE caducado (28/12)",
     "why_off": "No unido: sesion Content Rewards caducada (CR_STATE). Activar tras cr_join con JOINED: True y leer las reglas desbloqueadas."
   },
