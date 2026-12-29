@@ -35,7 +35,7 @@ def _after(text: str, label: str, n: int = 1) -> str:
     return ""
 
 
-def parse(url: str, text: str, doc_title: str = "") -> dict:
+def parse(url: str, text: str, doc_title: str = "", html: str = "") -> dict:
     body = text.split("Connect Discord", 1)[-1]
     # a cookie banner (Accept / Decline) started landing in the body in Oct 2026 and shifted every line
     lines = [x.strip() for x in body.splitlines() if x.strip() and x.strip() not in ("Accept", "Decline")]
@@ -44,6 +44,12 @@ def parse(url: str, text: str, doc_title: str = "") -> dict:
     m = re.match(r"(.+) by (.+?) \| Content Rewards", doc_title or "")
     if m:  # the <title> is "<campaign> by <brand> | Content Rewards": more stable than the body layout
         title, brand = m.group(1).strip(), m.group(2).strip()
+    # Dec 2026 redesign: "<campaign> | <brand>..." title and a summary line "<brand> pays creators $1.00 per 1,000
+    # views. ... $X of $Y budget left. Status: Accepting clips."; the old Active / "remaining" labels are gone.
+    elif " | " in (doc_title or ""):
+        title = doc_title.rsplit(" | ", 1)[0].strip()
+        m = re.search(r"(?m)^(.+?) pays creators ", body)
+        brand = m.group(1).strip() if m else doc_title.rsplit(" | ", 1)[1].split(":")[0].strip()
     platforms = {}
     for p in ("TikTok", "Instagram", "YouTube", "X", "Facebook"):
         m = re.search(rf"\n{p}\n+Per 1K views\n+\$([\d.]+)\n+Min payout\n+\$([\d.,]+)\n+Max payout\n+\$([\d.,]+)", body)
@@ -51,18 +57,22 @@ def parse(url: str, text: str, doc_title: str = "") -> dict:
             platforms[p] = {"cpm": float(m.group(1)), "min": float(m.group(2).replace(",", "")),
                             "max": float(m.group(3).replace(",", ""))}
     status = next((s for s in ("Active", "Paused", "Ended", "Scheduled", "Completed") if f"\n{s}\n" in body), "?")
+    if status == "?" and "Accepting clips" in body:
+        status = "Active"
     req = ""
     if "Reference materials" in body:
         req = body.split("Reference materials", 1)[1].split("Top clippers", 1)[0].strip()[:1500]
     top = re.findall(r"Rank\n+1 / (\d+)\n+(.+)\n+(\$[\d.,]+k?)", body)
     views = re.search(r"\n([\d.]+[KMB]?)\nviews\n+Views across every approved clip", body)
-    rem = re.search(r"\$[\d,.]+[kK]?\S* remaining", body)
+    rem = re.search(r"\$[\d,.]+[kK]?\S* (?:remaining|still up for grabs|of \$[\d,.]+ budget left)", body)
+    needs_app = re.search(r'requiresApplication\W+(true|false)', html)
     return {"url": url, "title": title, "brand": brand, "status": status,
             "platforms": platforms, "budget": _money(_after(body, "Budget")),
             "remaining": _money(rem.group(0)) if rem else None,
             "clippers": int(top[0][0]) if top else None, "top_clipper": top[0][2] if top else None,
             "approved_views": views.group(1) if views else None,
-            "application": "Application" in body.split("Reference materials", 1)[0][-400:] or "Apply" in body[:3000],
+            "application": "Application" in body.split("Reference materials", 1)[0][-400:] or "Apply" in body[:3000]
+            or bool(needs_app and needs_app.group(1) == "true"),
             "out_of_budget": "Out of budget" in body, "requirements": req, "joined": "Submit clip" in body}
 
 
@@ -117,7 +127,7 @@ def main() -> None:
             try:
                 page.goto(url, wait_until="domcontentloaded")
                 page.wait_for_timeout(5000)
-                out.append(parse(url, page.inner_text("body"), page.title()))
+                out.append(parse(url, page.inner_text("body"), page.title(), page.content()))
             except Exception as e:  # noqa: BLE001 — one bad page must not stop the scan
                 out.append({"url": url, "error": str(e)[:200]})
         # Our own submissions with their per-clip state.
