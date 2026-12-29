@@ -46,10 +46,10 @@ def parse(url: str, text: str, doc_title: str = "", html: str = "") -> dict:
         title, brand = m.group(1).strip(), m.group(2).strip()
     # Dec 2026 redesign: "<campaign> | <brand>..." title and a summary line "<brand> pays creators $1.00 per 1,000
     # views. ... $X of $Y budget left. Status: Accepting clips."; the old Active / "remaining" labels are gone.
-    elif " | " in (doc_title or ""):
+    elif doc_title:
         title = doc_title.rsplit(" | ", 1)[0].strip()
         m = re.search(r"(?m)^(.+?) pays creators ", body)
-        brand = m.group(1).strip() if m else doc_title.rsplit(" | ", 1)[1].split(":")[0].strip()
+        brand = m.group(1).strip() if m else doc_title.rsplit(" | ", 1)[-1].split(":")[0].strip()
     platforms = {}
     for p in ("TikTok", "Instagram", "YouTube", "X", "Facebook"):
         m = re.search(rf"\n{p}\n+Per 1K views\n+\$([\d.]+)\n+Min payout\n+\$([\d.,]+)\n+Max payout\n+\$([\d.,]+)", body)
