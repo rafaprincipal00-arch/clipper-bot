@@ -7,7 +7,7 @@
    "category": "Entertainment",
    "description": "Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money for every view.",
    "cpm": 1.5,
-   "budget_left": 116029.65,
+   "budget_left": 115784.73,
    "budget_total": 120000.0,
    "platforms": [
     "instagram",
@@ -15,9 +15,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 242,
+   "clippers": 254,
    "url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
-   "score": 1.975,
+   "score": 1.953,
    "min_payout": 2.25,
    "max_payout": 350.0,
    "requirements": "1 rule Visible once you join Join to unlock 1 rule and 1 file Join Campaign",
@@ -31,7 +31,7 @@
    "category": "Gaming",
    "description": "Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
    "cpm": 1.0,
-   "budget_left": 7985.07,
+   "budget_left": 5829.72,
    "budget_total": 10000.0,
    "platforms": [
     "instagram",
@@ -39,14 +39,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 62,
+   "clippers": 68,
    "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "score": 0.863,
-   "min_payout": 1.5,
-   "max_payout": 200.0,
-   "requirements": "1 rule Visible once you join Join to unlock 1 rule and 1 file Join Campaign",
-   "reference_links": [],
-   "sources": []
+   "score": 0.712
   },
   {
    "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
@@ -54,8 +49,8 @@
    "brand": "ClipHaus",
    "category": "Interview Podcast",
    "description": "What if we could bring extinct animals back to life? 🦣🧬  Clip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back.  Turn mind-blowing conversations into short clips!",
-   "cpm": 0.75,
-   "budget_left": 13295.720000000001,
+   "cpm": 0.5,
+   "budget_left": 6374.709999999999,
    "budget_total": 20000.0,
    "platforms": [
     "instagram",
@@ -64,70 +59,52 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 84,
+   "clippers": 129,
    "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
-   "score": 0.879,
-   "min_payout": 2.0,
-   "max_payout": 200.0,
-   "requirements": "1 rule Visible once you join Join to unlock 1 rule and 1 file Join Campaign",
+   "score": 0.341
+  },
+  {
+   "id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "description": "Clip highlights of Persona 4 Revival from the P30th orchestra at The Game Awards. Add your own reaction, commentary, or perspective to every post. Post on TikTok, Instagram Reels, or YouTube Shorts.",
+   "cpm": 2.5,
+   "budget_left": 10670.14,
+   "budget_total": 12000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 57,
+   "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "score": 2.625,
+   "min_payout": 2.5,
+   "max_payout": 600.0,
+   "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
    "reference_links": [],
    "sources": []
   },
   {
-   "id": "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31",
-   "title": "Makeup Store Simulator by e.l.f",
-   "brand": "BloxClips",
-   "category": "Roblox",
-   "description": "Make Roblox videos for girls about Makeup Store Simulator e.l.f. UP! on a new girl-branded account, and get viewers to play it",
-   "cpm": 1.0,
-   "budget_left": 12653.17,
-   "budget_total": 17500.0,
+   "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
+   "title": "Pokemon Clipping !",
+   "brand": "Clipperazzi",
+   "category": "Mobile App",
+   "description": "A campaign to clip content for an app that estimates Value of Pokemon Cards.",
+   "cpm": 1.5,
+   "budget_left": 1736.5500000000002,
+   "budget_total": 4600.0,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 113,
-   "url": "https://contentrewards.com/c/campaigns/60e6cbf1-73fb-4c96-b7f8-3b94d5806a31"
-  },
-  {
-   "id": "cfdca3fe-26df-4679-bae7-7ed4542a2703",
-   "title": "Gurudev Podcast Clipping",
-   "brand": "Clip Farm",
-   "category": "Podcasts",
-   "description": "Gurudev is a world-known spiritual teacher. He started Art of Living. He sat down with three podcast hosts. Clip his best moments. You get paid for every view.",
-   "cpm": 1.25,
-   "budget_left": 5261.49,
-   "budget_total": 9600.0,
-   "platforms": [
-    "instagram",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 240,
-   "url": "https://contentrewards.com/c/campaigns/cfdca3fe-26df-4679-bae7-7ed4542a2703",
-   "score": 0.677
-  },
-  {
-   "id": "18a8213e-7e3f-4d13-a532-2cead64c2ebd",
-   "title": "Skin.Club CS2 Clipping",
-   "brand": "ClipLaunch",
-   "category": "Gaming",
-   "description": "Clip funny moments, insane plays, streamer reactions and relatable Counter-Strike 2 memes for Skin.Club! Create entertaining content that reaches adult CS2 fans, grows brand awareness and introduces new users to Skin.Club.",
-   "cpm": 0.5,
-   "budget_left": 3324.51,
-   "budget_total": 3500.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 34,
-   "url": "https://contentrewards.com/c/campaigns/18a8213e-7e3f-4d13-a532-2cead64c2ebd",
-   "score": 0.291
+   "clippers": 115,
+   "url": "https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
+   "score": 0.618
   },
   {
    "id": "269431eb-3347-41d2-a44c-23307aeefcc3",
@@ -136,7 +113,7 @@
    "category": "Entertainment",
    "description": "Get paid to clip Gibson and Haven’s best moments from Netflix’s Win the Mall! Create entertaining personality clips, storyline and aura edits, or viral text-driven videos. Earn $1.25 per 1,000 approved organic views on TikTok and Instagram Reels with a minimum 50% US audience.",
    "cpm": 1.25,
-   "budget_left": 2005.68,
+   "budget_left": 2005.41,
    "budget_total": 2050.0,
    "platforms": [
     "instagram",
@@ -148,60 +125,58 @@
    "score": 0.654
   },
   {
-   "id": "f03dccbe-50f9-4141-b929-b85126f02a22",
-   "title": "IBM's Transformation Edge",
-   "brand": "ReelsBuilder",
-   "category": "Technology",
-   "description": "Create high quality , meaningful clips from the provided source . The main mission of this campaign is to Increase IBM’s visibility among younger audiences by turning IBM leadership insights into engaging content that helps the next generation learn about business, technology, and leadership.",
-   "cpm": 2.0,
-   "budget_left": 1924.22,
-   "budget_total": 2500.0,
-   "platforms": [
-    "x"
-   ],
-   "requires_application": false,
-   "clippers": 4,
-   "url": "https://contentrewards.com/c/campaigns/f03dccbe-50f9-4141-b929-b85126f02a22"
-  },
-  {
-   "id": "722616d3-c98e-4821-810c-f2d88c0edee5",
-   "title": "S9 Trades Clips ",
-   "brand": "S9Trades",
-   "category": "Entertainment",
-   "description": "Clip S9 Trades and get paid 1.50$ for 1k views",
-   "cpm": 1.5,
-   "budget_left": 1191.98,
-   "budget_total": 3000.0,
-   "platforms": [
-    "tiktok"
-   ],
-   "requires_application": false,
-   "clippers": 980,
-   "url": "https://contentrewards.com/c/campaigns/722616d3-c98e-4821-810c-f2d88c0edee5"
-  },
-  {
-   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "title": "My Mini Pregnant Doll V5 Clipping",
-   "brand": "Clip Influence",
-   "category": "Consumer Brand",
-   "description": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
-   "cpm": 1.15,
-   "budget_left": 22281.91,
-   "budget_total": 30000.0,
+   "id": "18a8213e-7e3f-4d13-a532-2cead64c2ebd",
+   "title": "Skin.Club CS2 Clipping",
+   "brand": "ClipLaunch",
+   "category": "Gaming",
+   "description": "Clip funny moments, insane plays, streamer reactions and relatable Counter-Strike 2 memes for Skin.Club! Create entertaining content that reaches adult CS2 fans, grows brand awareness and introduces new users to Skin.Club.",
+   "cpm": 0.5,
+   "budget_left": 3305.4,
+   "budget_total": 3500.0,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 57,
-   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "score": 1.927,
-   "min_payout": 1.15,
-   "max_payout": 500.0,
-   "requirements": "",
-   "reference_links": [],
-   "sources": []
+   "clippers": 35,
+   "url": "https://contentrewards.com/c/campaigns/18a8213e-7e3f-4d13-a532-2cead64c2ebd",
+   "score": 0.29
+  },
+  {
+   "id": "f03dccbe-50f9-4141-b929-b85126f02a22",
+   "title": "IBM's Transformation Edge",
+   "brand": "ReelsBuilder",
+   "category": "Technology",
+   "description": "Create high quality , meaningful clips from the provided source . The main mission of this campaign is to Increase IBM’s visibility among younger audiences by turning IBM leadership insights into engaging content that helps the next generation learn about business, technology, and leadership.",
+   "cpm": 2.0,
+   "budget_left": 1912.46,
+   "budget_total": 2500.0,
+   "platforms": [
+    "x"
+   ],
+   "requires_application": false,
+   "clippers": 11,
+   "url": "https://contentrewards.com/c/campaigns/f03dccbe-50f9-4141-b929-b85126f02a22"
+  },
+  {
+   "id": "cfdca3fe-26df-4679-bae7-7ed4542a2703",
+   "title": "Gurudev Podcast Clipping",
+   "brand": "Clip Farm",
+   "category": "Podcasts",
+   "description": "Gurudev is a world-known spiritual teacher. He started Art of Living. He sat down with three podcast hosts. Clip his best moments. You get paid for every view.",
+   "cpm": 1.25,
+   "budget_left": 5162.45,
+   "budget_total": 9600.0,
+   "platforms": [
+    "instagram",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 244,
+   "url": "https://contentrewards.com/c/campaigns/cfdca3fe-26df-4679-bae7-7ed4542a2703",
+   "score": 0.668
   },
   {
    "id": "0df2875c-02b7-4651-b837-26017ef8c777",
@@ -210,7 +185,7 @@
    "category": "Personal Brand",
    "description": "Turn exclusive footage into viral content and get paid for your creativity. Earn $1 per 1,000 eligible views. Create scroll-stopping edits, showcase your skills, and build your income. No minimum followers required. Your creativity. Your views. Your payday.",
    "cpm": 1.0,
-   "budget_left": 1794.4,
+   "budget_left": 1794.3899999999999,
    "budget_total": 2000.0,
    "platforms": [
     "facebook",
@@ -225,24 +200,28 @@
    "score": 0.505
   },
   {
-   "id": "d8f10d9f-5207-4268-8069-b6da45a23b67",
-   "title": "Irubyana Twitch Clips",
-   "brand": "Irubyanaclips",
-   "category": "Entertainment",
-   "description": "Clip my twitch streams and post on tiktok and instagram reels make short and high energy clips 15-60 second clips make sure to tag @Irubyana and have hastags like irubyana,  twitch, Twitch livestream,  all the vods are availble on twitch @Irubyana",
+   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "title": "My Mini Pregnant Doll V5 Clipping",
+   "brand": "Clip Influence",
+   "category": "Consumer Brand",
+   "description": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
    "cpm": 1.0,
-   "budget_left": 1914.58,
-   "budget_total": 2000.0,
+   "budget_left": 15416.47,
+   "budget_total": 30000.0,
    "platforms": [
     "instagram",
     "tiktok",
-    "x",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 17,
-   "url": "https://contentrewards.com/c/campaigns/d8f10d9f-5207-4268-8069-b6da45a23b67",
-   "score": 0.5
+   "clippers": 124,
+   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "score": 1.233,
+   "min_payout": 1.1,
+   "max_payout": 500.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
   },
   {
    "id": "664cc1b4-a1a3-41a1-b981-b7c1f869a03e",
@@ -259,7 +238,7 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 569,
+   "clippers": 604,
    "url": "https://contentrewards.com/c/campaigns/664cc1b4-a1a3-41a1-b981-b7c1f869a03e"
   },
   {
@@ -269,7 +248,7 @@
    "category": "Music",
    "description": "Clip the live performance of Mumford \\u0026 Sons and Chris Stapleton from the approved folder. Every clip should show that this crossover sounds even better live.",
    "cpm": 2.0,
-   "budget_left": 3946.379999999999,
+   "budget_left": 2897.34,
    "budget_total": 12431.0,
    "platforms": [
     "instagram",
@@ -277,7 +256,7 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 121,
+   "clippers": 128,
    "url": "https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26"
   },
   {
@@ -287,7 +266,7 @@
    "category": "Music",
    "description": "Get paid per view to make EDC Las Vegas 2027 “Dusk Till Dawn” content on TikTok + IG. Earn $1 per 1K views. For the first time ever, EDC is a 12-day Las Vegas experience. The start of EDC's next chapter. Dusk May 14–16. Dawn May 21–23. Multiple Posts Allowed. Max Payout $200+",
    "cpm": 1.0,
-   "budget_left": 995.43,
+   "budget_left": 994.7,
    "budget_total": 2000.0,
    "platforms": [
     "instagram",
@@ -298,170 +277,119 @@
    "url": "https://contentrewards.com/c/campaigns/816157c7-7b7f-4970-9f5c-ef83e469189c"
   },
   {
-   "id": "099dfdfb-96f0-4677-9f08-14b8778d9198",
-   "title": "LACY $35,000 CLIPPING CAMPAIGN",
-   "brand": "Reach",
-   "category": "Streamer",
-   "description": "Clip Lacy and get paid from the pool! This month's Lacy campaign runs across TikTok, Instagram Reels, YouTube Shorts and X.  Read the Rules \\u0026 Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY",
-   "cpm": 0.0,
-   "budget_left": 35000.0,
-   "budget_total": 35000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 2239,
-   "url": "https://contentrewards.com/c/campaigns/099dfdfb-96f0-4677-9f08-14b8778d9198"
-  },
-  {
-   "id": "f61f31ed-09bf-4394-8309-4533cbebcabe",
-   "title": "$$30,000 CORE Pool Campaign",
-   "brand": "Reach",
-   "category": "Streamer",
-   "description": "Get paid to clip the best/funniest moments from CORE content! ⬇️  https://x.com/thecoreboys https://www.instagram.com/createownruneverything https://www.tiktok.com/@core https://www.youtube.com/@createownruneverything",
-   "cpm": 0.0,
-   "budget_left": 30000.0,
-   "budget_total": 30000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 1912,
-   "url": "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe"
-  },
-  {
-   "id": "2cf93185-6bb3-4507-ae54-40c46aac0a33",
-   "title": "$$9,000 Jason Pool Campaign",
-   "brand": "Reach",
-   "category": "Entertainment",
-   "description": "Get paid to clip JasonTheWeen's content!  https://www.youtube.com/@JasonTheWeenie twitch.tv/jasontheween tiktok.com/@jasontheween instagram.com/jasontheween",
-   "cpm": 0.0,
-   "budget_left": 9000.0,
-   "budget_total": 9000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 1302,
-   "url": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33"
-  },
-  {
-   "id": "7120a2f6-c50b-49f5-8b31-748782428546",
-   "title": "\\'T Bird\\' feature film campaign",
-   "brand": "Filmchilla",
-   "category": "Entertainment",
-   "description": "Clipping the feature film \\'T Bird\\' all over social media. Description must say \\' T BIRD movie streaming now \\' audience engagement matters Instagram tag: @chilla",
-   "cpm": 1.0,
-   "budget_left": 288.53,
-   "budget_total": 2259.06,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 12,
-   "url": "https://contentrewards.com/c/campaigns/7120a2f6-c50b-49f5-8b31-748782428546"
-  },
-  {
-   "id": "40046522-56d9-45ad-9198-faea8eca90c6",
-   "title": "GTA 6 Music Clipping Campaign",
-   "brand": "Placements",
+   "id": "ac1fbc3c-4d08-491c-8c9a-ff02e266f5dc",
+   "title": "CrookBrown - Wait For Me | Edit Repository Reposts",
+   "brand": "Artist Influence",
    "category": "Music",
-   "description": "Create GTA 6 themed content using specified audio.",
-   "cpm": 0.5,
-   "budget_left": 1087.5599999999995,
-   "budget_total": 7850.69,
+   "description": "Get paid per view to clip CrookBrown’s “Wait For Me” on TikTok. Earn $1 per 1K views. Two ways in: restyle and repost edits from the drive, or make your own edits in three lanes (Spider-Man, current sports, and trending TV/movies). Multiple posts allowed. Max Payout $200+.",
+   "cpm": 1.0,
+   "budget_left": 1479.37,
+   "budget_total": 2000.0,
    "platforms": [
-    "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 41,
-   "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6"
+   "clippers": 16,
+   "url": "https://contentrewards.com/c/campaigns/ac1fbc3c-4d08-491c-8c9a-ff02e266f5dc"
   },
   {
-   "id": "0649d617-c731-43ea-a825-5860c7e2b59f",
-   "title": "YourRAGE $10,000 Pool Campaign",
-   "brand": "Reach",
-   "category": "Streamer",
-   "description": "Clip YourRAGE and get paid from the pool! For the next 30 days, turn Rage's streams and social posts into short-form content for TikTok, Instagram Reels, YouTube Shorts and X.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/He88OtOXA7F1hy5AtJTq6tB0",
-   "cpm": 0.0,
-   "budget_left": 10000.0,
-   "budget_total": 10000.0,
+   "id": "ee1897c4-4c17-42b8-b67e-fd3a7cc5ed40",
+   "title": "Hera - AI Motion Graphics | UGC",
+   "brand": "Qayro Media",
+   "category": "AI Video",
+   "description": "Create videos encouraging people to sign up for Hera AI Join the discord for account creation and analytics submissions discord.gg/3vvyeZaATd",
+   "cpm": 5.0,
+   "budget_left": 4658.64,
+   "budget_total": 5000.0,
    "platforms": [
     "instagram",
     "tiktok",
-    "x",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 370,
-   "url": "https://contentrewards.com/c/campaigns/0649d617-c731-43ea-a825-5860c7e2b59f"
+   "clippers": 4,
+   "url": "https://contentrewards.com/c/campaigns/ee1897c4-4c17-42b8-b67e-fd3a7cc5ed40"
   },
   {
-   "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
-   "title": "Clips Hablando - 1$ por cada 1000 visitas",
-   "brand": "Carlos Esparraga Clipping",
-   "category": "Personal Brand",
-   "description": "Gana dinero clipeando a Carlos Esparraga.",
-   "cpm": 1.0,
-   "budget_left": 4504.41,
-   "budget_total": 10000.0,
+   "id": "93b43ff0-91d5-496b-97fc-42a77b7802c0",
+   "title": "Outplayed - Post \\u0026 Earn LoL, Valorant, Fortnite",
+   "brand": "Outplayed.tv",
+   "category": "Gaming",
+   "description": "Add a \\'Clipped by Outplayed\\' element to your League of Legends, Valorant, or Fortnite content and get paid per views.  What is Outplayed? Outplayed is the ultimate FREE video clipping app. The app automatically captures your best moments, clutch outplays, and funny moments.",
+   "cpm": 0.2,
+   "budget_left": 2918.1,
+   "budget_total": 5000.0,
    "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
+    "instagram"
    ],
    "requires_application": true,
-   "clippers": 34,
-   "url": "https://contentrewards.com/c/campaigns/de90f251-a49f-420d-af26-1da73ba09e8f"
+   "clippers": 5,
+   "url": "https://contentrewards.com/c/campaigns/93b43ff0-91d5-496b-97fc-42a77b7802c0"
   },
   {
-   "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
-   "title": "$$10,000 o13 Sound Pool Campaign",
-   "brand": "ClippedIn",
-   "category": "Music",
-   "description": "o13 Sound Pool: 13 songs, one budget. Pick one song per clip and use its official sound, all other audio muted. Caption must include \\'Song by Artist\\'. 60%+ Tier 1 audience. $1 CPM, up to $200 per clip. Full rules and the song list in the guidelines.",
-   "cpm": 1.0,
-   "budget_left": 1205.0699999999997,
+   "id": "44d6e9e6-42b6-4ff3-b646-4e5a1395b601",
+   "title": "Parrot (shark tank episode) - $1.5/1k views ",
+   "brand": "Parrot Finance",
+   "category": "Finance",
+   "description": "Clip our Shark Tank episode and get paid $1.50 per 1,000 views! Focus on high-energy pitches, intense negotiations, and creator reactions. Submissions must include captions and tag our account. Clean edits only—no bots or fake views. Grab raw footage and post now!",
+   "cpm": 1.5,
+   "budget_left": 4165.21,
+   "budget_total": 5000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 17,
+   "url": "https://contentrewards.com/c/campaigns/44d6e9e6-42b6-4ff3-b646-4e5a1395b601"
+  },
+  {
+   "id": "fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
+   "title": "DAISE POP UP Clipping ",
+   "brand": "Clip Influence",
+   "category": "Entertainment",
+   "description": "Create viral clips for The DAISE Sweet Spot and earn $2 per 1,000 views! Use pop-up footage to build FOMO for the Manchester and Chicago stops while showcasing DAISE as collectible, giftable beauty for Gen Z.",
+   "cpm": 3.0,
+   "budget_left": 9356.99,
    "budget_total": 10000.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 31,
-   "url": "https://contentrewards.com/c/campaigns/2950c5e8-e346-4494-9ebc-ed6665ff7b50"
+   "clippers": 10,
+   "url": "https://contentrewards.com/c/campaigns/fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
+   "score": 3.161,
+   "min_payout": 3.0,
+   "max_payout": 600.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
   },
   {
-   "id": "ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d",
-   "title": "Yugi $3,000 Pool Campaign",
-   "brand": "Reach",
-   "category": "Streamer",
-   "description": "Content must be sourced from Yugi's livestreams and/or YouTube footage.  https://www.twitch.tv/yugi2x https://www.youtube.com/@Yugi2xLive  Rules \\u0026 Requirements: https://reachclipping.com/Yugi Ending 4th of January.",
-   "cpm": 0.0,
-   "budget_left": 3000.0,
-   "budget_total": 3000.0,
+   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "description": "Clip the best moments from the new Minami Story Trailer. Post to TikTok, Instagram, and YouTube Shorts.",
+   "cpm": 2.4,
+   "budget_left": 33771.98,
+   "budget_total": 46167.72,
    "platforms": [
     "instagram",
     "tiktok",
-    "x",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 235,
-   "url": "https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d"
+   "clippers": 433,
+   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "score": 2.728,
+   "min_payout": 2.4,
+   "max_payout": 800.0,
+   "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
+   "reference_links": [],
+   "sources": []
   },
   {
    "id": "6cde2caf-af73-43a9-8821-c6ee0621d4e7",
@@ -485,6 +413,25 @@
    "requirements": "",
    "reference_links": [],
    "sources": []
+  },
+  {
+   "id": "6a032be8-8fc4-4643-bd5f-783a1f21b9c0",
+   "title": "$$2,650 Lacy World Record Pool Campaign",
+   "brand": "Reach",
+   "category": "Streamer",
+   "description": "Clip Lacy and compete for the top spot! Turn Lacy's attempt at the world record for the most viewed TikTok into short-form content. Clip the the video itself and the reactions to it. Only the top 3 creators with the most total approved views, win.",
+   "cpm": 0.0,
+   "budget_left": 2650.0,
+   "budget_total": 2650.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 2,
+   "url": "https://contentrewards.com/c/campaigns/6a032be8-8fc4-4643-bd5f-783a1f21b9c0"
   },
   {
    "id": "dce2699a-6425-420f-a123-26c2dbf17cc9",
@@ -532,16 +479,16 @@
    "category": "Finance",
    "description": "Clip PBInvesting and get paid! Turn PBInvesting's videos, streams and social posts into short-form content for TikTok and Instagram Reels.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/BZaVRnVOwtN2rwH63vAQcTrB",
    "cpm": 1.0,
-   "budget_left": 10000.0,
+   "budget_left": 9987.38,
    "budget_total": 10000.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 0,
+   "clippers": 1,
    "url": "https://contentrewards.com/c/campaigns/65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
-   "score": 1.125,
+   "score": 1.122,
    "min_payout": 10.0,
    "max_payout": 300.0,
    "requirements": "",
@@ -572,46 +519,96 @@
    "sources": []
   },
   {
+   "id": "099dfdfb-96f0-4677-9f08-14b8778d9198",
+   "title": "LACY $35,000 CLIPPING CAMPAIGN",
+   "brand": "Reach",
+   "category": "Streamer",
+   "description": "Clip Lacy and get paid from the pool! This month's Lacy campaign runs across TikTok, Instagram Reels, YouTube Shorts and X.  Read the Rules \\u0026 Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY",
+   "cpm": 0.0,
+   "budget_left": 35000.0,
+   "budget_total": 35000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 2545,
+   "url": "https://contentrewards.com/c/campaigns/099dfdfb-96f0-4677-9f08-14b8778d9198"
+  },
+  {
    "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
    "title": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "category": "Gaming",
    "description": "Clip any Foltyn GTA 6 video and get paid!",
    "cpm": 1.5,
-   "budget_left": 2746.45,
+   "budget_left": 1990.38,
    "budget_total": 4500.0,
    "platforms": [
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 24,
+   "clippers": 29,
    "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
-   "score": 0.828
+   "score": 0.74
   },
   {
-   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "description": "Clip the best moments from the new Minami Story Trailer. Post to TikTok, Instagram, and YouTube Shorts.",
-   "cpm": 2.4,
-   "budget_left": 34609.4,
-   "budget_total": 46167.72,
+   "id": "f61f31ed-09bf-4394-8309-4533cbebcabe",
+   "title": "$$30,000 CORE Pool Campaign",
+   "brand": "Reach",
+   "category": "Streamer",
+   "description": "Get paid to clip the best/funniest moments from CORE content! ⬇️  https://x.com/thecoreboys https://www.instagram.com/createownruneverything https://www.tiktok.com/@core https://www.youtube.com/@createownruneverything",
+   "cpm": 0.0,
+   "budget_left": 30000.0,
+   "budget_total": 30000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 1984,
+   "url": "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe"
+  },
+  {
+   "id": "82e8acef-29d8-40a5-a0d2-4e40a9fbfd82",
+   "title": "ForgeGUI [UNLIMITED]",
+   "brand": "BloxClips",
+   "category": "Technology",
+   "description": "ForgeGUI is an AI-powered Roblox development tool that lets you build games, scripts, and systems using simple prompts. Create engaging Roblox short-form content showcasing what’s possible with ForgeGUI!",
+   "cpm": 1.0,
+   "budget_left": 5379.169999999984,
+   "budget_total": 301400.35,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 410,
-   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "score": 2.768,
-   "min_payout": 2.4,
-   "max_payout": 800.0,
-   "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
-   "reference_links": [],
-   "sources": []
+   "clippers": 4739,
+   "url": "https://contentrewards.com/c/campaigns/82e8acef-29d8-40a5-a0d2-4e40a9fbfd82"
+  },
+  {
+   "id": "808a19c9-adc6-4486-a17d-3aaec07a08ca",
+   "title": "Clash x HOH",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "description": "CLASH is a sports show channel from House of Highlights. New episodes come out every week.",
+   "cpm": 1.25,
+   "budget_left": 2767.99,
+   "budget_total": 5000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 113,
+   "url": "https://contentrewards.com/c/campaigns/808a19c9-adc6-4486-a17d-3aaec07a08ca"
   },
   {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
@@ -620,7 +617,7 @@
    "category": "Entertainment",
    "description": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts.",
    "cpm": 2.0,
-   "budget_left": 10416.2,
+   "budget_left": 9641.16,
    "budget_total": 22000.0,
    "platforms": [
     "instagram",
@@ -628,9 +625,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 283,
+   "clippers": 333,
    "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "score": 1.564,
+   "score": 1.426,
    "min_payout": 2.0,
    "max_payout": 700.0,
    "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
@@ -656,80 +653,13 @@
    "url": "https://contentrewards.com/c/campaigns/3e947a48-1ff4-42b3-a7e6-33539fa36c9b"
   },
   {
-   "id": "ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
-   "title": "$$15,000 ThreadGuy Clipping Campaign",
-   "brand": "Reach",
-   "category": "Finance",
-   "description": "Clip ThreadGuy and get paid! Turn ThreadGuy's streams and podcast into short-form content for TikTok, Instagram Reels, and YouTube Shorts.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/TcHnAO6ThUsbCZzLfw5A2YBj",
-   "cpm": 1.0,
-   "budget_left": 12024.91,
-   "budget_total": 15000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 46,
-   "url": "https://contentrewards.com/c/campaigns/ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
-   "score": 1.164,
-   "min_payout": 10.0,
-   "max_payout": 500.0,
-   "requirements": "",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "title": "Terror on Tubi Clipping",
-   "brand": "ClipLaunch",
-   "category": "Movies \\u0026 TV",
-   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
-   "cpm": 3.0,
-   "budget_left": 1199.7700000000004,
-   "budget_total": 7500.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "clippers": 218,
-   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "score": 1.004,
-   "min_payout": 3.0,
-   "max_payout": 200.0,
-   "requirements": "",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "3654c413-6a54-4f20-88c5-7b958e6dbf2f",
-   "title": "BOXABL",
-   "brand": "Clip Farm",
-   "category": "Business",
-   "description": "Clip the best moments from BOXABL's approved footage, including factory tours, home walkthroughs, product demos and celebrity collaborations. Make BOXABL the star of every clip. New content is available in the brief, UGC is allowed, and Kanye West footage is strictly prohibited.",
-   "cpm": 2.0,
-   "budget_left": 77311.14000000001,
-   "budget_total": 145065.95,
-   "platforms": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 1175,
-   "url": "https://contentrewards.com/c/campaigns/3654c413-6a54-4f20-88c5-7b958e6dbf2f"
-  },
-  {
    "id": "7703e40f-53f5-4a86-bc35-82c9014e418c",
    "title": "$$5,300 Kazlic Clipping Campaign",
    "brand": "Reach",
    "category": "Entertainment",
    "description": "Get paid to clip content from Kazlic's IRL YouTube channel!  https://www.youtube.com/@KazlicIRL  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/B5WUFEo5UysoaLrcIrSvGtCd",
    "cpm": 0.75,
-   "budget_left": 2535.01,
+   "budget_left": 1479.81,
    "budget_total": 5320.0,
    "platforms": [
     "instagram",
@@ -738,27 +668,71 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 44,
+   "clippers": 54,
    "url": "https://contentrewards.com/c/campaigns/7703e40f-53f5-4a86-bc35-82c9014e418c",
-   "score": 0.388
+   "score": 0.327
   },
   {
-   "id": "fb653d6c-ab53-4f6f-8c0f-4052709f625b",
-   "title": "LOADOUT [ROBLOX]",
-   "brand": "BloxClips",
-   "category": "Roblox",
-   "description": "Make short videos about LOADOUT, a new Roblox FPS game from the developer of Volleyball Legends, launching Saturday, December 12. Show 1v1 and team rounds, and get viewers to join the LOADOUT Discord.",
-   "cpm": 1.5,
-   "budget_left": 1331.3600000000001,
-   "budget_total": 2130.0,
+   "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
+   "title": "Boxabl Official Clipping",
+   "brand": "Clip Farm",
+   "category": "Business",
+   "description": "Clip the best moments from BOXABL's approved footage, including factory tours, home walkthroughs, product demos and celebrity collaborations. Make BOXABL the star of every clip. New content is available in the brief, UGC is allowed, and Kanye West footage is strictly prohibited.",
+   "cpm": 1.0,
+   "budget_left": 75598.01,
+   "budget_total": 110065.95,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 1120,
+   "url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3"
+  },
+  {
+   "id": "ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+   "title": "$$15,000 ThreadGuy Clipping Campaign",
+   "brand": "Reach",
+   "category": "Finance",
+   "description": "Clip ThreadGuy and get paid! Turn ThreadGuy's streams and podcast into short-form content for TikTok, Instagram Reels, and YouTube Shorts.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/TcHnAO6ThUsbCZzLfw5A2YBj",
+   "cpm": 1.0,
+   "budget_left": 11407.39,
+   "budget_total": 15000.0,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 87,
-   "url": "https://contentrewards.com/c/campaigns/fb653d6c-ab53-4f6f-8c0f-4052709f625b"
+   "clippers": 50,
+   "url": "https://contentrewards.com/c/campaigns/ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+   "score": 1.113,
+   "min_payout": 10.0,
+   "max_payout": 500.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
+  },
+  {
+   "id": "222867c0-d182-4a4a-bfc9-9d30c13b3079",
+   "title": "Bad Taste Clipping",
+   "brand": "Clip Farm",
+   "category": "Entertainment",
+   "description": "Bad Taste is a food game show by Sorted Food on YouTube. Clip the best bites and reactions. Get people to watch the full show on YouTube.",
+   "cpm": 1.5,
+   "budget_left": 1024.9499999999998,
+   "budget_total": 6000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 101,
+   "url": "https://contentrewards.com/c/campaigns/222867c0-d182-4a4a-bfc9-9d30c13b3079",
+   "score": 0.564
   },
   {
    "id": "d286059b-767b-4b53-a807-8a965c3b6fca",
@@ -767,7 +741,7 @@
    "category": "News \\u0026 Politics",
    "description": "Create short clips from the approved Tucker Carlson video. Pick a strong question, exchange, or story, and edit it with clear captions and enough context to keep the original meaning intact.",
    "cpm": 1.0,
-   "budget_left": 2469.5,
+   "budget_left": 1298.7199999999998,
    "budget_total": 5000.0,
    "platforms": [
     "instagram",
@@ -777,7 +751,7 @@
    "requires_application": false,
    "clippers": 37,
    "url": "https://contentrewards.com/c/campaigns/d286059b-767b-4b53-a807-8a965c3b6fca",
-   "score": 0.519
+   "score": 0.438
   },
   {
    "id": "1315a1a0-f644-438d-a38b-8a2c3049be6e",
@@ -786,7 +760,7 @@
    "category": "Gambling",
    "description": "Create original TikTok, YouTube Shorts or Instagram Reels featuring CrownCards visuals and all 3 promo codes. Read the guide before posting.",
    "cpm": 3.0,
-   "budget_left": 735.8199999999999,
+   "budget_left": 720.81,
    "budget_total": 1000.0,
    "platforms": [
     "instagram",
@@ -794,9 +768,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 36,
+   "clippers": 37,
    "url": "https://contentrewards.com/c/campaigns/1315a1a0-f644-438d-a38b-8a2c3049be6e",
-   "score": 1.198,
+   "score": 1.193,
    "min_payout": 3.0,
    "max_payout": 200.0,
    "requirements": "",
@@ -810,7 +784,7 @@
    "category": "Technology",
    "description": "Make slideshows that talk to home service owners: plumbers, roofers, HVAC, electricians, cleaners, landscapers and more. Plug Groups Watcher, which sends an alert within 60 seconds when someone in a Facebook group asks for their service, so they reply first and get the lead.",
    "cpm": 4.0,
-   "budget_left": 827.53,
+   "budget_left": 817.24,
    "budget_total": 1000.0,
    "platforms": [
     "facebook",
@@ -829,7 +803,7 @@
    "category": "Roblox",
    "description": "Earn $1.50 per 1,000 views promoting ExoticLoot, a Roblox marketplace for MM2, Adopt Me! and Blox Fruits items. Create entertaining promotional videos showcasing rare items, affordable prices and exclusive discounts.",
    "cpm": 1.5,
-   "budget_left": 916.75,
+   "budget_left": 908.84,
    "budget_total": 1000.0,
    "platforms": [
     "instagram",
@@ -847,14 +821,14 @@
    "category": "Music",
    "description": "Get paid per view to edit Swizztech's \\'Vodka Only (Club Mix)\\' on TikTok + IG. Lanes: GTA VI clubs, heists, radio-swap drives; party \\u0026 club text-on-screen edits; funny TV/movie party scenes. Song first, minimal commentary. Official sound only. 21+ audience. Read brief. Max Payout $200+",
    "cpm": 1.0,
-   "budget_left": 1030.79,
+   "budget_left": 868.55,
    "budget_total": 1050.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 3,
+   "clippers": 4,
    "url": "https://contentrewards.com/c/campaigns/d5db90ee-b239-4e2f-8b01-ea432d25a563"
   },
   {
@@ -864,7 +838,7 @@
    "category": "News \\u0026 Politics",
    "description": "Clip Howard Lutnick on different podcasts and news outlets we provide!",
    "cpm": 1.35,
-   "budget_left": 2978.38,
+   "budget_left": 2183.76,
    "budget_total": 7000.0,
    "platforms": [
     "instagram",
@@ -872,9 +846,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 60,
+   "clippers": 70,
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
-   "score": 0.718
+   "score": 0.636
   },
   {
    "id": "8cc23999-2d01-4003-b44d-3ccbdcfb989e",
@@ -883,7 +857,7 @@
    "category": "iOS App",
    "description": "Sparkle offers camera filters, AI Retakes, and vintage photo restore. Post short videos showing off features (Retake recommended). For free Premium, send your Sparkle account email by Instagram DM to @sparkle.app or email Support@looksmaxify.me.",
    "cpm": 2.0,
-   "budget_left": 296.88,
+   "budget_left": 337.16999999999996,
    "budget_total": 1000.0,
    "platforms": [
     "instagram",
@@ -891,7 +865,7 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 21,
+   "clippers": 18,
    "url": "https://contentrewards.com/c/campaigns/8cc23999-2d01-4003-b44d-3ccbdcfb989e"
   },
   {
@@ -899,8 +873,8 @@
    "title": "SKARS LYRIC CLIPPING CAMPAIGN",
    "brand": "Clip Time",
    "category": "Music",
-   "description": "Join the Skars lyric campaign! Turn his music into captivating lyric edits, share them across social media, and get paid for the views you generate. 0.75$- 1000views",
-   "cpm": 0.75,
+   "description": "Join the Skars lyric campaign! Turn his music into captivating lyric edits, share them across social media, and get paid for the views you generate. 1 $- 1000views",
+   "cpm": 1.0,
    "budget_left": 1000.0,
    "budget_total": 1000.0,
    "platforms": [
@@ -912,13 +886,31 @@
    "url": "https://contentrewards.com/c/campaigns/72400b5a-845f-4120-8ddb-fa0ebd675f4e"
   },
   {
+   "id": "eaa90991-b29d-4713-9985-92e2f5b72912",
+   "title": "pips.orbs.world | Free Games, Play Now",
+   "brand": "NXID",
+   "category": "Gaming",
+   "description": "Make short videos of yourself playing Pips, a free browser arcade. Dozens of original games, no download, instant play. Show real gameplay and say Pips. Face or faceless with voiceover. Play: https://pips.orbs.world/?utm_source=whop\\u0026utm_medium=ugc\\u0026utm_campaign=whop01\\u0026audience=brief",
+   "cpm": 1.5,
+   "budget_left": 1994.84,
+   "budget_total": 2000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 4,
+   "url": "https://contentrewards.com/c/campaigns/eaa90991-b29d-4713-9985-92e2f5b72912"
+  },
+  {
    "id": "66e35ada-546a-4fb6-be9e-9974798c03f3",
    "title": "Countdown NYE '26 | Repository Edits + Reposts",
    "brand": "Artist Influence",
    "category": "Music",
    "description": "Get paid per view to clip Countdown NYE on TikTok + IG. Repost and edit the official Countdown NYE clips (text clips included) to build hype for New Year's Eve. Tag @countdownnye in a fun caption like \\'oh we will so be there.\\' Multiple posts allowed. Read brief below. Max Payout $200+",
    "cpm": 1.0,
-   "budget_left": 1495.83,
+   "budget_left": 1493.99,
    "budget_total": 2000.0,
    "platforms": [
     "instagram",
@@ -935,7 +927,7 @@
    "category": "Music",
    "description": "Get paid per view to clip Jamie Jones x Emmanuel Jal's \\'Shawang\\' on TikTok, IG Reels \\u0026 YT Shorts. Official live footage from Jamie's world tour: land the chant as the crowd goes up. Performance, quotes, on the road, Track ID \\u0026 collab edits. Read brief below.",
    "cpm": 1.0,
-   "budget_left": 1064.94,
+   "budget_left": 1061.26,
    "budget_total": 1150.0,
    "platforms": [
     "instagram",
@@ -943,25 +935,8 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 42,
+   "clippers": 43,
    "url": "https://contentrewards.com/c/campaigns/570a4648-547f-4677-9991-c7a2a4084692"
-  },
-  {
-   "id": "508cacc7-530a-42f5-95b4-9b9c59488cbc",
-   "title": "Will Clarke - Dance With Me | Drive Edits + Repost",
-   "brand": "Artist Influence",
-   "category": "Music",
-   "description": "Get paid per view to clip Will Clarke's \\'Dance With Me\\' on TikTok. Make high-energy edits from the official content repository, or rework and repost edits from our edit repo. Hook in 2s, biggest moment on the drop. Tag @djwillclarke. Multiple posts allowed. Read brief below. Max Payout $200+",
-   "cpm": 1.0,
-   "budget_left": 894.23,
-   "budget_total": 1150.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "clippers": 3,
-   "url": "https://contentrewards.com/c/campaigns/508cacc7-530a-42f5-95b4-9b9c59488cbc"
   },
   {
    "id": "d2faac69-c6a1-45e9-9c12-6e31055a700d",
@@ -970,7 +945,7 @@
    "category": "Music",
    "description": "Get paid per view to clip DJMIAMI's \\'Vive Bonito\\' on TikTok. Spanish quote \\u0026 buenos días posts, line-by-line lyric videos, and beach/travel lifestyle edits with \\'Vive bonito\\' on screen. Sunset vibes, warm and shareable. Multiple posts allowed. Read brief below. Max Payout $200+",
    "cpm": 1.0,
-   "budget_left": 1000.47,
+   "budget_left": 993.64,
    "budget_total": 1100.0,
    "platforms": [
     "instagram",
@@ -981,22 +956,21 @@
    "url": "https://contentrewards.com/c/campaigns/d2faac69-c6a1-45e9-9c12-6e31055a700d"
   },
   {
-   "id": "82e8acef-29d8-40a5-a0d2-4e40a9fbfd82",
-   "title": "ForgeGUI [UNLIMITED]",
-   "brand": "BloxClips",
-   "category": "Technology",
-   "description": "ForgeGUI is an AI-powered Roblox development tool that lets you build games, scripts, and systems using simple prompts. Create engaging Roblox short-form content showcasing what’s possible with ForgeGUI!",
+   "id": "508cacc7-530a-42f5-95b4-9b9c59488cbc",
+   "title": "Will Clarke - Dance With Me | Drive Edits + Repost",
+   "brand": "Artist Influence",
+   "category": "Music",
+   "description": "Get paid per view to clip Will Clarke's \\'Dance With Me\\' on TikTok. Make high-energy edits from the official content repository, or rework and repost edits from our edit repo. Hook in 2s, biggest moment on the drop. Tag @djwillclarke. Multiple posts allowed. Read brief below. Max Payout $200+",
    "cpm": 1.0,
-   "budget_left": 7022.169999999984,
-   "budget_total": 301400.35,
+   "budget_left": 891.8399999999999,
+   "budget_total": 1150.0,
    "platforms": [
     "instagram",
-    "tiktok",
-    "youtube"
+    "tiktok"
    ],
    "requires_application": false,
-   "clippers": 4733,
-   "url": "https://contentrewards.com/c/campaigns/82e8acef-29d8-40a5-a0d2-4e40a9fbfd82"
+   "clippers": 2,
+   "url": "https://contentrewards.com/c/campaigns/508cacc7-530a-42f5-95b4-9b9c59488cbc"
   },
   {
    "id": "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
@@ -1005,7 +979,7 @@
    "category": "Music",
    "description": "Clippers will post TikTok videos from the content folder provided set to the official audio.  Mute the clip and use the tiktok audio link provided.",
    "cpm": 1.0,
-   "budget_left": 527.5,
+   "budget_left": 524.3199999999999,
    "budget_total": 1000.0,
    "platforms": [
     "tiktok"
@@ -1015,22 +989,27 @@
    "url": "https://contentrewards.com/c/campaigns/1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b"
   },
   {
-   "id": "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
-   "title": "WatchMeWin Clipping",
-   "brand": "WMW CLIPPING",
-   "category": "Entertainment",
-   "description": "Clippo un nopelni 🎬💸",
-   "cpm": 0.8,
-   "budget_left": 329.15000000000146,
-   "budget_total": 47196.0,
+   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "title": "Terror on Tubi Clipping",
+   "brand": "ClipLaunch",
+   "category": "Movies \\u0026 TV",
+   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
+   "cpm": 3.0,
+   "budget_left": 705.7299999999996,
+   "budget_total": 7500.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 207,
-   "url": "https://contentrewards.com/c/campaigns/2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
-   "score": 0.233
+   "clippers": 219,
+   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "score": 0.923,
+   "min_payout": 6.0,
+   "max_payout": 200.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
   },
   {
    "id": "0afd04db-e183-4411-9957-0b890ef272b5",
@@ -1039,7 +1018,7 @@
    "category": "Entertainment",
    "description": "🔥 Call of Duty MW4 انضم إلى حملة كليبينغ    انشر مقاطع قصيرة عن اللعبة على حساباتك، واحصل على أرباح حسب عدد المشاهدات  المحتوى  جاهز عليك ان تقص و تنزل فقط",
    "cpm": 0.8,
-   "budget_left": 6768.779999999999,
+   "budget_left": 6665.52,
    "budget_total": 26300.0,
    "platforms": [
     "instagram",
@@ -1051,13 +1030,31 @@
    "url": "https://contentrewards.com/c/campaigns/0afd04db-e183-4411-9957-0b890ef272b5"
   },
   {
+   "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
+   "title": "Clips Hablando - 1$ por cada 1000 visitas",
+   "brand": "Carlos Esparraga Clipping",
+   "category": "Personal Brand",
+   "description": "Gana dinero clipeando a Carlos Esparraga.",
+   "cpm": 1.0,
+   "budget_left": 2328.96,
+   "budget_total": 10000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": true,
+   "clippers": 41,
+   "url": "https://contentrewards.com/c/campaigns/de90f251-a49f-420d-af26-1da73ba09e8f"
+  },
+  {
    "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
    "title": "Call of Duty MW4 (en Français)",
    "brand": "French Clipping",
    "category": "Entertainment",
    "description": "Rejoins la campagne de clipping française officielle de Call of Duty MW4🔥 Poste des clips sur MW4, et gagne de l'argent 💸",
    "cpm": 1.0,
-   "budget_left": 3148.41,
+   "budget_left": 3128.2299999999996,
    "budget_total": 23000.0,
    "platforms": [
     "instagram",
@@ -1067,26 +1064,27 @@
    "requires_application": false,
    "clippers": 98,
    "url": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
-   "score": 0.511
+   "score": 0.51
   },
   {
-   "id": "d9aa9f9e-79d7-4e0a-81bd-57179f58c79a",
-   "title": "Viral.Clipz X Ahmed Al-Kadri ",
-   "brand": "Viral Clipz",
-   "category": "Entertainment",
-   "description": "💪🏽 Help Ahmed Al Kadri take over the internet! Clip his funniest moments, wildest reactions, and most relatable jokes into viral content. Post across TikTok, Instagram Reels, and YouTube Shorts. Make people laugh, stop the scroll, and turn every clip into a potential viral hit! 🔥",
-   "cpm": 0.75,
-   "budget_left": 860.13,
-   "budget_total": 1400.0,
+   "id": "401f9458-d426-47fb-9f8f-83002a162cb5",
+   "title": "Jason Wojo Clipping | Coach \\u0026 Mentor | Viral Clips",
+   "brand": "Jason Wojo",
+   "category": "Coach \\u0026 Mentor",
+   "description": "Clip Jason Wojo's Content To Push More YouTube Subscribers: Clip From Podcasts, Events, Speeches, Keynotes, YouTube Long Form and Front Facing Content Already!",
+   "cpm": 1.0,
+   "budget_left": 1024.7700000000004,
+   "budget_total": 20400.0,
    "platforms": [
+    "facebook",
     "instagram",
     "tiktok",
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 27,
-   "url": "https://contentrewards.com/c/campaigns/d9aa9f9e-79d7-4e0a-81bd-57179f58c79a",
-   "score": 0.311
+   "clippers": 453,
+   "url": "https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5",
+   "score": 0.271
   },
   {
    "id": "0ac1cf8c-9b76-4ae4-843a-bc81b4797440",
@@ -1095,13 +1093,13 @@
    "category": "Lifestyle",
    "description": "Post AI slideshows for Listables using proven VIRAL formats we give you. $1 CPM + Success Guide \\u0026 1-on-1 coaching.",
    "cpm": 1.0,
-   "budget_left": 15166.89,
+   "budget_left": 14906.95,
    "budget_total": 20000.0,
    "platforms": [
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 396,
+   "clippers": 400,
    "url": "https://contentrewards.com/c/campaigns/0ac1cf8c-9b76-4ae4-843a-bc81b4797440"
   },
   {
@@ -1111,7 +1109,7 @@
    "category": "",
    "description": "Post UGC for Content Rewards, and get paid $3 per 1k views. This is for English content that targets tier 1 audience.",
    "cpm": 3.0,
-   "budget_left": 3740.5,
+   "budget_left": 3736.4699999999993,
    "budget_total": 18000.0,
    "platforms": [
     "instagram",
@@ -1124,40 +1122,37 @@
    "url": "https://contentrewards.com/c/campaigns/6e8cb2c6-7724-44a4-83da-66697acb20af"
   },
   {
-   "id": "7ea48b1f-51f6-485c-86ce-665fe92a4125",
-   "title": "Scott Leonard YouTube",
-   "brand": "Scott Leonard",
-   "category": "Personal Brand",
-   "description": "Create short-form clips from Scott Leonard's YouTube LIVE streams tab. Find moments on motivation, mindset, personal growth, business, and commentary. Make engaging standalone clips for TikTok, IG, YouTube, and Facebook. Where possible, promote donelosing.com or show it as small on-screen text.",
-   "cpm": 1.25,
-   "budget_left": 587.6700000000001,
-   "budget_total": 1000.0,
-   "platforms": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 50,
-   "url": "https://contentrewards.com/c/campaigns/7ea48b1f-51f6-485c-86ce-665fe92a4125",
-   "score": 0.474
-  },
-  {
    "id": "2549ea0b-bead-4e60-aeab-78c351446dfc",
    "title": "Ziggy [Viral Slideshows]",
    "brand": "Bounty",
    "category": "Language Learning",
    "description": "Make TikTok slideshows that get people curious about learning sign language and send them to Ziggy, the ASL learning app. Slideshows only, no videos. Pick one of our two formats and post from a dedicated account. Only use signs from the official Ziggy app. Read the full guidelines before posting.",
    "cpm": 1.0,
-   "budget_left": 6780.389999999999,
+   "budget_left": 6340.379999999999,
    "budget_total": 15000.0,
    "platforms": [
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 64,
+   "clippers": 63,
    "url": "https://contentrewards.com/c/campaigns/2549ea0b-bead-4e60-aeab-78c351446dfc"
+  },
+  {
+   "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
+   "title": "$$10,000 o13 Sound Pool Campaign",
+   "brand": "ClippedIn",
+   "category": "Music",
+   "description": "o13 Sound Pool: 13 songs, one budget. Pick one song per clip and use its official sound, all other audio muted. Caption must include \\'Song by Artist\\'. 60%+ Tier 1 audience. $1 CPM, up to $200 per clip. Full rules and the song list in the guidelines.",
+   "cpm": 1.0,
+   "budget_left": 873.7600000000002,
+   "budget_total": 10000.0,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "clippers": 31,
+   "url": "https://contentrewards.com/c/campaigns/2950c5e8-e346-4494-9ebc-ed6665ff7b50"
   },
   {
    "id": "488d8a64-6c64-446d-8038-b74001934705",
@@ -1166,7 +1161,7 @@
    "category": "Documentary",
    "description": "Post our clips of Nepal's honey hunters: men on rope ladders 200m up a cliff, harvesting wild mad honey. Best fit: documentary, rare food, expedition and travel pages.   Also post our talking head clips  and only Clip in English will be accepted",
    "cpm": 1.5,
-   "budget_left": 2762.0599999999995,
+   "budget_left": 2675.3600000000006,
    "budget_total": 11500.0,
    "platforms": [
     "facebook",
@@ -1176,7 +1171,7 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 90,
+   "clippers": 93,
    "url": "https://contentrewards.com/c/campaigns/488d8a64-6c64-446d-8038-b74001934705"
   },
   {
@@ -1186,7 +1181,7 @@
    "category": "Gaming",
    "description": "Make original short-form videos that send gamers to ne.ba/clip. Use code CLIP for 5% off games, gift cars and PSN/Xbox top-ups on Eneba. Post on TikTok, Reels or Shorts. Include #Ad. Read the full brief and rues before posting.",
    "cpm": 2.5,
-   "budget_left": 4223.93,
+   "budget_left": 4223.7300000000005,
    "budget_total": 10100.77,
    "platforms": [
     "instagram",
@@ -1204,13 +1199,49 @@
    "sources": []
   },
   {
+   "id": "796d5d55-c4ae-4172-9670-4afd85668a4d",
+   "title": "Clip Rex Orange County, No Comfort + North West",
+   "brand": "D\\u0026S Distribution \\u0026 Seeding",
+   "category": "Hip-Hop \\u0026 Rap",
+   "description": "Clip the newest Call It A Day: Rex Orange County (just dropped, clip this first). Also open: Nepal on No Comfort Detours, plus one proven winner, North West on Call It A Day. TikTok, Reels, Shorts and X. $1 per 1K views, up to $100 a clip.",
+   "cpm": 1.0,
+   "budget_left": 992.7900000000009,
+   "budget_total": 10000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 120,
+   "url": "https://contentrewards.com/c/campaigns/796d5d55-c4ae-4172-9670-4afd85668a4d"
+  },
+  {
+   "id": "40046522-56d9-45ad-9198-faea8eca90c6",
+   "title": "GTA 6 Music Clipping Campaign",
+   "brand": "Placements",
+   "category": "Music",
+   "description": "Create GTA 6 themed content using specified audio.",
+   "cpm": 0.5,
+   "budget_left": 544.2299999999996,
+   "budget_total": 7850.69,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "clippers": 42,
+   "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6"
+  },
+  {
    "id": "c9617009-53cb-4885-8ffc-b655f7c128b3",
    "title": "TradeLens [SLIDESHOWS]",
    "brand": "Reachify",
    "category": "Trading",
    "description": "Create tiktok slideshows about the tradelens app following the guidelines",
    "cpm": 1.25,
-   "budget_left": 2743.56,
+   "budget_left": 2740.42,
    "budget_total": 6000.0,
    "platforms": [
     "tiktok"
@@ -1220,31 +1251,13 @@
    "url": "https://contentrewards.com/c/campaigns/c9617009-53cb-4885-8ffc-b655f7c128b3"
   },
   {
-   "id": "27373fdf-e0f4-436e-a420-1102914639f4",
-   "title": "Stylit AI Outfit App | Up to $1,000 per Video",
-   "brand": "Gorka Studio",
-   "category": "Fashion",
-   "description": "Make short videos showing Stylit, the app that puts outfits on you with AI. Built for AI and faceless creators, real faces welcome too. Proven formats, scripts, AI video generator, and personal coaching in our creator Discord. No follower minimum. $3 per 1,000 views, up to $1,000 per video.",
-   "cpm": 3.0,
-   "budget_left": 1995.6900000000005,
-   "budget_total": 4949.89,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 38,
-   "url": "https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4"
-  },
-  {
    "id": "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
    "title": "META-KLAGE | $5,000 Budget | $2 CPM",
    "brand": "Clipping Outlaws",
    "category": "Politics",
    "description": "Facebook and Instagram tracked users across Germany for years, and German courts have started ruling in their favor. Meta-Klage checks for free if you’re owed compensation.",
    "cpm": 2.0,
-   "budget_left": 3345.12,
+   "budget_left": 3328.58,
    "budget_total": 5000.0,
    "platforms": [
     "instagram",
@@ -1252,7 +1265,7 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 72,
+   "clippers": 75,
    "url": "https://contentrewards.com/c/campaigns/7b094e71-4021-4c56-95ad-e1c0c3cd7f1a"
   },
   {
@@ -1262,7 +1275,7 @@
    "category": "Personal Brand",
    "description": "Gana dinero clippeando a Carlota Sabina",
    "cpm": 1.0,
-   "budget_left": 993.6999999999998,
+   "budget_left": 770.6099999999997,
    "budget_total": 5000.0,
    "platforms": [
     "instagram",
@@ -1274,32 +1287,13 @@
    "url": "https://contentrewards.com/c/campaigns/7610267f-aa08-45b4-9975-6acf0faeca1a"
   },
   {
-   "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
-   "title": "Pokemon Clipping !",
-   "brand": "Clipperazzi",
-   "category": "Mobile App",
-   "description": "A campaign to clip content for an app that estimates Value of Pokemon Cards.",
-   "cpm": 1.5,
-   "budget_left": 1849.65,
-   "budget_total": 4600.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 114,
-   "url": "https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
-   "score": 0.629
-  },
-  {
    "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
    "title": "Kim Constable · FAN PAGE CLIPPING",
    "brand": "creatorXchange",
    "category": "Health \\u0026 Wellness",
    "description": "Run a Kim Constable fan page and clip her best moments from her YouTube: myth busting, menopause and midlife fat loss, mindset and transformations. Hook in the first second, tag @kimconstableofficial and keep her YouTube link in your bio. Kim only pages, no product promo, no medical claims.",
    "cpm": 2.0,
-   "budget_left": 3433.38,
+   "budget_left": 3281.1400000000003,
    "budget_total": 4500.0,
    "platforms": [
     "instagram",
@@ -1307,9 +1301,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 273,
+   "clippers": 275,
    "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "score": 0.863
+   "score": 0.846
   },
   {
    "id": "f54dd017-cca5-4bf9-abc3-6b69545f814b",
@@ -1318,7 +1312,7 @@
    "category": "Sports",
    "description": "Create engaging short-form clips using approved Bucket Golf YouTube content on dedicated fan pages. Showcase gameplay, entertaining moments, and reactions to build brand awareness, drive traffic to the Bucket Golf website, and encourage viewers to follow the official accounts. Earn $1.75 per 1,000 v",
    "cpm": 1.65,
-   "budget_left": 132.89999999999964,
+   "budget_left": 130.8100000000004,
    "budget_total": 4250.0,
    "platforms": [
     "instagram",
@@ -1336,7 +1330,7 @@
    "category": "",
    "description": "Maven's DumbMoneyHunter shares unfiltered moments of financial wins and failures.  ALL CONTENT RESOURCES",
    "cpm": 1.2,
-   "budget_left": 1204.0700000000002,
+   "budget_left": 1204.6399999999999,
    "budget_total": 4190.0,
    "platforms": [
     "instagram",
@@ -1345,9 +1339,9 @@
     "youtube"
    ],
    "requires_application": true,
-   "clippers": 337,
+   "clippers": 335,
    "url": "https://contentrewards.com/c/campaigns/ed901480-3b3d-4948-bb2f-3271c3bf06d5",
-   "score": 0.361
+   "score": 0.362
   },
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
@@ -1356,7 +1350,7 @@
    "category": "Technology",
    "description": "If you understand the psychology of the charts and know how to construct high-impact, scroll-stopping loops, we will give you the raw ammunition. Take the footage, map out aggressive cuts.Choose your file, engineer the hook, and claim your rewards. Speed wins.",
    "cpm": 3.0,
-   "budget_left": 1191.2800000000002,
+   "budget_left": 1177.4699999999998,
    "budget_total": 4000.0,
    "platforms": [
     "instagram",
@@ -1364,9 +1358,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 3197,
+   "clippers": 3237,
    "url": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
-   "score": 0.544
+   "score": 0.542
   },
   {
    "id": "7659f49e-0000-4910-9ab5-2a2b96c9f666",
@@ -1375,7 +1369,7 @@
    "category": "Health \\u0026 Wellness",
    "description": "Get paid to create engaging content for Dr. Deep, a Korean skincare brand featuring the TT Cream — a gentle exfoliating spot cream designed to help smooth the appearance of bumpy-looking skin.",
    "cpm": 1.0,
-   "budget_left": 2819.87,
+   "budget_left": 2815.7,
    "budget_total": 4000.0,
    "platforms": [
     "instagram",
@@ -1392,16 +1386,16 @@
    "category": "Lifestyle",
    "description": "Welcome to the official Trades By Sci Clipping Team.  Turn content into views and views into money. Clip the best moments, post consistently, and get rewarded for your work.  Stay active. Stay creative. Get paid.",
    "cpm": 1.0,
-   "budget_left": 588.1500000000001,
+   "budget_left": 451.32000000000016,
    "budget_total": 4000.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 92,
+   "clippers": 93,
    "url": "https://contentrewards.com/c/campaigns/586210f7-cf29-438c-886d-66f18f73839a",
-   "score": 0.354
+   "score": 0.344
   },
   {
    "id": "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
@@ -1410,7 +1404,7 @@
    "category": "Current Events",
    "description": "Clip les opérations à Gaza de l'ONG et poste les sur TikTok, Youtube Short et Instagram Reels.",
    "cpm": 2.5,
-   "budget_left": 1741.89,
+   "budget_left": 1540.84,
    "budget_total": 3500.0,
    "platforms": [
     "facebook",
@@ -1419,7 +1413,7 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 25,
+   "clippers": 30,
    "url": "https://contentrewards.com/c/campaigns/5776f8a8-d3f0-4dc8-81cd-161b5eaf218d"
   },
   {
@@ -1429,7 +1423,7 @@
    "category": "Entertainment",
    "description": "Clip official August Moor reaction streams and podcast moments to earn automated payouts at $2.50 CPM. Review our official guidelines doc for mandatory watermark placement, approved assets, and editing rules.",
    "cpm": 2.5,
-   "budget_left": 747.8899999999999,
+   "budget_left": 739.46,
    "budget_total": 3218.77,
    "platforms": [
     "instagram",
@@ -1439,12 +1433,28 @@
    "requires_application": false,
    "clippers": 30,
    "url": "https://contentrewards.com/c/campaigns/d425dd80-81d0-41ca-8d1e-b9a91660fd62",
-   "score": 1.012,
+   "score": 1.011,
    "min_payout": 7.5,
    "max_payout": 250.0,
    "requirements": "1 rule Visible once you join Join to unlock 1 rule, 6 requirements, and 3 files Join Campaign",
    "reference_links": [],
    "sources": []
+  },
+  {
+   "id": "722616d3-c98e-4821-810c-f2d88c0edee5",
+   "title": "S9 Trades Clips ",
+   "brand": "S9Trades",
+   "category": "Entertainment",
+   "description": "Clip S9 Trades and get paid 1.50$ for 1k views",
+   "cpm": 1.5,
+   "budget_left": 1092.08,
+   "budget_total": 3000.0,
+   "platforms": [
+    "tiktok"
+   ],
+   "requires_application": false,
+   "clippers": 1097,
+   "url": "https://contentrewards.com/c/campaigns/722616d3-c98e-4821-810c-f2d88c0edee5"
   },
   {
    "id": "8cea2f0d-87e7-4ab7-8a47-ee7e84c6706d",
@@ -1453,7 +1463,7 @@
    "category": "",
    "description": "$af",
    "cpm": 1.0,
-   "budget_left": 405.1199999999999,
+   "budget_left": 365.53999999999996,
    "budget_total": 3000.0,
    "platforms": [
     "instagram",
@@ -1461,9 +1471,9 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 532,
+   "clippers": 535,
    "url": "https://contentrewards.com/c/campaigns/8cea2f0d-87e7-4ab7-8a47-ee7e84c6706d",
-   "score": 0.233
+   "score": 0.231
   },
   {
    "id": "926e1b7f-1030-4333-a557-f99d9f891437",
@@ -1472,16 +1482,16 @@
    "category": "Coaching \\u0026 Consulting",
    "description": "Ryan Zofay is an 9 figure business owner, author, speaker, podcast host, and personal development leader. Clip Ryan’s best moments, share them on TikTok and Instagram, and get paid for every qualified view.",
    "cpm": 0.75,
-   "budget_left": 1953.34,
+   "budget_left": 1945.36,
    "budget_total": 3000.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
    "requires_application": false,
-   "clippers": 44,
+   "clippers": 47,
    "url": "https://contentrewards.com/c/campaigns/926e1b7f-1030-4333-a557-f99d9f891437",
-   "score": 0.358
+   "score": 0.355
   },
   {
    "id": "6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
@@ -1490,7 +1500,7 @@
    "category": "iOS App",
    "description": "Lookist rates your face out of 10 and shows what to improve. Make short videos where someone gets their Lookist score and reacts. Show the real app and the score screen. English, with a mostly US audience. Paid per 1,000 verified views. Example clips are attached.",
    "cpm": 0.5,
-   "budget_left": 656.4200000000001,
+   "budget_left": 643.3800000000001,
    "budget_total": 3000.0,
    "platforms": [
     "instagram",
@@ -1508,7 +1518,7 @@
    "category": "Health \\u0026 Wellness",
    "description": "Create viral clips from Organic Tarzan's (Austin) content. See the clipper brief below for rules \\u0026 requirements.",
    "cpm": 2.0,
-   "budget_left": 293.96000000000004,
+   "budget_left": 282.3899999999999,
    "budget_total": 2822.0,
    "platforms": [
     "instagram",
@@ -1526,7 +1536,7 @@
    "category": "Podcasts",
    "description": "Clip the newest Chris Heyn Show episode. Find the best moments, make them engaging, and post on TikTok, Reels and Shorts. Get paid per view.",
    "cpm": 1.5,
-   "budget_left": 519.22,
+   "budget_left": 519.1600000000001,
    "budget_total": 2500.0,
    "platforms": [
     "instagram",
@@ -1541,13 +1551,36 @@
  ],
  "top": [
   {
+   "id": "fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
+   "title": "DAISE POP UP Clipping ",
+   "brand": "Clip Influence",
+   "category": "Entertainment",
+   "description": "Create viral clips for The DAISE Sweet Spot and earn $2 per 1,000 views! Use pop-up footage to build FOMO for the Manchester and Chicago stops while showcasing DAISE as collectible, giftable beauty for Gen Z.",
+   "cpm": 3.0,
+   "budget_left": 9356.99,
+   "budget_total": 10000.0,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "clippers": 10,
+   "url": "https://contentrewards.com/c/campaigns/fcfc98d5-6897-4e4e-9992-ca32bbf320d9",
+   "score": 3.161,
+   "min_payout": 3.0,
+   "max_payout": 600.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
+  },
+  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "category": "Entertainment",
    "description": "Clip the best moments from the new Minami Story Trailer. Post to TikTok, Instagram, and YouTube Shorts.",
    "cpm": 2.4,
-   "budget_left": 34609.4,
+   "budget_left": 33771.98,
    "budget_total": 46167.72,
    "platforms": [
     "instagram",
@@ -1555,11 +1588,35 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 410,
+   "clippers": 433,
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "score": 2.768,
+   "score": 2.728,
    "min_payout": 2.4,
    "max_payout": 800.0,
+   "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
+   "reference_links": [],
+   "sources": []
+  },
+  {
+   "id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "description": "Clip highlights of Persona 4 Revival from the P30th orchestra at The Game Awards. Add your own reaction, commentary, or perspective to every post. Post on TikTok, Instagram Reels, or YouTube Shorts.",
+   "cpm": 2.5,
+   "budget_left": 10670.14,
+   "budget_total": 12000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 57,
+   "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "score": 2.625,
+   "min_payout": 2.5,
+   "max_payout": 600.0,
    "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
    "reference_links": [],
    "sources": []
@@ -1571,7 +1628,7 @@
    "category": "Entertainment",
    "description": "Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money for every view.",
    "cpm": 1.5,
-   "budget_left": 116029.65,
+   "budget_left": 115784.73,
    "budget_total": 120000.0,
    "platforms": [
     "instagram",
@@ -1579,60 +1636,12 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 242,
+   "clippers": 254,
    "url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
-   "score": 1.975,
+   "score": 1.953,
    "min_payout": 2.25,
    "max_payout": 350.0,
    "requirements": "1 rule Visible once you join Join to unlock 1 rule and 1 file Join Campaign",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "title": "My Mini Pregnant Doll V5 Clipping",
-   "brand": "Clip Influence",
-   "category": "Consumer Brand",
-   "description": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
-   "cpm": 1.15,
-   "budget_left": 22281.91,
-   "budget_total": 30000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 57,
-   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "score": 1.927,
-   "min_payout": 1.15,
-   "max_payout": 500.0,
-   "requirements": "",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
-   "brand": "Clipping Culture",
-   "category": "Entertainment",
-   "description": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts.",
-   "cpm": 2.0,
-   "budget_left": 10416.2,
-   "budget_total": 22000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 283,
-   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "score": 1.564,
-   "min_payout": 2.0,
-   "max_payout": 700.0,
-   "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
    "reference_links": [],
    "sources": []
   },
@@ -1643,7 +1652,7 @@
    "category": "Gaming",
    "description": "Make original short-form videos that send gamers to ne.ba/clip. Use code CLIP for 5% off games, gift cars and PSN/Xbox top-ups on Eneba. Post on TikTok, Reels or Shorts. Include #Ad. Read the full brief and rues before posting.",
    "cpm": 2.5,
-   "budget_left": 4223.93,
+   "budget_left": 4223.7300000000005,
    "budget_total": 10100.77,
    "platforms": [
     "instagram",
@@ -1657,6 +1666,30 @@
    "min_payout": 5.0,
    "max_payout": 500.0,
    "requirements": "",
+   "reference_links": [],
+   "sources": []
+  },
+  {
+   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
+   "brand": "Clipping Culture",
+   "category": "Entertainment",
+   "description": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts.",
+   "cpm": 2.0,
+   "budget_left": 9641.16,
+   "budget_total": 22000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 333,
+   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "score": 1.426,
+   "min_payout": 2.0,
+   "max_payout": 700.0,
+   "requirements": "2 rules Visible once you join Join to unlock 2 rules and 2 files Join Campaign",
    "reference_links": [],
    "sources": []
   },
@@ -1684,13 +1717,37 @@
    "sources": []
   },
   {
+   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "title": "My Mini Pregnant Doll V5 Clipping",
+   "brand": "Clip Influence",
+   "category": "Consumer Brand",
+   "description": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama.",
+   "cpm": 1.0,
+   "budget_left": 15416.47,
+   "budget_total": 30000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 124,
+   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "score": 1.233,
+   "min_payout": 1.1,
+   "max_payout": 500.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
+  },
+  {
    "id": "1315a1a0-f644-438d-a38b-8a2c3049be6e",
    "title": "CrownCards (Easy clipping!)",
    "brand": "ClipMatrix",
    "category": "Gambling",
    "description": "Create original TikTok, YouTube Shorts or Instagram Reels featuring CrownCards visuals and all 3 promo codes. Read the guide before posting.",
    "cpm": 3.0,
-   "budget_left": 735.8199999999999,
+   "budget_left": 720.81,
    "budget_total": 1000.0,
    "platforms": [
     "instagram",
@@ -1698,58 +1755,11 @@
     "youtube"
    ],
    "requires_application": false,
-   "clippers": 36,
+   "clippers": 37,
    "url": "https://contentrewards.com/c/campaigns/1315a1a0-f644-438d-a38b-8a2c3049be6e",
-   "score": 1.198,
+   "score": 1.193,
    "min_payout": 3.0,
    "max_payout": 200.0,
-   "requirements": "",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
-   "title": "$$15,000 ThreadGuy Clipping Campaign",
-   "brand": "Reach",
-   "category": "Finance",
-   "description": "Clip ThreadGuy and get paid! Turn ThreadGuy's streams and podcast into short-form content for TikTok, Instagram Reels, and YouTube Shorts.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/TcHnAO6ThUsbCZzLfw5A2YBj",
-   "cpm": 1.0,
-   "budget_left": 12024.91,
-   "budget_total": 15000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 46,
-   "url": "https://contentrewards.com/c/campaigns/ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
-   "score": 1.164,
-   "min_payout": 10.0,
-   "max_payout": 500.0,
-   "requirements": "",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
-   "title": "$$10,000 PBInvesting Dedicated Account Campaign",
-   "brand": "Reach",
-   "category": "Finance",
-   "description": "Clip PBInvesting and get paid! Turn PBInvesting's videos, streams and social posts into short-form content for TikTok and Instagram Reels.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/BZaVRnVOwtN2rwH63vAQcTrB",
-   "cpm": 1.0,
-   "budget_left": 10000.0,
-   "budget_total": 10000.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "clippers": 0,
-   "url": "https://contentrewards.com/c/campaigns/65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
-   "score": 1.125,
-   "min_payout": 10.0,
-   "max_payout": 300.0,
    "requirements": "",
    "reference_links": [],
    "sources": []
@@ -1778,13 +1788,60 @@
    "sources": []
   },
   {
+   "id": "65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
+   "title": "$$10,000 PBInvesting Dedicated Account Campaign",
+   "brand": "Reach",
+   "category": "Finance",
+   "description": "Clip PBInvesting and get paid! Turn PBInvesting's videos, streams and social posts into short-form content for TikTok and Instagram Reels.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/BZaVRnVOwtN2rwH63vAQcTrB",
+   "cpm": 1.0,
+   "budget_left": 9987.38,
+   "budget_total": 10000.0,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "requires_application": false,
+   "clippers": 1,
+   "url": "https://contentrewards.com/c/campaigns/65c6d11e-b2c6-43a0-bdd7-07eef65d6e3b",
+   "score": 1.122,
+   "min_payout": 10.0,
+   "max_payout": 300.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
+  },
+  {
+   "id": "ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+   "title": "$$15,000 ThreadGuy Clipping Campaign",
+   "brand": "Reach",
+   "category": "Finance",
+   "description": "Clip ThreadGuy and get paid! Turn ThreadGuy's streams and podcast into short-form content for TikTok, Instagram Reels, and YouTube Shorts.  Read the Rules \\u0026 Requirements here: https://reachclipping.whop.site/brief/TcHnAO6ThUsbCZzLfw5A2YBj",
+   "cpm": 1.0,
+   "budget_left": 11407.39,
+   "budget_total": 15000.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "clippers": 50,
+   "url": "https://contentrewards.com/c/campaigns/ca86cd0a-80e8-4e8c-9a37-360916ac2f2a",
+   "score": 1.113,
+   "min_payout": 10.0,
+   "max_payout": 500.0,
+   "requirements": "",
+   "reference_links": [],
+   "sources": []
+  },
+  {
    "id": "d425dd80-81d0-41ca-8d1e-b9a91660fd62",
    "title": "MoorHouse Media Network - $2.50 CPM",
    "brand": "MoorHouse",
    "category": "Entertainment",
    "description": "Clip official August Moor reaction streams and podcast moments to earn automated payouts at $2.50 CPM. Review our official guidelines doc for mandatory watermark placement, approved assets, and editing rules.",
    "cpm": 2.5,
-   "budget_left": 747.8899999999999,
+   "budget_left": 739.46,
    "budget_total": 3218.77,
    "platforms": [
     "instagram",
@@ -1794,33 +1851,10 @@
    "requires_application": false,
    "clippers": 30,
    "url": "https://contentrewards.com/c/campaigns/d425dd80-81d0-41ca-8d1e-b9a91660fd62",
-   "score": 1.012,
+   "score": 1.011,
    "min_payout": 7.5,
    "max_payout": 250.0,
    "requirements": "1 rule Visible once you join Join to unlock 1 rule, 6 requirements, and 3 files Join Campaign",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "title": "Terror on Tubi Clipping",
-   "brand": "ClipLaunch",
-   "category": "Movies \\u0026 TV",
-   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
-   "cpm": 3.0,
-   "budget_left": 1199.7700000000004,
-   "budget_total": 7500.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "requires_application": false,
-   "clippers": 218,
-   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "score": 1.004,
-   "min_payout": 3.0,
-   "max_payout": 200.0,
-   "requirements": "",
    "reference_links": [],
    "sources": []
   },
@@ -1848,51 +1882,25 @@
    "sources": []
   },
   {
-   "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
-   "title": "Bringing Extinct Animals Back to Life",
-   "brand": "ClipHaus",
-   "category": "Interview Podcast",
-   "description": "What if we could bring extinct animals back to life? 🦣🧬  Clip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back.  Turn mind-blowing conversations into short clips!",
-   "cpm": 0.75,
-   "budget_left": 13295.720000000001,
-   "budget_total": 20000.0,
+   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "title": "Terror on Tubi Clipping",
+   "brand": "ClipLaunch",
+   "category": "Movies \\u0026 TV",
+   "description": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi.",
+   "cpm": 3.0,
+   "budget_left": 705.7299999999996,
+   "budget_total": 7500.0,
    "platforms": [
     "instagram",
-    "tiktok",
-    "x",
-    "youtube"
+    "tiktok"
    ],
    "requires_application": false,
-   "clippers": 84,
-   "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
-   "score": 0.879,
-   "min_payout": 2.0,
+   "clippers": 219,
+   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "score": 0.923,
+   "min_payout": 6.0,
    "max_payout": 200.0,
-   "requirements": "1 rule Visible once you join Join to unlock 1 rule and 1 file Join Campaign",
-   "reference_links": [],
-   "sources": []
-  },
-  {
-   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
-   "brand": "ClipHaus",
-   "category": "Gaming",
-   "description": "Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits.",
-   "cpm": 1.0,
-   "budget_left": 7985.07,
-   "budget_total": 10000.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "clippers": 62,
-   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "score": 0.863,
-   "min_payout": 1.5,
-   "max_payout": 200.0,
-   "requirements": "1 rule Visible once you join Join to unlock 1 rule and 1 file Join Campaign",
+   "requirements": "",
    "reference_links": [],
    "sources": []
   }
